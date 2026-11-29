@@ -1,0 +1,70 @@
+{
+  "agent_id": "drushim:39090527",
+  "alerts": [
+    "סתירה: האתר מתייג 'ללא נסיון', אבל המודעה דורשת ניסיון בלוחות זמנים — חובה",
+    "מפרסם ≠ מעסיק: החברה חסויה, פורסם בדרושים"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39090527/a385d515/",
+  "company": "חסוי — דרך דרושים",
+  "deadline": null,
+  "degree_time": null,
+  "description": "ייעוץ לוחות זמנים בחברת הנדסה אזרחית: בניית תוכניות עבודה, מעקב התקדמות וניהול סיכונים בפרויקטים.",
+  "education": "תואר בהנדסה אזרחית או הנדסת תעשייה וניהול — יתרון",
+  "employment": null,
+  "experience": "ניסיון בעבודה עם לוחות זמנים לפרויקטים — חובה (האתר מתייג 'ללא ניסיון')",
+  "first_seen": "2026-11-29",
+  "history": [
+    {
+      "at": "2026-11-29T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מתיוג האתר 'ללא נסיון'; המודעה עצמה דורשת ניסיון ולא מתאימה לסטודנטים"
+  },
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "אור יהודה",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר (לוחות זמנים בהנדסה אזרחית), משרה מלאה, והמודעה כותבת שלא מתאימה לסטודנטים"
+  },
+  "requirements_adv": [
+    "תואר בהנדסה אזרחית או תעשייה וניהול"
+  ],
+  "requirements_must": [
+    "ניסיון בעבודה עם לוחות זמנים לפרויקטים",
+    "שליטה גבוהה ב-MS Project ובאופיס",
+    "עברית ברמה גבוהה"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-11-29",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39090527/a385d515/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "יועצ/ת לוחות זמנים",
+  "url": "https://www.drushim.co.il/job/39090527/a385d515/",
+  "work_mode": null
+}

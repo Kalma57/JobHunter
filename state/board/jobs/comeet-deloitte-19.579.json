@@ -1,0 +1,65 @@
+{
+  "agent_id": "comeet:deloitte:19.579",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.comeet.com/jobs/deloitte/F7.00B/sox-consultant/19.579",
+  "company": "Deloitte",
+  "deadline": null,
+  "degree_time": null,
+  "description": "יועץ/ת ביקורת פנים ו-SOX בחטיבת ניהול סיכונים: ניתוח תהליכים עסקיים, זיהוי פערי בקרה והערכת בקרות פנימיות.",
+  "education": "תואר ראשון בחשבונאות / כלכלה / מנהל עסקים / משפטים — חובה",
+  "employment": null,
+  "experience": "1–3 שנים בביקורת פנימית — חובה",
+  "first_seen": "2026-11-29",
+  "history": [
+    {
+      "at": "2026-11-29T07:00:00Z",
+      "note": "נמצא ע\"י comeet:deloitte",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-29",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר (ביקורת פנים / SOX), דורשת 1–3 שנות ניסיון ותואר גמור בחשבונאות/כלכלה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "תואר ראשון בחשבונאות / כלכלה / מנהל עסקים / משפטים",
+    "1–3 שנות ניסיון בביקורת פנימית",
+    "שליטה גבוהה בעברית ובאנגלית",
+    "שליטה מלאה ב-Office"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-11-29",
+      "source": "comeet:deloitte",
+      "url": "https://careers.deloitte.co.il/position/19-579-en/"
+    }
+  ],
+  "source": "comeet:deloitte",
+  "status": "filtered",
+  "title": "SOX Consultant",
+  "url": "https://careers.deloitte.co.il/position/19-579-en/",
+  "work_mode": null
+}

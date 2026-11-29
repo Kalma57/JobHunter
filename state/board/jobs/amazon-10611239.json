@@ -18,6 +18,11 @@
       "at": "2026-11-24T07:00:00Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "filtered"
+    },
+    {
+      "at": "2026-11-29T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-11-25, לא הופיעה בסריקה השבועית של 2026-11-29)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -61,7 +66,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "filtered",
+  "status": "closed",
   "title": "Cloud Software Engineer, Annapurna Labs",
   "url": "https://www.amazon.jobs/en/jobs/10611239/cloud-software-engineer-annapurna-labs",
   "work_mode": null

@@ -1,0 +1,254 @@
+{
+  "after_prefilter": 3,
+  "at": "2026-11-29T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "Junior AI SoC Design Verification Engineer, Google Cloud — לא כפילות"
+  ],
+  "brain_filtered": 3,
+  "candidates": 30,
+  "closed": 4,
+  "compacted": 0,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Qualcomm: FetchError: HTTP 429 from https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=&location=Israel&start=10",
+    "HireMeTech: FetchError: HireMeTech עצמו לא מחזיר משרות כרגע (שגיאת רשת בעמוד שלהם). ננסה שוב בהמשך היום."
+  ],
+  "far": 0,
+  "found_new": 23,
+  "kind": "weekly",
+  "merged": 0,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "Salesforce",
+      "location": "Israel - Tel Aviv",
+      "reason": "משרה בכירה (Lead בשם המשרה)",
+      "source": "workday:salesforce",
+      "title": "Lead Backend Software Engineer",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-Software-Engineer_JR368460"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Petah Tikva, IL",
+      "reason": "משרה בכירה (Principal בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Principal DevOps Engineer (DexEx Platform)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-devops-engineer-dexex-platform/47263/102593998352"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Tel Aviv, IL",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Senior/Principal Backend Engineer - Cortex Platform and Application",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-backend-engineer-cortex-platform-and-application/47263/102203582304"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Petah Tikva, IL",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Senior Staff DevOps Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-devops-engineer/47263/101938581952"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Tel Aviv, IL",
+      "reason": "משרה בכירה (Principal בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Principal / Sr. Principal Security Research - Advanced Cyber Research (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-sr-principal-security-research-advanced-cyber-research-cortex/47263/99385334320"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Petah Tikva, IL",
+      "reason": "משרה בכירה (Sr בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Sr Staff Engineer Software- Identity SSO (Idira)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/sr-staff-engineer-software-identity-sso-idira/47263/98656006208"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Tel Aviv, IL",
+      "reason": "משרה בכירה (Sr בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Sr. Principal AI Researcher, AI Transformation",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-principal-ai-researcher-ai-transformation/47263/100724323968"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "reason": "תחום אחר (Chip Design בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Chip Design Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893393118095"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "reason": "תחום אחר (Chip Design בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Chip Design Verification Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893398675012"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "reason": "תחום אחר (Chip Design בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Chip Design Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893396838359"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "reason": "תחום אחר (Chip Design בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Chip Design Verification Engineer, Port IP Group",
+      "url": "https://jobs.nvidia.com/careers/job/893395380103"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "reason": "תחום אחר (Chip Design בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Chip Design Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893395316775"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv, Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior AI Performance Network Architect",
+      "url": "https://jobs.nvidia.com/careers/job/893395488734"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "תחום אחר (Mechanical בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Mechanical Hardware Design Engineer, IC Product",
+      "url": "https://jobs.nvidia.com/careers/job/893398621171"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "תחום אחר (Mechanical בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Mechanical Simulations Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893398115429"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "דורש 2+ שנות ניסיון",
+      "source": "eightfold:nvidia",
+      "title": "Solution Validation Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893398063626"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Director בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Director, Software Engineering - Nvlink and Infinband",
+      "url": "https://jobs.nvidia.com/careers/job/893398362372"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior FC Verification Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893393653853"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Site Reliability Engineering - Storage",
+      "url": "https://jobs.nvidia.com/careers/job/893397278315"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior FC Verification & Simulation Infrastructure Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893396877858"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "דורש 3+ שנות ניסיון",
+      "source": "eightfold:nvidia",
+      "title": "FC Verification Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893397020108"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Networking Electrical Validation Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893392258692"
+    },
+    {
+      "company": "PayPal",
+      "location": "Tel Aviv, Tel Aviv District, Israel",
+      "reason": "משרה בכירה (Sr בשם המשרה)",
+      "source": "eightfold:paypal",
+      "title": "Sr. AI Engineer",
+      "url": "https://paypal.eightfold.ai/careers/job/274922605836"
+    },
+    {
+      "company": "PayPal",
+      "location": "Tel Aviv, Tel Aviv District, Israel",
+      "reason": "משרה בכירה (Sr בשם המשרה)",
+      "source": "eightfold:paypal",
+      "title": "Sr. Backend Developer",
+      "url": "https://paypal.eightfold.ai/careers/job/274922605995"
+    },
+    {
+      "company": "קבוצת תדהר",
+      "location": "רעננה, הרצליה, כפר סבא",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "בקר/ית תקציב",
+      "url": "https://www.drushim.co.il/job/39095334/6a4e28f4/"
+    },
+    {
+      "company": "דיוק חברת השמה",
+      "location": "חולון , ירושלים",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "תנאים כמו בהייטק - רכז/ת מכללה משרדית | חולון / לוד",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9934484"
+    },
+    {
+      "company": "Amazon",
+      "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+      "reason": "משרה בכירה (Chief בשם המשרה)",
+      "source": "amazon:amazon",
+      "title": "Data Center Chief Engineer, Data Center Engineering Operation",
+      "url": "https://www.amazon.jobs/en/jobs/10611277/data-center-chief-engineer-data-center-engineering-operation"
+    }
+  ],
+  "prefiltered_count": 27,
+  "removed": 0,
+  "sources_read": 30,
+  "sources_total": 39,
+  "summary": "0 עברו · 3 סוננו ע\"י המוח · 27 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 3,
+  "warnings": []
+}
