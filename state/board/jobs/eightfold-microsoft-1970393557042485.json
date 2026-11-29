@@ -15,6 +15,11 @@
       "at": "2026-10-20T07:00:00Z",
       "note": "נמצא ע\"י eightfold:microsoft",
       "status": "filtered"
+    },
+    {
+      "at": "2026-11-29T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-11-26, לא הופיעה בסריקה השבועית של 2026-11-29)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -40,7 +45,7 @@
     }
   ],
   "source": "eightfold:microsoft",
-  "status": "filtered",
+  "status": "closed",
   "title": "Data Science INTERN",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557042485",
   "work_mode": null
