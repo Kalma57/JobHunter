@@ -1,0 +1,65 @@
+{
+  "agent_id": "jobmaster:9915396",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9915396",
+  "company": "מנרב הנדסה ובנין",
+  "deadline": null,
+  "degree_time": "יתרון ליתרת לימודים של שנה וחצי ומעלה (שנה ג' או ד')",
+  "description": "סטודנט/ית להנדסה אזרחית במחלקת מכרזים והנדסה של מנרב תשתיות, במשרדי החברה בתל אביב. לא תפקיד תוכנה.",
+  "education": "סטודנט/ית לתואר ראשון בהנדסה אזרחית / בניין",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-11-30",
+  "history": [
+    {
+      "at": "2026-11-30T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב יפו",
+  "not_stated": [
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — הנדסה אזרחית / מכרזים, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "יתרת לימודים של שנה וחצי ומעלה (שנה ג' או ד')"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון בהנדסה אזרחית / בניין",
+    "שליטה טובה ב-Office (בדגש על Excel)",
+    "עבודה עצמאית, ירידה לפרטים, סדר",
+    "מוטיבציה גבוהה ללמידה"
+  ],
+  "salary": null,
+  "scope": "משרה חלקית, גמישות בימים ובשעות",
+  "sightings": [
+    {
+      "date": "2026-11-30",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9915396"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "סטודנט/ית להנדסה אזרחית / בניין למחלקת מכרזים והנדסה!",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9915396",
+  "work_mode": "משרד"
+}
