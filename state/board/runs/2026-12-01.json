@@ -4,7 +4,7 @@
   "backlog": 0,
   "borderline": [],
   "brain_filtered": 0,
-  "candidates": 8,
+  "candidates": 11,
   "closed": 0,
   "compacted": 0,
   "duplicates_code": 0,
@@ -71,14 +71,38 @@
       "source": "drushim:drushim",
       "title": "תפקידי תמיכה טכנית וטכנאות מחשוב-אין צורך בניסיון",
       "url": "https://www.drushim.co.il/job/39231545/541a4394/"
+    },
+    {
+      "company": "רנפון תקשורת",
+      "location": "אשדוד",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ה לערוצי הדיגיטל (WhatsApp\\Chat)",
+      "url": "https://www.drushim.co.il/job/39107228/8176e637/"
+    },
+    {
+      "company": "רנפון תקשורת",
+      "location": "אשדוד",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ה לערוצי הדיגיטל (WhatsApp\\Chat)",
+      "url": "https://www.drushim.co.il/job/39107342/5a1a7a08/"
+    },
+    {
+      "company": "Ness",
+      "location": "תל אביב, רחובות, רעננה",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "תפקידי תמיכה טכנית וטכנאות מחשוב-אין צורך בניסיון",
+      "url": "https://www.drushim.co.il/job/39231545/541a4394/"
     }
   ],
-  "prefiltered_count": 6,
+  "prefiltered_count": 9,
   "removed": 0,
   "retry_pass": true,
   "sources_read": 31,
   "sources_total": 39,
-  "summary": "0 עברו · 0 סוננו ע\"י המוח · 6 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "summary": "0 עברו · 0 סוננו ע\"י המוח · 9 סוננו בקוד · 0 כפילויות · 0 ממתינות",
   "to_brain": 2,
   "warnings": []
 }
