@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39095448",
+  "alerts": [
+    "מפרסם ≠ מעסיק: המודעה פורסמה ע\"י מילגם עבור \"חברה גדולה בירושלים\" שלא צוינה בשמה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39095448/bf70c64a/",
+  "company": "חסוי — דרך מילגם",
+  "deadline": null,
+  "degree_time": null,
+  "description": "טיוב ועיבוד נתונים בחברה גדולה בירושלים: עיבוד דוחות אקסל, ניתוח נתונים והפקת דוחות וגרפים ללקוח.",
+  "education": "תעודת בגרות מלאה",
+  "employment": "זמנית",
+  "experience": "לא נדרש (ניסיון בניתוח נתונים — יתרון)",
+  "first_seen": "2026-12-01",
+  "history": [
+    {
+      "at": "2026-12-01T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "ירושלים",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-10",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד — טיוב ועיבוד נתונים באקסל, לא פיתוח תוכנה (תפקידי ניקוי ועיבוד דאטה מוחרגים)"
+  },
+  "requirements_adv": [
+    "ניסיון קודם בניתוח נתונים"
+  ],
+  "requirements_must": [
+    "תעודת בגרות מלאה",
+    "Excel ברמה גבוהה — פונקציות, טבלאות ציר (pivot)",
+    "ניסיון בעבודה עם תוכנות Office"
+  ],
+  "salary": null,
+  "scope": "משרה חלקית, 8:00-12:00 או 9:00-13:00, עם אופציה לתקן מלא בהמשך",
+  "sightings": [
+    {
+      "date": "2026-12-01",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39095448/bf70c64a/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "מנתח/ת נתונים לחצי משרה",
+  "url": "https://www.drushim.co.il/job/39095448/bf70c64a/",
+  "work_mode": null
+}
