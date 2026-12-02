@@ -1,0 +1,59 @@
+{
+  "after_prefilter": 2,
+  "at": "2026-12-02T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 2,
+  "candidates": 5,
+  "closed": 0,
+  "compacted": 0,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HireMeTech: FetchError: HireMeTech עצמו לא מחזיר משרות כרגע (שגיאת רשת בעמוד שלהם). ננסה שוב בהמשך היום."
+  ],
+  "far": 1,
+  "found_new": 1,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "ORS משאבי אנוש",
+      "location": "יד בנימין",
+      "reason": "תחום אחר (הנדסת מכונות בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "דרוש.ה סטודנט.ית להנדסת מכונות / מכטרוניקה למשרת ערב",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9937196"
+    },
+    {
+      "company": "חסוי — דרך JobMaster",
+      "location": "כפר סבא , רעננה",
+      "reason": "תחום אחר (הנדסת חשמל בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "סטודנט/ית - הנדסת חשמל - מחלקת תכנון",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=8724024"
+    },
+    {
+      "company": "בזן -בתי זיקוק בחיפה",
+      "location": "חיפה",
+      "reason": "תחום אחר (הנדסת מכונות בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "לומד/ת הנדסת מכונות? בוא/י לצבור ניסיון!",
+      "url": "https://www.drushim.co.il/job/39267588/312a230c/"
+    }
+  ],
+  "prefiltered_count": 3,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "0 עברו · 2 סוננו ע\"י המוח · 3 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 2,
+  "warnings": []
+}

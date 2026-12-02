@@ -1,0 +1,70 @@
+{
+  "agent_id": "jobmaster:9917726",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9917726",
+  "company": "גב מערכות",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תמיכת IT: תחזוקת מחשבי קצה, ניהול משתמשים ב-Active Directory ו-Office 365, הרשאות, מדפסות ו-Helpdesk מקומי ומרחוק.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": "ניסיון קודם בניהול משתמשים ב-Active Directory",
+  "first_seen": "2026-12-02",
+  "history": [
+    {
+      "at": "2026-12-02T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חדרה, חיפה, מגדל העמק, נהריה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "education",
+    "degree_time",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תמיכת IT / Helpdesk — לא פיתוח תוכנה (וגם באזור הצפון)."
+  },
+  "requirements_adv": [
+    "ניסיון בסביבה גלובלית",
+    "ידע ב-SAP"
+  ],
+  "requirements_must": [
+    "ניסיון בניהול משתמשים ב-Active Directory",
+    "שליטה ב-Windows 11 ו-Office 365",
+    "היכרות עם חומרת מחשבים",
+    "הבנה ברשתות, TCP/IP והרשאות קבצים",
+    "תודעת שירות גבוהה",
+    "אנגלית ברמה מלאה",
+    "עצמאות, למידה מהירה, Multitasking ועבודת צוות"
+  ],
+  "salary": null,
+  "scope": "משרה חלקית / משרת סטודנט",
+  "sightings": [
+    {
+      "date": "2026-12-02",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9917726"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "איש/אשת IT למשרה חלקית/ משרת סטודנט בחברת הייטק מובילה !",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9917726",
+  "work_mode": null
+}

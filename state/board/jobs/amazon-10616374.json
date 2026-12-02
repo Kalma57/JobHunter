@@ -1,0 +1,82 @@
+{
+  "agent_id": "amazon:10616374",
+  "alerts": [
+    "התפקיד גבולי: ML וסוכני AI (מתאים), אבל בצוות חומרה (הספק שבבים) ועם הרבה ניתוח נתונים.",
+    "התואר הנדרש הוא חשמל או הנדסת מחשבים, ונדרשים קורסי VLSI ו-Digital Logic Design שייתכן שאין בהנדסת תוכנה."
+  ],
+  "apply_instructions": "לצרף קו\"ח וגיליון ציונים בקובץ PDF אחד, ולציין מועד סיום הקורסים וממוצע.",
+  "apply_url": "https://account.amazon.jobs/jobs/10616374/apply",
+  "company": "Amazon (Annapurna Labs Ltd.)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית בצוות ניתוח הספק של SoC (Graviton ו-Nitro): בניית מודלי ML לחיזוי הספק השבב, סוכני AI לאוטומציה של הניתוח, ניתוח והצגת נתוני הספק ודשבורדים.",
+  "education": "סטודנט/ית לתואר ראשון בהנדסת חשמל או הנדסת מחשבים, שנה ג' ומעלה",
+  "employment": "חלקית",
+  "experience": null,
+  "far": true,
+  "first_seen": "2026-12-02",
+  "history": [
+    {
+      "at": "2026-12-02T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "הוסק מ'Availability of at least 2 days a week' ומכך שזו משרת סטודנט"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-01",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "רחוקה — המשרה בחיפה (צפון); שאר הדרישות גבוליות אבל לא נכשלות בבירור."
+  },
+  "requirements_adv": [
+    "הישגים אקדמיים גבוהים",
+    "קורסים או פרויקטים ב-Digital Logic Design, VLSI או ארכיטקטורת מחשבים",
+    "ניסיון עם pandas, NumPy והצגת נתונים",
+    "שליטה ב-Tcl או C",
+    "היכרות עם Linux, ניסיון בתכנות Python",
+    "ניסיון עם scikit-learn, XGBoost או בניית סוכני AI",
+    "היכרות עם Verilog/SystemVerilog ו-SQL"
+  ],
+  "requirements_must": [
+    "סטודנט/ית שנה ג' ומעלה ל-B.Sc בהנדסת חשמל או הנדסת מחשבים",
+    "זמינות של לפחות 2 ימים בשבוע",
+    "קורסים שהושלמו ב-Digital Logic Design וב-VLSI / מעגלי CMOS ספרתיים",
+    "לפחות קורס או פרויקט אחד בלמידת מכונה",
+    "יכולת פתרון בעיות ולמידה מהירה",
+    "כישורי תקשורת ועבודה עצמאית ובצוות"
+  ],
+  "salary": null,
+  "scope": "לפחות 2 ימים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-02",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10616374/soc-power-analysis-student-graviton-server"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "SoC Power Analysis Student, Graviton Server",
+  "url": "https://www.amazon.jobs/en/jobs/10616374/soc-power-analysis-student-graviton-server",
+  "work_mode": null
+}
