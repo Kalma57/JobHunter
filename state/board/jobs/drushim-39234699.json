@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39234699",
+  "alerts": [
+    "מפרסם ≠ מעסיק: חברת השמה, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39234699/da3a80df/",
+  "company": "חסוי — דרך חלופה (סניף חיפה)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפעל מוביל בתחום הרפואי מחפש מהנדס/ת מערכות; ניסיון באלקטרוניקה, צב\"דים ודיבאג.",
+  "education": "מהנדס חשמל ואלקטרוניקה",
+  "employment": "דרך חברת כוח אדם",
+  "experience": "1-2 שנים",
+  "first_seen": "2026-12-03",
+  "history": [
+    {
+      "at": "2026-12-03T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "מעלות-תרשיחא",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-29",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "משרה מלאה, הנדסת מערכות/אלקטרוניקה (חומרה, לא תוכנה), ובצפון (מעלות)"
+  },
+  "requirements_adv": [
+    "ידע וניסיון בצב\"דים / דיבאג",
+    "ניסיון בתחום הרפואי"
+  ],
+  "requirements_must": [
+    "מהנדס חשמל ואלקטרוניקה",
+    "ניסיון כלשהו בתחום האלקטרוניקה (גם כסטודנט)"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-03",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39234699/da3a80df/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "מהנדס/ת מערכות",
+  "url": "https://www.drushim.co.il/job/39234699/da3a80df/",
+  "work_mode": null
+}

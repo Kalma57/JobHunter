@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39278912",
+  "alerts": [
+    "הכשרה עם השמה, לא משרת סטודנט",
+    "מיועדת לבוגרים; לא מתאימה למי שנותרו לו יותר מסמסטר לימודים"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39278912/55e0f92a/",
+  "company": "Experis Academy",
+  "deadline": null,
+  "degree_time": "לא מתאים לסטודנטים עם יתרת לימודים של יותר מסמסטר",
+  "description": "הכשרה קצרה ללא עלות בתחום Data & BI (SQL, Power BI) המסתיימת בהשמה, לבוגרי תואר.",
+  "education": "בוגר/ת תואר ראשון בתחום רלוונטי, ממוצע 80+",
+  "employment": null,
+  "experience": "לא נדרש",
+  "first_seen": "2026-12-03",
+  "history": [
+    {
+      "at": "2026-12-03T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "כניסה לתחום",
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-02",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד BI / אנליסט נתונים (לא פיתוח תוכנה), לבוגרים בלבד, משרה מלאה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "בוגר/ת תואר ראשון בתחום רלוונטי בממוצע 80+",
+    "חשיבה לוגית ואנליטית גבוהה",
+    "רקע טכנולוגי בסיסי"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-03",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39278912/55e0f92a/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "Junior Data Analyst לאקדמאים עם ראש אנליטי",
+  "url": "https://www.drushim.co.il/job/39278912/55e0f92a/",
+  "work_mode": null
+}

@@ -1,0 +1,76 @@
+{
+  "after_prefilter": 2,
+  "at": "2026-12-03T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 2,
+  "candidates": 7,
+  "closed": 0,
+  "compacted": 0,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Salesforce: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HireMeTech: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://juniors.hiremetech.com/jobs-app?view=jobs&sort_by=posted_date&sort_order=desc&page=1\", waiting until \"networkidle\"\n"
+  ],
+  "far": 0,
+  "found_new": 4,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "Manpower TBO לוגיסטיקה ותעשיה",
+      "location": "רחובות",
+      "reason": "תחום אחר (תעשייה וניהול בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "בוגר/ת הנדסה תעשייה וניהול (PEC)- לחברת הייטק",
+      "url": "https://www.drushim.co.il/job/39091116/1ac3bca5/"
+    },
+    {
+      "company": "Deloitte",
+      "location": "Tel-Aviv, Tel Aviv",
+      "reason": "תחום אחר (Finance בשם המשרה)",
+      "source": "comeet:deloitte",
+      "title": "Finance Transformation Senior Consultant",
+      "url": "https://careers.deloitte.co.il/position/"
+    },
+    {
+      "company": "אוניברסיטת אריאל",
+      "location": "אריאל, ברקן, ראש העין",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "רכז/ת רשתות חברתיות למחלקת המרקום באגף השיווק",
+      "url": "https://www.drushim.co.il/job/39284498/0fba284a/"
+    },
+    {
+      "company": "אוניברסיטת אריאל",
+      "location": "אריאל, ברקן",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "ראש צוות שילוב אוכלוסיות ייחודיות למדור תמיכה",
+      "url": "https://www.drushim.co.il/job/39142549/4dee7b5b/"
+    },
+    {
+      "company": "TCMCAREER",
+      "location": "באר יעקב",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "סטודנט/ית לתפקיד בקר/ית SOC-   באר יעקוב",
+      "url": "https://www.drushim.co.il/job/39280774/7a796e7c/"
+    }
+  ],
+  "prefiltered_count": 5,
+  "removed": 0,
+  "sources_read": 30,
+  "sources_total": 39,
+  "summary": "0 עברו · 2 סוננו ע\"י המוח · 5 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 2,
+  "warnings": []
+}
