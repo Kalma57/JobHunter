@@ -50,6 +50,8 @@ def run_numbers(state: Path, today: date) -> dict:
         "errors": report.get("errors", []) + ([f"Claude לא קרא את המשרות: {run['brain_error'][:160]}"] if run.get("brain_error") else []),
         "warnings": report.get("warnings", []),
         "prefiltered_list": run.get("prefiltered", []),
+        "down_sources": run.get("down_sources", []),
+        "dry_days": run.get("dry_days", 0),
     }
 
 

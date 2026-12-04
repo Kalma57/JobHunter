@@ -103,3 +103,49 @@ def test_apply_adds_to_the_morning_totals(tmp_path):
     run = json.loads(done_marker(tmp_path, DAY).read_text(encoding="utf-8"))
     assert run["passed"] == 2 and run["brain_filtered"] == 5 and run["borderline"] == ["x"]  # an empty pass changes nothing
     assert "2 עברו" in run["summary"]
+
+
+def test_source_down_after_two_failing_days_not_for_blocked(tmp_path, monkeypatch):
+    """24/11-4/12/2026: HireMeTech failed ten days and nobody noticed. A source that worked and then fails two
+    days in a row is reported once; a blocked site (reported elsewhere) and a never-working one are not."""
+    from datetime import date
+    from jobhunter import morning
+    sent = []
+    monkeypatch.setattr(morning, "notify", lambda t, x: sent.append(t) or True)
+    ok = {"companies": [{"source": "hiremetech:juniors", "company": "HireMeTech"},
+                        {"source": "workday:kla", "company": "KLA"}]}
+    bad = {"companies": [{"source": "hiremetech:juniors", "company": "HireMeTech", "error": "x"},
+                         {"source": "workday:kla", "company": "KLA", "error": "blocked", "blocked": True},
+                         {"source": "new:never", "company": "Never", "error": "x"}]}
+    (tmp_path / "plan").mkdir()
+    assert morning.source_health(tmp_path, ok, date(2026, 11, 23)) == []
+    assert morning.source_health(tmp_path, bad, date(2026, 11, 24)) == []  # one day can be a flap
+    down = morning.source_health(tmp_path, bad, date(2026, 11, 25))
+    assert [d["company"] for d in down] == ["HireMeTech"] and down[0]["since"] == "2026-11-24"
+    morning.source_health(tmp_path, bad, date(2026, 11, 26))
+    assert len(sent) == 1  # once per outage
+    assert morning.source_health(tmp_path, ok, date(2026, 11, 27)) == []
+
+
+def test_dry_spell_counts_only_relevant_jobs(tmp_path):
+    import json
+    from datetime import date
+    from jobhunter import morning
+    jobs = tmp_path / "jobs"; jobs.mkdir()
+    (jobs / "a.json").write_text(json.dumps({"first_seen": "2026-11-24", "status": "new"}), encoding="utf-8")
+    (jobs / "b.json").write_text(json.dumps({"first_seen": "2026-12-03", "status": "filtered"}), encoding="utf-8")
+    assert morning.dry_spell(tmp_path, date(2026, 12, 4)) == 10
+
+
+def test_hiremetech_new_address_and_page_layout():
+    from jobhunter.agents import hiremetech
+    company = {"company": "HireMeTech", "slug": "juniors", "host": "hiremetech.com", "path_prefix": "/en-il",
+               "list_filters": "&country=IL&job_level=entry,junior,intern"}
+    assert hiremetech.list_url(company, 2) == ("https://hiremetech.com/en-il/jobs-app?view=jobs&sort_by=posted_date"
+                                               "&sort_order=desc&country=IL&job_level=entry,junior,intern&page=2")
+    assert hiremetech.job_url(company, "155312454") == "https://hiremetech.com/en-il/job/155312454"
+    page = ("Sign in to see company details\nJunior Dev\nAbout this role\n\nWe build things.\nRequirements\n\nPython."
+            "\nGet matched to jobs like this\nCreate a free account\nJob Overview\nPosted\nDec 3, 2026\nSimilar Jobs")
+    parsed = hiremetech.parse_job_page(page)
+    assert parsed["description"].startswith("We build things.") and "Create a free account" not in parsed["description"]
+    assert parsed["posted_at"] == "2026-12-03"

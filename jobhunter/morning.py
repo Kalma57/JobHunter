@@ -309,6 +309,7 @@ def prepare(state: Path, board_dir: Path, today: date, limit: int = DAILY_LIMIT,
         _write_json(report_path, report)
     report = _read_json(report_path, {"new": 0, "errors": [], "warnings": [], "companies": [], "kind": "daily"})
     notify_blocked(state, report)
+    down = source_health(state, report, today)
 
     backlog_path = state / "inbox" / "backlog.json"
     requeued = unfinished_jobs(state)
@@ -353,7 +354,12 @@ def prepare(state: Path, board_dir: Path, today: date, limit: int = DAILY_LIMIT,
         "backlog": len(rest),
         "errors": report.get("errors", []),
         "warnings": report.get("warnings", []) + ([marks_error] if marks_error else []),
+        "down_sources": down,  # sources that worked before and fail DOWN_AFTER_DAYS+ days in a row
+        "dry_days": dry_spell(board_dir, today),
     }
+    if run["dry_days"] >= DRY_AFTER_DAYS:
+        notify_once(state, f"dry-{today.isoformat()}", f"JobHunter: אין משרה רלוונטית חדשה כבר {run['dry_days']} ימים",
+                    "זה לא אמור לקרות. כדאי לבדוק את דוח הבוקר: מקורות שנפלו, או סינון שמחמיר מדי.")
     if retry:  # the day's numbers stay whole: add this pass to the morning's
         prev = _read_json(files["run"], {})
         for k in ("to_brain", "duplicates_code", "prefiltered_count", "candidates", "after_prefilter", "closed", "compacted", "removed"):
@@ -445,6 +451,42 @@ def notify_blocked(state: Path, report: dict) -> list[str]:
             notify("JobHunter: אתרים חוסמים קריאה אוטומטית",
                    f"{len(blocked)} חברות: {', '.join(blocked[:6])}{'...' if len(blocked) > 6 else ''}. לא עוקפים. המשרות שלהן לא נקראות עד שהחסימה תוסר.")
     return blocked
+
+
+DOWN_AFTER_DAYS = 2  # a source that worked and then fails this many days in a row is reported as down
+DRY_AFTER_DAYS = 5   # this many days with no new job on the board is reported as a dry spell
+
+
+def source_health(state: Path, report: dict, today: date) -> list[dict]:
+    """Which sources stopped working, and since when (24/11-4/12/2026: HireMeTech, the source of most jobs,
+    moved to a new address and failed for ten days; its error sat among eight permanent Workday blocks and
+    nobody noticed). Blocked sites are reported by notify_blocked; this is about sources that used to work.
+    Keeps state/plan/source-health.json: {source: {"last_ok": day, "failing_since": day | None}}."""
+    path = state / "plan" / "source-health.json"
+    health = _read_json(path, {})
+    day = today.isoformat()
+    for c in report.get("companies", []):
+        h = health.setdefault(c["source"], {"company": c["company"], "last_ok": None, "failing_since": None})
+        if "error" not in c:
+            h.update(last_ok=day, failing_since=None)
+        elif not c.get("blocked") and h["failing_since"] is None:
+            h["failing_since"] = day
+    _write_json(path, health)
+    down = [{"source": s, "company": h["company"], "since": h["failing_since"], "last_ok": h["last_ok"]}
+            for s, h in health.items()
+            if h["failing_since"] and h["last_ok"]
+            and (today - date.fromisoformat(h["failing_since"])).days + 1 >= DOWN_AFTER_DAYS]
+    for d in down:
+        notify_once(state, f"down-{d['source']}-{d['since']}", f"JobHunter: {d['company']} לא נקרא מאז {d['since']}",
+                    f"מקור שעבד עד {d['last_ok']} נכשל {DOWN_AFTER_DAYS}+ ימים ברצף. כדאי לבדוק אם האתר עבר כתובת או שינה מבנה.")
+    return down
+
+
+def dry_spell(board_dir: Path, today: date) -> int:
+    """Days since the last relevant job (one that passed the filters) was added to the board; 0 = today."""
+    days = [j.get("first_seen") or "" for j in load_board(board_dir).values() if j.get("status") != "filtered"]
+    last = max((d[:10] for d in days if d), default=None)
+    return (today - date.fromisoformat(last)).days if last else 0
 
 
 def run_brain(state: Path, timeout_minutes: int = 90) -> dict:

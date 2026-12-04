@@ -1,4 +1,9 @@
-"""HireMeTech agent (stage 9): the juniors job board, juniors.hiremetech.com (Israel only).
+"""HireMeTech agent (stage 9): HireMeTech's job board, Israel, entry/junior/intern levels.
+
+Moved 24/11/2026: the old juniors.hiremetech.com board breaks for every visitor (its page calls the main
+site's API, which now refuses it - "network error", 0 jobs), and the same board lives at
+hiremetech.com/en-il/jobs-app with the country and level as filters in the address. Both come from the config
+(host, path_prefix, list_filters), so a future move is a config change.
 
 Why a real browser: the job pages are allowed by the site's robots.txt, but they arrive empty and load their
 content from /api/, which robots.txt asks automated tools not to call. So we never call /api/ ourselves:
@@ -24,15 +29,16 @@ from jobhunter.agents.http import FetchError
 from jobhunter.state import _read_json, _write_json
 
 USER_AGENT = "JobHunter/1.0 (personal job search; read-only; one request at a time)"
-LIST_URL = "https://{host}/jobs-app?view=jobs&sort_by=posted_date&sort_order=desc&page={page}"
-JOB_URL = "https://{host}/job/{job_id}"
+LIST_URL = "https://{host}{prefix}/jobs-app?view=jobs&sort_by=posted_date&sort_order=desc{filters}&page={page}"
+JOB_URL = "https://{host}{prefix}/job/{job_id}"
 PAUSE_SECONDS = 1.0
 FORGET_AFTER_DAYS = 60  # cached cards older than this are dropped (the list never goes back that far)
 HIDDEN_COMPANY = "חסוי — דרך HireMeTech"
 
 BADGES = {"Fresh", "New", "טרי", "חדש", "Hot", "חם"}
-TEXT_STARTS = ("על התפקיד", "About the role", "About the Role")
-TEXT_ENDS = ("משרות דומות", "Similar jobs", "Similar Jobs", "פרטים נוספים", "Additional details")
+TEXT_STARTS = ("על התפקיד", "About the role", "About the Role", "About this role", "על המשרה")
+TEXT_ENDS = ("משרות דומות", "Similar jobs", "Similar Jobs", "פרטים נוספים", "Additional details", "Additional Details",
+             "Get matched to jobs like this", "Job Overview")
 POSTED_LINE = re.compile(r"^(?:פורסם|Posted)\s*$")
 # After a few job pages the site asks visitors to sign in "to verify a real user and filter bots". That is a
 # block, so we don't get past it: from that point the job is passed on with its card only.
@@ -79,8 +85,17 @@ def parse_job_page(text: str) -> dict | None:
     return {"description": description, "posted_at": posted_at}
 
 
+def list_url(company: dict, page: int) -> str:
+    return LIST_URL.format(host=company["host"], prefix=company.get("path_prefix", ""),
+                           filters=company.get("list_filters", ""), page=page)
+
+
+def job_url(company: dict, job_id: str) -> str:
+    return JOB_URL.format(host=company["host"], prefix=company.get("path_prefix", ""), job_id=job_id)
+
+
 def to_job(job_id: str, card: dict, company: dict) -> dict:
-    url = JOB_URL.format(host=company["host"], job_id=job_id)
+    url = job_url(company, job_id)
     return {
         "id": f"hiremetech:{job_id}",
         "source": f"hiremetech:{company['slug']}",
@@ -155,11 +170,12 @@ def fetch(company: dict, israel: dict, keywords: list[str], cache_dir: Path | No
 
             def open_page(url: str) -> None:
                 time.sleep(PAUSE_SECONDS)
-                page.goto(url, wait_until="networkidle", timeout=60_000)
+                # not "networkidle": the new site keeps analytics requests going, so the network rarely goes quiet
+                page.goto(url, wait_until="domcontentloaded", timeout=60_000)
 
             def read_list_page(n: int) -> list[tuple[str, str]]:
                 for attempt in range(3 if n == 1 else 1):  # the site's server flaps: the first page gets three tries
-                    open_page(LIST_URL.format(host=company["host"], page=n))
+                    open_page(list_url(company, n))
                     try:  # the list renders after the network goes quiet; an empty page only after a real wait
                         page.wait_for_selector('a[href*="/job/"]', timeout=20_000)
                         break
@@ -178,7 +194,11 @@ def fetch(company: dict, israel: dict, keywords: list[str], cache_dir: Path | No
                 return cards
 
             def read_job_page(job_id: str) -> str:
-                open_page(JOB_URL.format(host=company["host"], job_id=job_id))
+                open_page(job_url(company, job_id))
+                try:  # the text arrives after the page shell; the overview box comes last
+                    page.wait_for_selector("text=/Job Overview|Similar Jobs|משרות דומות|Sign in to apply|התחבר/", timeout=20_000)
+                except PlaywrightTimeout:
+                    pass
                 return page.inner_text("body")
 
             return collect(read_list_page, read_job_page, company, keywords, cache_dir,

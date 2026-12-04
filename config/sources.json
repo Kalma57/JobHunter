@@ -309,7 +309,9 @@
       {
         "company": "HireMeTech",
         "slug": "juniors",
-        "host": "juniors.hiremetech.com",
+        "host": "hiremetech.com",
+        "path_prefix": "/en-il",
+        "list_filters": "&country=IL&job_level=entry,junior,intern",
         "max_pages": 40
       }
     ],
