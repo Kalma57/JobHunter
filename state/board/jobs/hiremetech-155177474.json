@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:155177474",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי",
+    "האתר מתייג 'Full-time'"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155177474",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לאימות תוכנה (Verification) בתחום הרשתות ביקנעם.",
+  "education": "B.Sc (לפי תגית)",
+  "employment": null,
+  "experience": "0+ שנים (לפי האתר)",
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "'2 days ago' מתאריך האיסוף",
+    "scope": "תגית האתר 'Full-time'"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "יקנעם",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-03",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "יקנעם בצפון, ותפקיד אימות תוכנה (QA) ולא פיתוח"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155177474"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Software Verification Student, Networking",
+  "url": "https://hiremetech.com/en-il/job/155177474",
+  "work_mode": null
+}

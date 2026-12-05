@@ -1,0 +1,75 @@
+{
+  "agent_id": "hiremetech:154938888",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק Intel לפי הכותרת",
+    "לא בטוח: הנדסת מערכות במפעל — תפקיד גבולי; Python/SQL לפי תגיות האתר בלבד",
+    "ייתכן שזו אותה משרה כמו hiremetech-154933413 (אותה כותרת ומקום, תגיות שונות) — לא אוחדו בגלל ספק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/154938888",
+  "company": "Intel — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית להנדסת מערכות במפעל אינטל בקריית גת; התגיות מציינות Python ו-SQL.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "'5 days ago' מתאריך האיסוף"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "קריית גת",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-30",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "סטודנט/ית בקריית גת (דרום); הנדסת מערכות היא תפקיד גבולי, היקף לא צוין ← לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/154938888"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "System Engineering student for Intel Kiryat Gat",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/154938888",
+  "work_mode": null
+}

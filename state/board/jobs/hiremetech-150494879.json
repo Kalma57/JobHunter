@@ -22,6 +22,11 @@
       "at": "2026-10-16T06:15:44.699Z",
       "note": "יותר מהנדס נתונים ממהנדס תוכנה",
       "status": "not_interested"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -46,7 +51,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "not_interested",
+  "status": "closed",
   "title": "BI Developer – מספר משרה",
   "url": "https://juniors.hiremetech.com/job/150494879",
   "work_mode": null

@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:155177467",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי",
+    "לא אוחדה עם hiremetech-155177506 (אותה כותרת ומקום) כי האתר מתייג שם 'Full-time' וכאן 'Part-time'"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155177467",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לעיבוד אותות בתקשורת ביקנעם (Matlab, Python, מחקר).",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "תגית האתר 'Part-time'",
+    "posted_at": "'2 days ago' מתאריך האיסוף",
+    "scope": "תגית האתר 'Part-time'"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "יקנעם",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-03",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "יקנעם בצפון, ועיבוד אותות בתקשורת (חשמל) ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155177467"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Signal Processing Communication Student",
+  "url": "https://hiremetech.com/en-il/job/155177467",
+  "work_mode": null
+}

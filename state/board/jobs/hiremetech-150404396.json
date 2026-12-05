@@ -21,6 +21,11 @@
       "at": "2026-10-16T06:15:31.346Z",
       "note": "משרת ג'וניור ומשרה מלאה כרגע לא יכול להתחייב למשרה מלאה",
       "status": "not_interested"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -45,7 +50,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "not_interested",
+  "status": "closed",
   "title": "Full Stack Engineer",
   "url": "https://juniors.hiremetech.com/job/150404396",
   "work_mode": null

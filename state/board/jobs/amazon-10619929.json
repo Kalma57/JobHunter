@@ -1,6 +1,7 @@
 {
   "agent_id": "amazon:10619929",
   "alerts": [
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -69,6 +70,11 @@
       "date": "2026-12-05",
       "source": "amazon:amazon",
       "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155321895"
     },
     {
       "date": "2026-12-05",

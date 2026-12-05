@@ -19,6 +19,16 @@
       "at": "2026-10-16T07:00:00Z",
       "note": "נמצא ע\"י hiremetech:juniors",
       "status": "new"
+    },
+    {
+      "at": "2026-11-10T07:26:46.839Z",
+      "note": "התחום לא רלוונטי",
+      "status": "not_interested"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -43,7 +53,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "new",
+  "status": "closed",
   "title": "סטודנט/ית טבעול צבר",
   "url": "https://juniors.hiremetech.com/job/150917194",
   "work_mode": null

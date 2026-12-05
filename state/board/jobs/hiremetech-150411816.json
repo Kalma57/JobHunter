@@ -24,6 +24,11 @@
       "at": "2026-10-16T06:10:11.389Z",
       "note": "",
       "status": "hold"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -65,7 +70,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "hold",
+  "status": "closed",
   "title": "סטודנט/ית AI",
   "url": "https://juniors.hiremetech.com/job/150411816",
   "work_mode": null

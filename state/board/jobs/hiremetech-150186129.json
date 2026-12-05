@@ -21,6 +21,11 @@
       "at": "2026-10-16T06:14:54.798Z",
       "note": "משרת הדרכה ולא משרת פיתוח או מחקר",
       "status": "not_interested"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -45,7 +50,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "not_interested",
+  "status": "closed",
   "title": "משרה גמישה לבעלי רקע בפייתון 80₪ לשעת הדרכה",
   "url": "https://juniors.hiremetech.com/job/150186129",
   "work_mode": "בשטח"

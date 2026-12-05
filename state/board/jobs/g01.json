@@ -16,6 +16,11 @@
       "at": "2026-10-08T09:24:27.614Z",
       "note": "",
       "status": "hold"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "inferred": {
@@ -50,7 +55,7 @@
   ],
   "scope": null,
   "source": "HireMeTech",
-  "status": "hold",
+  "status": "closed",
   "title": "מפתח/ת Java Backend עם התמחות ב-AI",
   "url": "https://juniors.hiremetech.com/job/150083592",
   "work_mode": "משרד"

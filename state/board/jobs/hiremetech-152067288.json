@@ -3,6 +3,7 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר",
     "מפרסם ≠ מעסיק: חברה חסויה דרך HireMeTech",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -65,6 +66,11 @@
       "date": "2026-11-09",
       "source": "hiremetech:juniors",
       "url": "https://juniors.hiremetech.com/job/152067288"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155056745"
     },
     {
       "date": "2026-12-05",

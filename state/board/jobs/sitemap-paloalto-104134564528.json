@@ -4,6 +4,7 @@
     "לא בטוח: 'graduating in 2–3 semesters' — עם סיום ב-2028 נשארו בערך 3 סמסטרים, אז זה חופף, אבל כדאי לוודא",
     "לא בטוח: תפקיד מחקר אבטחה (סייבר) ולא פיתוח תוכנה קלאסי — כולל פיתוח כלים וקוד פתוח",
     "היקף המשרה לא צוין; החברה כותבת שרוב הצוותים עובדים מהמשרד במשרה מלאה",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -71,6 +72,11 @@
       "date": "2026-12-05",
       "source": "sitemap:paloalto",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-idira-labs/47263/104134564528"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155333697"
     },
     {
       "date": "2026-12-05",

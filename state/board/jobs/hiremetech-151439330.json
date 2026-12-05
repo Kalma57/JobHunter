@@ -17,6 +17,11 @@
       "at": "2026-10-24T07:00:00Z",
       "note": "נמצא ע\"י hiremetech:juniors",
       "status": "new"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -41,7 +46,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "new",
+  "status": "closed",
   "title": "Student Software Engineer - Cybersecurity",
   "url": "https://juniors.hiremetech.com/job/151439330",
   "work_mode": null

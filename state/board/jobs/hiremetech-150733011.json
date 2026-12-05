@@ -22,6 +22,11 @@
       "at": "2026-10-16T06:13:38.647Z",
       "note": "נמצא בחיפה",
       "status": "not_interested"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -46,7 +51,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "not_interested",
+  "status": "closed",
   "title": "Data & Technology דרוש/ה סטודנט/ית לצוות",
   "url": "https://juniors.hiremetech.com/job/150733011",
   "work_mode": null

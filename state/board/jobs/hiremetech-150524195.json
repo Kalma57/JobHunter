@@ -23,6 +23,11 @@
       "at": "2026-10-16T06:12:31.559Z",
       "note": "ההגשה סגורה",
       "status": "not_interested"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -49,7 +54,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "not_interested",
+  "status": "closed",
   "title": "Intern",
   "url": "https://juniors.hiremetech.com/job/150524195",
   "work_mode": null

@@ -26,6 +26,11 @@
       "at": "2026-11-10T10:25:29Z",
       "note": "נבדקה מחדש לפי הכללים החדשים (משוב 10/11): כשלא בטוחים, עוברת",
       "status": "new"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -75,7 +80,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "new",
+  "status": "closed",
   "title": "לארגון מוביל דרוש/ה מהנדס/ת Dev Ops עם התמחות ב-AI ואוטומציה מתקדמת",
   "uncertain": true,
   "url": "https://juniors.hiremetech.com/job/151004334",

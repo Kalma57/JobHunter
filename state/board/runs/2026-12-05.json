@@ -1,33 +1,30 @@
 {
-  "after_prefilter": 52,
+  "after_prefilter": 71,
   "at": "2026-12-05T07:00:00Z",
-  "backlog": 12,
+  "backlog": 0,
   "borderline": [
-    "Data Engineer Intern — לא כפילות",
-    "Software Engineering Intern — לא כפילות",
-    "Software Engineering Intern — לא כפילות",
-    "סטודנט/ית ביחידה לניהול מסלקות, באגף מערכות תשלומים, במחלקת מערכות תשלומים וסליקה (סטודנט) — לא כפילות",
-    "V&V Student — לא כפילות",
-    "סטודנט.ית מכונות להנדסת מערכת — לא כפילות",
-    "Student Signal and Power Integrity Engineer — לא כפילות",
-    "סטודנט/ית לפיתוח תוכנה — לא כפילות",
-    "Data & AI Engineer – משרת סטודנט/ית — לא כפילות",
-    "Student Operational Systems Engineer — לא כפילות",
-    "Data Engineer Intern — כפילות של amazon-10619929: אותה משרה: Data Engineer Intern של Amazon, מגדל עזריאלי שרונה בתל אביב, חלקית, אותן טכנולוגיות (ETL, SQL, LLM, computer vision)",
-    "Security Researcher Intern (Idira Labs) — כפילות של sitemap-paloalto-104134564528: אותה משרה: Security Researcher Intern (Idira Labs) של Palo Alto בפתח תקווה, אותן תגיות (LLM, research, cybersecurity)",
-    "Camera System Student — כפילות של apple-200697196-0865: אותה משרה: Camera System Student של Apple בהרצליה פיתוח, אותה כותרת ואותן טכנולוגיות",
-    "R&D Geometry Creo Intern — כפילות של hiremetech-152067288: אותה משרה: R&D Geometry Creo Intern בהרצליה, כותרת זהה ותגית Creo — פרסום חוזר ב-HireMeTech",
-    "Social Media Specialist AI, Tech & Brand – Student — כפילות של smartrecruiters-wix-744000164124159: אותה משרה: Social Media Specialist AI, Tech & Brand – Student של Wix בתל אביב, כותרת זהה",
-    "Social Media Specialist AI, Tech & Brand – Student — כפילות של smartrecruiters-wix-744000164124159: אותה משרה: Social Media Specialist AI, Tech & Brand – Student, נמל תל אביב 40 (משרדי Wix), כותרת זהה",
-    "Software Automation Student, Annapurna Labs — כפילות של amazon-10582178: אותה משרה: Software Automation Student, Annapurna Labs בחיפה, כותרת זהה"
+    "Undergrad Intern Technical — לא כפילות",
+    "System Engineering student for Intel Kiryat Gat — לא כפילות",
+    "Practical Engineering Student for Intel Kiryat Gat — לא כפילות",
+    "Signal Processing Communication Student — לא כפילות",
+    "So C Power Analysis Student, Graviton Server — לא כפילות",
+    "Software Verification Student, Networking — לא כפילות",
+    "System Engineering student for Intel Kiryat Gat — לא כפילות",
+    "Data Science Graduate — לא כפילות",
+    "Data Engineer Intern — כפילות של amazon-10619929: אותה כותרת (Data Engineer Intern), תל אביב במגדל עזריאלי שרונה (משרדי Amazon), חלקית — תואם, בלי סתירה",
+    "Security Researcher Intern (Idira Labs) — כפילות של sitemap-paloalto-104134564528: אותה כותרת (Security Researcher Intern, Idira Labs), פתח תקווה, תגית 'palo alto' — אותה משרה",
+    "Camera System Student — כפילות של apple-200697196-0865: אותה כותרת (Camera System Student), הרצליה, אותם כישורים (Matlab, Python, C/C++/C#/Objective-C, Tableau)",
+    "R&D Geometry Creo Intern — כפילות של hiremetech-152067288: אותה כותרת (R&D Geometry Creo Intern), הרצליה, Creo — אותה משרה שפורסמה מחדש",
+    "Social Media Specialist AI, Tech & Brand – Student — כפילות של smartrecruiters-wix-744000164124159: אותה כותרת מלאה (Social Media Specialist AI, Tech & Brand – Student), תל אביב — משרת Wix",
+    "Social Media Specialist AI, Tech & Brand – Student — כפילות של smartrecruiters-wix-744000164124159: אותה כותרת מלאה, בכתובת נמל תל אביב 40 (משרדי Wix) — משרת Wix",
+    "Software Automation Student, Annapurna Labs — כפילות של amazon-10582178: אותה כותרת (Software Automation Student, Annapurna Labs), חיפה, Python/OOP/מבני נתונים — אותה משרה"
   ],
-  "brain_error": "Failed to authenticate: OAuth session expired and could not be refreshed",
-  "brain_filtered": 24,
-  "candidates": 64,
-  "closed": 0,
+  "brain_filtered": 9,
+  "candidates": 95,
+  "closed": 29,
   "compacted": 0,
   "down_sources": [],
-  "dry_days": 9,
+  "dry_days": 0,
   "duplicates_code": 0,
   "errors": [
     "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
@@ -35,15 +32,110 @@
     "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Cadence: FetchError: not JSON from https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs"
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה."
   ],
   "far": 0,
   "found_new": 0,
   "kind": "daily",
   "merged": 7,
-  "passed": 9,
+  "passed": 3,
   "prefiltered": [
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Yehud Monosson",
+      "reason": "תחום אחר (Mechanical בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Mechanical Engineering Student",
+      "url": "https://hiremetech.com/en-il/job/155160422"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya, Rehovot",
+      "reason": "תחום אחר (Supply Chain בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Supply Chain Student",
+      "url": "https://hiremetech.com/en-il/job/155212929"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Yokneam",
+      "reason": "תחום אחר (Signal Integrity בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Signal Integrity Intern",
+      "url": "https://hiremetech.com/en-il/job/155205760"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ramat Gan",
+      "reason": "תחום אחר (משאבי אנוש בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית למשאבי אנוש מנהל ומשק",
+      "url": "https://hiremetech.com/en-il/job/155271575"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "דרך יצחק רבין 1, בניין A, גלובל טאוורס, פתח תקווה 4925110, Petah Tikva",
+      "reason": "תחום אחר (NOC בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "NOC Engineer Student",
+      "url": "https://hiremetech.com/en-il/job/155057584"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קפלן 23, הקריה, תל אביב-יפו 6473424, ית",
+      "reason": "תחום אחר (ביטחון בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "משרה מס' (129/26): למשרד הביטחון דרוש/ה סטודנט/ית לסיוע באגף חיילים משוחררים ומילואים",
+      "url": "https://hiremetech.com/en-il/job/155059366"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Raanana, Israel",
+      "reason": "תחום אחר (QA בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "QA Student",
+      "url": "https://hiremetech.com/en-il/job/155105337"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "המדע 5, פארק המדע / קריית ויצמן, רחובות 7670305, Rehovot",
+      "reason": "תחום אחר (Supply Chain בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Supply Chain Student",
+      "url": "https://hiremetech.com/en-il/job/155205096"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (משאבי אנוש בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית למשאבי אנוש",
+      "url": "https://hiremetech.com/en-il/job/155218129"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קפלן 23, הקריה, תל אביב-יפו 6473424, ית",
+      "reason": "תחום אחר (ביטחון בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "משרה מס' (130/26): למשרד הביטחון דרוש/ה סטודנט/ית לסיוע ביח' למלגות ותעסוקה",
+      "url": "https://hiremetech.com/en-il/job/155059365"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "רחוב בנק ישראל 2, קריית בן גוריון, ירושלים",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית זמני/ת ביחידה לפניות הציבור ולבקרה צרכנית, בחטיבת הפיקוח על הבנקים (סטודנט)",
+      "url": "https://hiremetech.com/en-il/job/155047148"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (משפטי בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "התמחות בלשכה המשפטית של רפאל (מועדי מרץ / ספטמבר 2028)",
+      "url": "https://hiremetech.com/en-il/job/154936496"
+    },
     {
       "company": "חסוי — דרך HireMeTech",
       "location": "Yehud Monosson",
@@ -141,11 +233,12 @@
       "url": "https://hiremetech.com/en-il/job/154936496"
     }
   ],
-  "prefiltered_count": 12,
-  "removed": 0,
-  "sources_read": 32,
+  "prefiltered_count": 24,
+  "removed": 70,
+  "retry_pass": true,
+  "sources_read": 33,
   "sources_total": 39,
-  "summary": "9 עברו · 24 סוננו ע\"י המוח · 12 סוננו בקוד · 7 כפילויות · 12 ממתינות",
-  "to_brain": 40,
+  "summary": "3 עברו · 9 סוננו ע\"י המוח · 24 סוננו בקוד · 7 כפילויות · 0 ממתינות",
+  "to_brain": 59,
   "warnings": []
 }

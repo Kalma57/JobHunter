@@ -26,6 +26,11 @@
       "at": "2026-10-16T06:10:08.245Z",
       "note": "",
       "status": "hold"
+    },
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -72,7 +77,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "hold",
+  "status": "closed",
   "title": "Software Engineer Intern",
   "url": "https://juniors.hiremetech.com/job/150407544",
   "work_mode": null
