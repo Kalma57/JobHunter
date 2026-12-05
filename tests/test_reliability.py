@@ -149,3 +149,28 @@ def test_hiremetech_new_address_and_page_layout():
     parsed = hiremetech.parse_job_page(page)
     assert parsed["description"].startswith("We build things.") and "Create a free account" not in parsed["description"]
     assert parsed["posted_at"] == "2026-12-03"
+
+
+def test_gone_jobs_from_job_boards(tmp_path):
+    """5/12/2026: hundreds of filtered HireMeTech/JobMaster jobs stayed after the job was taken down. Their page
+    answers 410 then: a filtered one is deleted, others are closed; an open one is not asked again for a week."""
+    from datetime import date
+    from jobhunter import gone
+    board = {
+        "a": {"status": "filtered", "url": "https://juniors.hiremetech.com/job/1"},
+        "b": {"status": "new", "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=2"},
+        "c": {"status": "filtered", "url": "https://hiremetech.com/en-il/job/3"},
+        "d": {"status": "applied", "url": "https://hiremetech.com/en-il/job/4"},
+        "e": {"status": "filtered", "url": "https://www.amazon.jobs/en/jobs/5"},
+    }
+    asked = []
+    def status(url):
+        asked.append(url)
+        return 200 if url.endswith("/3") else 410
+    (tmp_path / "plan").mkdir()
+    closable = {"new", "filtered", "hold", "not_interested"}
+    assert sorted(gone.find_gone(board, tmp_path, date(2026, 12, 5), closable, status, pause=0)) == ["a", "b"]
+    assert "https://hiremetech.com/en-il/job/1" in asked and len(asked) == 3  # not applied, not company sites
+    asked.clear()
+    gone.find_gone(board, tmp_path, date(2026, 12, 8), closable, status, pause=0)
+    assert not any(u.endswith("/3") for u in asked)  # found open 3 days ago

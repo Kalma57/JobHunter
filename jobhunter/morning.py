@@ -326,6 +326,17 @@ def prepare(state: Path, board_dir: Path, today: date, limit: int = DAILY_LIMIT,
     plan = build_plan(board, todays, today)
     plan["backlog"] = len(rest)
     plan["closures"] = find_closures(board, state, today)
+    if run_agents:  # the job boards' own pages say when a job is gone (jobhunter/gone.py)
+        from jobhunter.gone import find_gone
+        taken = {c["board_id"] for c in plan["closures"]} | set(plan["removals"])
+        for board_id in find_gone(board, state, today, CLOSABLE):
+            if board_id in taken:
+                continue
+            if board[board_id].get("status") == "filtered":
+                plan["removals"].append(board_id)
+            else:
+                plan["closures"].append({"board_id": board_id,
+                                         "update": _closed(board[board_id], today, "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)")})
     _write_json(plan_dir / f"{today.isoformat()}.json", plan)
 
     brain, writes, counts = split_plan(plan, board, today)
