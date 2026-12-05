@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:154936874",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/154936874",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "רפרנט/ית קשרי לקוחות, משרת סטודנט.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "'5 days ago' מתאריך האיסוף"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "גבעתיים",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-30",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "קשרי לקוחות — שירות, תחום אחר"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/154936874"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "רפרנט.ית קשרי לקוחות | משרת סטודנט",
+  "url": "https://hiremetech.com/en-il/job/154936874",
+  "work_mode": null
+}

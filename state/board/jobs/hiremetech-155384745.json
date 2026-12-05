@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:155384745",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155384745",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית להנדסת Signal & Power Integrity.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "'3 days ago' מתאריך האיסוף",
+    "scope": "תגית האתר 'Part-time'"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "ירושלים",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-02",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "חומרה (Signal/Power Integrity) — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155384745"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Student Signal and Power Integrity Engineer",
+  "url": "https://hiremetech.com/en-il/job/155384745",
+  "work_mode": null
+}

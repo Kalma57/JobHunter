@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39286056",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39286056/71a5c7c5/",
+  "company": "Elbit Systems",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מומחה מבצעי ימי שמגדיר CONOPS ותרחישי משימה למערכות ימיות מתקדמות באלביט, חטיבת מערכות ימיות.",
+  "education": "סטודנט/ית לתואר ראשון או שני",
+  "employment": "חלקית",
+  "experience": "ניסיון מבצעי משמעותי בחיל הים",
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "לא כתוב מפורשות; עבודה בחטיבה בחיפה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "salary",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-03",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד מבצעי ימי (לא פיתוח), 4 ימים בשבוע, וחיפה בצפון"
+  },
+  "requirements_adv": [
+    "ניסיון בפיתוח CONOPS והגדרת מערכות"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר",
+    "לפחות 4 ימים בשבוע",
+    "ניסיון מבצעי ימי / קורס חובלים",
+    "אנגלית ברמה גבוהה"
+  ],
+  "salary": null,
+  "scope": "לפחות 4 ימים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39286056/71a5c7c5/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "Student Naval Operational Specialist",
+  "url": "https://www.drushim.co.il/job/39286056/71a5c7c5/",
+  "work_mode": "משרד"
+}

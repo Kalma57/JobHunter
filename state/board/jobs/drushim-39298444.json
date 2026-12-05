@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39298444",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39298444/0af78a4e/",
+  "company": "תומר חברה ממשלתית",
+  "deadline": null,
+  "degree_time": null,
+  "description": "ריכוז והוצאת דגימות חומרי גלם למעבדות, רישומים וכתיבת הוראות עבודה ובטיחות.",
+  "education": "סטודנט/ית לתואר ראשון; כימיה/חומרים — יתרון",
+  "employment": "חלקית",
+  "experience": "ללא ניסיון",
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "עבודה פיזית במחסנים"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רמלה",
+  "not_stated": [
+    "salary",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-05",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד לוגיסטיקה/מחסנים — תחום אחר"
+  },
+  "requirements_adv": [
+    "סטודנט/ית לכימיה/חומרים שנה א'",
+    "הכרת תהליכי לוגיסטיקה"
+  ],
+  "requirements_must": [
+    "12 שנות לימוד",
+    "סטודנט/ית לתואר ראשון",
+    "יכולת עבודה פיזית מאומצת"
+  ],
+  "salary": null,
+  "scope": "משרה חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39298444/0af78a4e/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "לחברה ממשלתית דרוש/ה סטודנט/ית למחסנים",
+  "url": "https://www.drushim.co.il/job/39298444/0af78a4e/",
+  "work_mode": "משרד"
+}

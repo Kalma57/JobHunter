@@ -1,6 +1,9 @@
 {
   "agent_id": "smartrecruiters:wix:744000164124159",
-  "alerts": [],
+  "alerts": [
+    "אוחדה עם משרה דומה — בדוק",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
   "apply_instructions": null,
   "apply_url": "https://jobs.smartrecruiters.com/Wix2/744000164124159-social-media-specialist-ai-tech-brand-student?oga=true",
   "company": "Wix",
@@ -60,6 +63,16 @@
       "date": "2026-11-28",
       "source": "smartrecruiters:wix",
       "url": "https://jobs.smartrecruiters.com/Wix2/744000164124159-social-media-specialist-ai-tech-brand-student"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/154891710"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/154890977"
     }
   ],
   "source": "smartrecruiters:wix",

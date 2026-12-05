@@ -1,0 +1,67 @@
+{
+  "agent_id": "jobmaster:9939408",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-JobMaster, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9939408",
+  "company": "חסוי — דרך JobMaster",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מזכיר/ה בלשכת מנכ\"ל בחברת בנייה: ניהול יומן, טלפונים ואירוח.",
+  "education": null,
+  "employment": "קבועה",
+  "experience": "ניסיון אדמיניסטרטיבי בלשכת מנכ\"ל — חובה",
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "'משרה מלאה' בחברה גדולה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "אור יהודה",
+  "not_stated": [
+    "salary",
+    "education",
+    "degree_time",
+    "deadline",
+    "posted_at",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "אדמיניסטרציה במשרה מלאה — תחום אחר"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "ניסיון בלשכת מנכ\"ל",
+    "אנגלית טובה",
+    "Office"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה, א'-ה', משמרות בוקר וערב",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9939408"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "סטודנט/ית?אוהב/ת שהכול מתוקתק? בוא/י לעבוד בלשכת מנכ\"ל!",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9939408",
+  "work_mode": "משרד"
+}

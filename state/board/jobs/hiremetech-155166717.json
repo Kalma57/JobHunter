@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:155166717",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech (מקור LinkedIn), המעסיק חסוי",
+    "לא בטוח: האתר מתייג 'Full-time' — אם זו משרה מלאה היא נפסלת; אין טקסט לאמת",
+    "ייתכן שזו אותה משרה כמו hiremetech-155057870 (אותה כותרת ועיר)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155166717",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לפיתוח תוכנה באשדוד; פרטי המשרה מוסתרים באתר.",
+  "education": null,
+  "employment": null,
+  "experience": "0+ שנים (לפי האתר)",
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "'2 days ago' מתאריך האיסוף"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "אשדוד",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-03",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "סטודנט לפיתוח תוכנה בדרום; דרישות החובה לא צוינו"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155166717"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "סטודנט/ית לפיתוח תוכנה",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155166717",
+  "work_mode": null
+}

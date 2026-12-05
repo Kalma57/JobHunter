@@ -1,0 +1,84 @@
+{
+  "agent_id": "amazon:10619929",
+  "alerts": [
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://account.amazon.jobs/jobs/10619929/apply",
+  "company": "Amazon",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בהנדסת נתונים בצוות Prime Video Sports: פייפליינים, בדיקות איכות דאטה, מחסני נתונים, דשבורדים וכלי AI לאוטומציה של הדאטה.",
+  "education": "סטודנט/ית לתואר ראשון או שני במדעי המחשב, הנדסת מחשבים, הנדסת נתונים, תעשייה וניהול, מערכות מידע, סטטיסטיקה, מתמטיקה או תחום דומה",
+  "employment": "זמנית",
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "התמחות של לפחות שנה",
+    "work_mode": "'Hybrid working (team dependent)' ברשימת ההטבות"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-03",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "Java",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד הנדסת נתונים (ETL, מחסני נתונים, דשבורדים) — מוחרג בחיפוש"
+  },
+  "requirements_adv": [
+    "תואר שני",
+    "Hadoop / Spark",
+    "בניית סוכני AI בפרודקשן",
+    "ידע בדאטה של ספורט"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון או שני בתחום טכני",
+    "SQL ברמה מתקדמת",
+    "מידול נתונים ובניית ETL",
+    "הבנת מושגי AI (סוכנים, RAG, MCP)",
+    "שפת סקריפטים (Python, Java או R)"
+  ],
+  "salary": null,
+  "scope": "חלקית, לפחות 3 ימים בשבוע, לפחות שנה",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155321895"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "Data Engineer Intern",
+  "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern",
+  "work_mode": "היברידי"
+}

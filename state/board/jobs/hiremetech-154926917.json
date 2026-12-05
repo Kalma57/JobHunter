@@ -1,0 +1,75 @@
+{
+  "agent_id": "hiremetech:154926917",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי",
+    "לא בטוח: אחת התגיות היא 'automation testing' — אם זו אוטומציית בדיקות (QA) היא מוחרגת; אין טקסט לאמת",
+    "האתר מציג 'Not available now' — ייתכן שההגשה סגורה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/154926917",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית למהנדס אוטומציה; לפי התגיות Python, OOP, כלי פיתוח מבוססי AI (Claude Code), AWS ו-Linux.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "'5 days ago' מתאריך האיסוף",
+    "scope": "תגית האתר 'Part-time'"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רמת גן",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-30",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "rank": "high",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט חלקית במרכז עם Python ו-AI; ייתכן שזו אוטומציית בדיקות"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/154926917"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Automation Engineer - Student Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/154926917",
+  "work_mode": null
+}

@@ -1,6 +1,8 @@
 {
   "agent_id": "apple:200697196-0865",
-  "alerts": [],
+  "alerts": [
+    "אוחדה עם משרה דומה — בדוק"
+  ],
   "apply_instructions": null,
   "apply_url": "https://jobs.apple.com/en-us/details/200697196-0865/camera-system-student",
   "company": "Apple",
@@ -67,6 +69,11 @@
       "date": "2026-12-01",
       "source": "apple:apple",
       "url": "https://jobs.apple.com/en-us/details/200697196-0865/camera-system-student"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155056827"
     }
   ],
   "source": "apple:apple",

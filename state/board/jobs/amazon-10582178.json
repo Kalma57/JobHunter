@@ -2,7 +2,8 @@
   "agent_id": "amazon:10582178",
   "alerts": [
     "סתירה במודעה: 'לפחות 3 סמסטרים לסיום' לצד 'graduating in 2026'",
-    "תשתית אוטומציה — ייתכן שמדובר באוטומציית בדיקות; כדאי לבדוק"
+    "תשתית אוטומציה — ייתכן שמדובר באוטומציית בדיקות; כדאי לבדוק",
+    "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": "לצרף גיליון ציונים יחד עם קו\"ח בקובץ PDF אחד",
   "apply_url": "https://account.amazon.jobs/jobs/10582178/apply",
@@ -62,6 +63,11 @@
       "date": "2026-10-20",
       "source": "amazon:amazon",
       "url": "https://www.amazon.jobs/en/jobs/10582178/software-automation-student-annapurna-labs"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155165583"
     }
   ],
   "source": "amazon:amazon",

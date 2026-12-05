@@ -2,7 +2,8 @@
   "agent_id": "hiremetech:152067288",
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר",
-    "מפרסם ≠ מעסיק: חברה חסויה דרך HireMeTech"
+    "מפרסם ≠ מעסיק: חברה חסויה דרך HireMeTech",
+    "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152067288",
@@ -64,6 +65,11 @@
       "date": "2026-11-09",
       "source": "hiremetech:juniors",
       "url": "https://juniors.hiremetech.com/job/152067288"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155056745"
     }
   ],
   "source": "hiremetech:juniors",

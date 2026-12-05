@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:154934782",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק Intel לפי הכותרת"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/154934782",
+  "company": "Intel — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית הנדסאי/ת במפעל אינטל בקריית גת.",
+  "education": "סטודנט/ית להנדסאות",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-05",
+  "history": [
+    {
+      "at": "2026-12-05T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "education": "מהכותרת 'Practical Engineering Student'",
+    "posted_at": "'5 days ago' מתאריך האיסוף",
+    "scope": "תגית האתר 'Part-time'"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "קריית גת",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-30",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "הנדסאות במפעל ייצור שבבים — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-05",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/154934782"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Practical Engineering Student for Intel Kiryat Gat",
+  "url": "https://hiremetech.com/en-il/job/154934782",
+  "work_mode": null
+}
