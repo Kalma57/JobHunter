@@ -14,6 +14,11 @@
       "at": "2026-10-10T15:15:11Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-03, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -37,7 +42,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "filtered",
+  "status": "closed",
   "title": "Lab Technician Student, Annapurna Labs",
   "url": "https://www.amazon.jobs/en/jobs/10551712/lab-technician-student-annapurna-labs",
   "work_mode": null

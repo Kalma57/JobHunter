@@ -20,6 +20,11 @@
       "at": "2026-10-16T06:13:50.154Z",
       "note": "נמצא בחיפה",
       "status": "not_interested"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-03, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -44,7 +49,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "not_interested",
+  "status": "closed",
   "title": "Software Development Student, EFA Annapurna Labs",
   "url": "https://www.amazon.jobs/en/jobs/10558894/software-development-student-efa-annapurna-labs",
   "work_mode": null

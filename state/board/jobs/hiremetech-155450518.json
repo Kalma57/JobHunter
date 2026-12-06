@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:155450518",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, שם החברה חסוי",
+    "ייתכן שזו אותה משרה כמו hiremetech-153806356 / hiremetech-155494423 / hiremetech-155475995, אבל הטקסט חסר ולכן לא סומנה ככפילות"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155450518",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "עורך/ת דין (Associate) במחלקת הייטק, עסקאות חוצות גבולות ומיזוגים ורכישות. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-06",
+  "history": [
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"3h ago\" ביום האיסוף 2026-12-06"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-06",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — עריכת דין (משפטים), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-06",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155450518"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Associate – Hi-Tech, Cross-Border And M&A",
+  "url": "https://hiremetech.com/en-il/job/155450518",
+  "work_mode": null
+}

@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:155281112",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech (מקור LinkedIn), שם החברה חסוי",
+    "לא בטוח: משרת ג'וניור — לא ידוע אם מתאימה לסטודנטים, מה ההיקף ומה הניסיון הנדרש; ייתכן שזו משרה מלאה לבוגרים"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155281112",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפתח/ת Web ג'וניור בתל אביב. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-06",
+  "history": [
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"2 days ago\" ביום האיסוף 2026-12-06"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-04",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח Web במרכז; רמה והיקף לא צוינו בטקסט (מוסתר) — עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-06",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155281112"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Junior Web Developer",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155281112",
+  "work_mode": null
+}

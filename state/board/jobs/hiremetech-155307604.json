@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:155307604",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "סתירה במיקום: הכתובת בטירת כרמל, אבל האתר מציין Tel Aviv — הכתובת המפורשת קובעת",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, שם החברה חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155307604",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מהנדס/ת תוכנה ל-Firmware / מערכות משובצות, ג'וניור. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "far": true,
+  "first_seen": "2026-12-06",
+  "history": [
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"1 day ago\" ביום האיסוף 2026-12-06"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "טירת כרמל (נחום חת 5)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-05",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "רחוקה — טירת כרמל (אזור חיפה, צפון); רמה והיקף לא ידועים כי הטקסט מוסתר"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-06",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155307604"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Junior Firmware SW Engineer",
+  "url": "https://hiremetech.com/en-il/job/155307604",
+  "work_mode": null
+}

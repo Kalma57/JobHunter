@@ -16,6 +16,11 @@
       "at": "2026-11-18T07:00:00Z",
       "note": "נמצא ע\"י lever:mobileye",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-02, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -67,7 +72,7 @@
     }
   ],
   "source": "lever:mobileye",
-  "status": "filtered",
+  "status": "closed",
   "title": "NPI Logistic and Operations Student - Radar",
   "url": "https://jobs.eu.lever.co/mobileye/2aa6daf7-93a0-4053-ae47-6d4d5f6bcebc",
   "work_mode": "משרד"

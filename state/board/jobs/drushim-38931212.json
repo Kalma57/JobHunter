@@ -18,6 +18,11 @@
       "at": "2026-11-17T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-02, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -63,7 +68,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "דרוש\\ה מפעיל/ת GIS וCAD במשרד ממשלתי",
   "url": "https://www.drushim.co.il/job/38931212/74954403/",
   "work_mode": null

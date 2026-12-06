@@ -16,6 +16,11 @@
       "at": "2026-11-08T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-05, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -61,7 +66,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "סטודנט/ית להנדסת מכונות/חשמל - לפיתוח מערכות בקרה",
   "url": "https://www.drushim.co.il/job/38993703/605555be/",
   "work_mode": "בשטח"

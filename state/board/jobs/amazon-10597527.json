@@ -20,6 +20,11 @@
       "at": "2026-11-16T07:00:00Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-11-30, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -76,7 +81,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "filtered",
+  "status": "closed",
   "title": "System Integration Student, SPIV team",
   "url": "https://www.amazon.jobs/en/jobs/10597527/system-integration-student-spiv-team",
   "work_mode": null

@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:155505389",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, שם החברה חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155505389",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מתמחה בייצור ואריזה בחברת ביוטכנולוגיה: הרכבת מוצרים לפי הוראות ושרטוטים ובדיקות איכות.",
+  "education": null,
+  "employment": null,
+  "experience": "ניסיון בייצור — יתרון, לא חובה",
+  "first_seen": "2026-12-06",
+  "history": [
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "ראש פינה",
+  "not_stated": [
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-06",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — ייצור ואריזה בביוטכנולוגיה, לא פיתוח תוכנה (וגם בצפון)"
+  },
+  "requirements_adv": [
+    "ניסיון בייצור"
+  ],
+  "requirements_must": [
+    "תשומת לב לפרטים",
+    "יכולת לעקוב אחר הוראות כתובות ולתעד נתונים",
+    "שימוש בסיסי במחשב ומייל",
+    "תקשורת טובה"
+  ],
+  "salary": null,
+  "scope": "משמרות של 9 שעות, ראשון-חמישי, בין 06:00 ל-18:00",
+  "sightings": [
+    {
+      "date": "2026-12-06",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155505389"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Operations Intern",
+  "url": "https://hiremetech.com/en-il/job/155505389",
+  "work_mode": "משרד"
+}

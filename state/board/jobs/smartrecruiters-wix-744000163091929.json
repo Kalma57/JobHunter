@@ -16,6 +16,11 @@
       "at": "2026-11-23T07:00:00Z",
       "note": "נמצא ע\"י smartrecruiters:wix",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-11-29, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -60,7 +65,7 @@
     }
   ],
   "source": "smartrecruiters:wix",
-  "status": "filtered",
+  "status": "closed",
   "title": "Travel Coordinator (Student)",
   "url": "https://jobs.smartrecruiters.com/Wix2/744000163091929-travel-coordinator-student-",
   "work_mode": "משרד"

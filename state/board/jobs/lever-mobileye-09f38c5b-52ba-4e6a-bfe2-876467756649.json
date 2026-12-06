@@ -1,0 +1,72 @@
+{
+  "agent_id": "lever:mobileye:09f38c5b-52ba-4e6a-bfe2-876467756649",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.eu.lever.co/mobileye/09f38c5b-52ba-4e6a-bfe2-876467756649/apply",
+  "company": "Mobileye",
+  "deadline": null,
+  "degree_time": "לפחות 3 סמסטרים לסיום התואר",
+  "description": "סטודנט/ית לפיתוח כלי Python, צינורות נתונים, כלי ניתוח וויזואליזציה ואוטומציה של תהליכי תיוג עבור צוות ה-Driver Monitoring System.",
+  "education": "סטודנט/ית לתואר ראשון/שני במדעי המחשב, הנדסת תוכנה או הנדסת מחשבים",
+  "employment": null,
+  "experience": "לא נדרש ניסיון מקצועי; ניסיון בתכנות Python ועבודה עם סוכני קוד AI",
+  "far": true,
+  "first_seen": "2026-12-06",
+  "history": [
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "נמצא ע\"י lever:mobileye",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-02",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "רחוקה — חיפה (צפון); שאר הדרישות מתאימות (סטודנט, 40% משרה, Python ו-AI)"
+  },
+  "requirements_adv": [
+    "Linux ו-Git",
+    "pandas",
+    "SQL ומסדי נתונים"
+  ],
+  "requirements_must": [
+    "סטודנט/ית ל-BSc/MSc במדעי המחשב, הנדסת תוכנה או הנדסת מחשבים",
+    "לפחות 3 סמסטרים לסיום",
+    "זמינות ל-40% משרה לפחות",
+    "ניסיון בתכנות Python",
+    "ניסיון מעשי עם סוכני קוד AI"
+  ],
+  "salary": null,
+  "scope": "לפחות 40% משרה",
+  "sightings": [
+    {
+      "date": "2026-12-06",
+      "source": "lever:mobileye",
+      "url": "https://jobs.eu.lever.co/mobileye/09f38c5b-52ba-4e6a-bfe2-876467756649"
+    }
+  ],
+  "source": "lever:mobileye",
+  "status": "filtered",
+  "title": "Software Engineering Student",
+  "url": "https://jobs.eu.lever.co/mobileye/09f38c5b-52ba-4e6a-bfe2-876467756649",
+  "work_mode": null
+}

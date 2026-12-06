@@ -20,6 +20,11 @@
       "at": "2026-11-09T07:00:00Z",
       "note": "נמצא ע\"י hiremetech:juniors",
       "status": "new"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "המשרה הוסרה מאתר המשרות (העמוד שלה לא קיים יותר)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -68,7 +73,7 @@
     }
   ],
   "source": "hiremetech:juniors",
-  "status": "new",
+  "status": "closed",
   "title": "Algorithms Student in the fields of Comp[uter Vision]",
   "url": "https://juniors.hiremetech.com/job/152065648",
   "work_mode": null

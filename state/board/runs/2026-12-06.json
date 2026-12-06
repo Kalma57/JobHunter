@@ -1,0 +1,162 @@
+{
+  "after_prefilter": 16,
+  "at": "2026-12-06T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "Software Engineering Student — לא כפילות",
+    "Data Insights Analyst (Entry / Junior) — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Data Insights Analyst (Entry / Junior) — לא כפילות"
+  ],
+  "brain_filtered": 14,
+  "candidates": 31,
+  "closed": 18,
+  "compacted": 0,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0"
+  ],
+  "far": 2,
+  "found_new": 31,
+  "kind": "weekly",
+  "merged": 0,
+  "passed": 2,
+  "prefiltered": [
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Product Quality Manager",
+      "url": "https://jobs.nvidia.com/careers/job/893399060406"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior Product Quality Manager",
+      "url": "https://jobs.nvidia.com/careers/job/893399060413"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "תחום אחר (Electrical Engineering בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Electrical Engineering Graduate",
+      "url": "https://hiremetech.com/en-il/job/155505521"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "רמת גן",
+      "reason": "תחום אחר (Help Desk בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Help Desk Technician | Entry Level",
+      "url": "https://hiremetech.com/en-il/job/155505336"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "תחום אחר (QA בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Junior Full Stack Developer (QA Automation)",
+      "url": "https://hiremetech.com/en-il/job/155505308"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "משרה בכירה (Manager בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Junior Project Manager",
+      "url": "https://hiremetech.com/en-il/job/155476728"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Israel",
+      "reason": "תחום אחר (Marketing בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Marketing Intern",
+      "url": "https://hiremetech.com/en-il/job/155492720"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "HaHarash St 20, Tel Aviv-Yafo, 6761310, Israel",
+      "reason": "תחום אחר (Business Development בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Business Development & Marketing Associate",
+      "url": "https://hiremetech.com/en-il/job/155494426"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Herzliya",
+      "reason": "תחום אחר (Support Associate בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Support Associate",
+      "url": "https://hiremetech.com/en-il/job/155469709"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "HaHarash St 20, Tel Aviv-Yafo, 6761310, Israel",
+      "reason": "תחום אחר (Business Development בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Business Development & Marketing Associate",
+      "url": "https://hiremetech.com/en-il/job/155470835"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "West Bank & Gaza",
+      "reason": "תחום אחר (Human Resources בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Human Resources Associate SC-6 | Gaza, Palestine",
+      "url": "https://hiremetech.com/en-il/job/155480094"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "תובל 40, רמת גן 5252247, Netanya",
+      "reason": "משרה בכירה (Manager בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Junior Product Manager & System Analyst!",
+      "url": "https://hiremetech.com/en-il/job/155296157"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Jerusalem",
+      "reason": "תחום אחר (נהג בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "נהג/ת חלוקה עד 12 ט' לחברה מובילה-עבודת לילה-תקן 1 חדרה תקן 1 ירושלים",
+      "url": "https://hiremetech.com/en-il/job/155305803"
+    },
+    {
+      "company": "Apple",
+      "location": "Herzliya, Israel",
+      "reason": "תחום אחר (Design Verification בשם המשרה)",
+      "source": "apple:apple",
+      "title": "Junior Design Verification Engineer",
+      "url": "https://jobs.apple.com/en-us/details/200696958-0865/junior-design-verification-engineer"
+    },
+    {
+      "company": "Apple",
+      "location": "Haifa, Israel",
+      "reason": "תחום אחר (Design Verification בשם המשרה)",
+      "source": "apple:apple",
+      "title": "Junior Design Verification Engineer",
+      "url": "https://jobs.apple.com/en-us/details/200696958-1451/junior-design-verification-engineer"
+    }
+  ],
+  "prefiltered_count": 15,
+  "removed": 63,
+  "sources_read": 33,
+  "sources_total": 39,
+  "summary": "2 עברו · 14 סוננו ע\"י המוח · 15 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 16,
+  "warnings": []
+}

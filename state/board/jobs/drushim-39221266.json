@@ -16,6 +16,11 @@
       "at": "2026-11-27T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-11-29, לא הופיעה בסריקה השבועית של 2026-12-06)",
+      "status": "closed"
     }
   ],
   "inferred": {
@@ -55,7 +60,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "מתחילים לבנות את הקריירה כבר במהלך הלימודים",
   "url": "https://www.drushim.co.il/job/39221266/c378e832/",
   "work_mode": "בשטח"

@@ -1,0 +1,67 @@
+{
+  "agent_id": "workday:hp:3169982-1",
+  "alerts": [
+    "המשרה מוגדרת לשנתיים עם אופציה להארכה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Order-Fulfillment_3169982-1",
+  "company": "HP (HP Indigo)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תפעול הזמנות מקצה לקצה בצוות Sales Operations של HP Indigo: מעקב משלוחים, תיאום עם תכנון ולוגיסטיקה.",
+  "education": "תואר ראשון בהנדסת תעשייה וניהול או לוגיסטיקה",
+  "employment": "זמנית",
+  "experience": "לא נדרש (ניסיון בשרשרת אספקה — יתרון)",
+  "first_seen": "2026-12-06",
+  "history": [
+    {
+      "at": "2026-12-06T07:00:00Z",
+      "note": "נמצא ע\"י workday:hp",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "נס ציונה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-23",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר ותואר גמור — תפעול/לוגיסטיקה לבוגרי תעשייה וניהול, משרה מלאה"
+  },
+  "requirements_adv": [
+    "ניסיון בשרשרת אספקה או שילוח",
+    "היכרות עם BI או כלי AI"
+  ],
+  "requirements_must": [
+    "תואר ראשון בהנדסת תעשייה וניהול או לוגיסטיקה",
+    "אנגלית שוטפת",
+    "Excel ברמה טובה"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-06",
+      "source": "workday:hp",
+      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Order-Fulfillment_3169982-1"
+    }
+  ],
+  "source": "workday:hp",
+  "status": "filtered",
+  "title": "Order Fulfillment",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Order-Fulfillment_3169982-1",
+  "work_mode": null
+}
