@@ -1,0 +1,74 @@
+{
+  "agent_id": "hiremetech:155515775",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים; יש רק שם, מיקום ותגיות (claude, openai, computer vision, excel, microsoft 365, process improvement)",
+    "לא בטוח — לא ברור אם התפקיד הוא פיתוח (קוד) או הטמעת כלים / שיפור תהליכים בלי פיתוח. תפקיד גבולי — אתה מחליט.",
+    "באתר מופיע \"Not available now\" — ייתכן שהמשרה כבר לא פתוחה להגשה; כדאי לבדוק",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155515775",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית להטמעת כלי AI ואוטומציה (לפי שם התפקיד). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-07",
+  "history": [
+    {
+      "at": "2026-12-07T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "scope": "מתגית Part-time באתר, לא מטקסט המודעה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "בני ברק",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "עוברת בספק — משרת סטודנט חלקית עם AI במרכז; לא ברור אם זה פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית (לפי האתר)",
+  "sightings": [
+    {
+      "date": "2026-12-07",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155515775"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "AI & Automation Implementer – Student Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155515775",
+  "work_mode": null
+}

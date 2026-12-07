@@ -1,0 +1,85 @@
+{
+  "after_prefilter": 8,
+  "at": "2026-12-07T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 5,
+  "candidates": 14,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 1,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "NVIDIA: FetchError: HTTP 429 from https://jobs.nvidia.com/api/pcsx/search?domain=nvidia.com&query=&location=Israel&start=191"
+  ],
+  "far": 0,
+  "found_new": 14,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 2,
+  "prefiltered": [
+    {
+      "company": "בינת סמך",
+      "location": "שוהם, איירפורט סיטי",
+      "reason": "תחום אחר (NOC בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "מפעיל/ת NOC למתקן חדש ומתקדם בשוהם במשמרות 24/7",
+      "url": "https://www.drushim.co.il/job/39128299/e49c5e4d/"
+    },
+    {
+      "company": "Experis Academy",
+      "location": "תל אביב",
+      "reason": "משרה בכירה (Expert בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "הפכו ל-Data & BI Experts – לא נדרש ניסיון",
+      "url": "https://www.drushim.co.il/job/39317083/ea68f0e6/"
+    },
+    {
+      "company": "IBI בית השקעות",
+      "location": "תל אביב",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "מומחה/ית תמיכה טכנית ותפעול מערכות",
+      "url": "https://www.drushim.co.il/job/39315753/ce601239/"
+    },
+    {
+      "company": "אלטל טכנולוגיסטיקה",
+      "location": "אופקים, באר שבע, נתיבות, שדרות, אשקלון, אשדוד",
+      "reason": "תחום אחר (הנדסת ייצור בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "סטודנט/ית להנדסת ייצור-החלפה לחל\"ד עם אופציה להמשך",
+      "url": "https://www.drushim.co.il/job/39147242/a621965b/"
+    },
+    {
+      "company": "וואן פתרונות טכנולוגיים - BPO",
+      "location": "רמלה",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "דרוש /ה נציג /ת שירות ותפעול ברמלה - מתאים גם לסטודנטים",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9940406"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "ית",
+      "reason": "תחום אחר (ביטחון בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "משרה מס' (133/26): למשרד הביטחון דרוש/ה סטודנט/ית לסיוע ביחידה למימון וגבייה",
+      "url": "https://hiremetech.com/en-il/job/155513266"
+    }
+  ],
+  "prefiltered_count": 6,
+  "removed": 5,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "2 עברו · 5 סוננו ע\"י המוח · 6 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 7,
+  "warnings": []
+}

@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:155520851",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "כנראה עוד פרסום של התמחות הפטנטים של GNY (hiremetech-155533494)",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155520851",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בקניין רוחני / פטנטים (לפי תגיות). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-07",
+  "history": [
+    {
+      "at": "2026-12-07T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "description": "מהתגיות באתר (intellectual property, attorney, patent, litigation, due diligence), זהות לפרסום של GNY (hiremetech-155533494)"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "Tel Aviv",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד — קניין רוחני / פטנטים, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-07",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155520851"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position (מתמחה/ה בפטנטים)",
+  "url": "https://hiremetech.com/en-il/job/155520851",
+  "work_mode": null
+}

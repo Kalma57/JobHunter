@@ -1,0 +1,67 @@
+{
+  "agent_id": "hiremetech:155510121",
+  "alerts": [
+    "המודעה קטועה — יש רק את שם התפקיד",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק חסוי"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155510121",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית ב-PMO (משרד ניהול פרויקטים). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-07",
+  "history": [
+    {
+      "at": "2026-12-07T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "Petah Tikva",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-06",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר: PMO (ניהול פרויקטים), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-07",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155510121"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "PMO Student",
+  "url": "https://hiremetech.com/en-il/job/155510121",
+  "work_mode": null
+}

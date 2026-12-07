@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:155533494",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק לפי הטקסט הוא משרד עורכי הדין GNY"
+  ],
+  "apply_instructions": "להגיש קו\"ח, גיליון ציונים ומכתב מקדים שמסביר את העניין בקניין רוחני",
+  "apply_url": "https://hiremetech.com/en-il/job/155533494",
+  "company": "GNY — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות כעורך/ת פטנטים במשרד עורכי הדין GNY, בצוות קניין רוחני.",
+  "education": "B.Sc לפחות, עדיף הנדסת מכונות / אווירונאוטיקה / חשמל / פיזיקה; ממוצע 80+ (מכללות 87+)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-07",
+  "history": [
+    {
+      "at": "2026-12-07T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "Tel Aviv",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-07",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד — התמחות בקניין רוחני / פטנטים, לא פיתוח תוכנה; דורש תואר גמור"
+  },
+  "requirements_adv": [
+    "תואר בהנדסת מכונות / אווירונאוטיקה / חשמל / פיזיקה",
+    "עניין בדיני קניין רוחני"
+  ],
+  "requirements_must": [
+    "תואר B.Sc לפחות",
+    "ממוצע 80+ מאוניברסיטה מובילה (87+ ממכללה)",
+    "אנגלית ועברית ברמה מצוינת",
+    "חשיבה אנליטית"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-07",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155533494"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position (מתמחה/ה בפטנטים — GNY)",
+  "url": "https://hiremetech.com/en-il/job/155533494",
+  "work_mode": null
+}
