@@ -1,0 +1,67 @@
+{
+  "agent_id": "jobmaster:9942322",
+  "alerts": [
+    "מפרסם ≠ מעסיק: מנפאואר מפרסמת בשם חברת פארם חסויה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9942322",
+  "company": "חסוי — דרך מנפאואר (חברת פארם מובילה)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "פרויקט זמני בשיווק, מכירות ופיתוח עסקי: איתור וגיוס בתי עסק למערך כרטיסי מתנה וניהול שיתופי פעולה מסחריים.",
+  "education": "סטודנט/ית; מנהל עסקים, שיווק או כלכלה — יתרון",
+  "employment": "זמנית",
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "הרצליה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — שיווק, מכירות ופיתוח עסקי, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "סטודנט/ית למנהל עסקים, שיווק או כלכלה"
+  ],
+  "requirements_must": [
+    "אוריינטציה מכירתית ויכולת שכנוע",
+    "שליטה טובה ב-Office וב-Excel"
+  ],
+  "salary": null,
+  "scope": "3 ימים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9942322"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "דרוש סטודנט/ית למשרת פיתוח עסקי בחברת פארם מובילה! | הרצליה",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9942322",
+  "work_mode": null
+}

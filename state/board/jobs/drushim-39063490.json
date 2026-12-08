@@ -1,0 +1,75 @@
+{
+  "agent_id": "drushim:39063490",
+  "alerts": [
+    "סתירה: האתר מציין 'משרה מלאה' ו'ניסיון 1-2 שנים', אבל הטקסט מדבר על שני ימים בשבוע לסטודנטים מכל שנות הלימוד — הטקסט קובע",
+    "תפקיד גבולי: עיקר העבודה Power Automate, Excel ו-Copilot — אוטומציה ארגונית ולא בהכרח פיתוח תוכנה; בדוק אם זה מעניין אותך",
+    "מיקום: הטקסט אומר 'מרכז הארץ' והאתר רחובות — העיר המדויקת לא ברורה",
+    "מפרסם ≠ מעסיק: אברא מגייסת לפרויקט בארגון מוביל שלא נוקב בשמו"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39063490/fa8a983a/",
+  "company": "אברא טכנולוגיות מידע בע\"מ",
+  "deadline": null,
+  "degree_time": "פתוחה לסטודנטים מכל שנות הלימוד",
+  "description": "יישום AI ואוטומציה בארגון מוביל (דרך אברא): זיהוי תהליכים ידניים, בניית אוטומציות ב-Power Automate ו-Excel, ופיתוח סוכני AI ופתרונות Copilot, כולל הטמעה ותמיכה במשתמשים.",
+  "education": "סטודנט/ית פעיל/ה לתואר בתחומי STEM (מדעים, טכנולוגיה, הנדסה או מתמטיקה)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "work_mode": "מהמשפט 'שני ימי עבודה פרונטליים בשבוע' — עבודה פיזית אצל הארגון"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "מרכז הארץ (באתר: רחובות)",
+  "not_stated": [
+    "employment",
+    "salary",
+    "experience",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-11",
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט ב-AI ואוטומציה במרכז, יומיים בשבוע — עוברת, אבל התפקיד גבולי (אוטומציה ארגונית) ולכן לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית פעיל/ה לתואר בתחומי STEM",
+    "ניסיון מעשי בשימוש בכלי AI כמו ChatGPT, Copilot או Claude",
+    "שליטה טובה ב-Excel ובכלי Microsoft 365",
+    "למידה עצמאית, יוזמה, פתרון בעיות ותקשורת טובה",
+    "זמינות לשני ימי עבודה פרונטליים בשבוע"
+  ],
+  "salary": null,
+  "scope": "שני ימי עבודה פרונטליים בשבוע, בתיאום עם הלימודים",
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39063490/fa8a983a/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "new",
+  "title": "סטודנט/ית למשרת מיישם/ת AI ואוטומציה",
+  "uncertain": true,
+  "url": "https://www.drushim.co.il/job/39063490/fa8a983a/",
+  "work_mode": "משרד"
+}

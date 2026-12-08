@@ -1,23 +1,17 @@
 {
-  "after_prefilter": 12,
+  "after_prefilter": 17,
   "at": "2026-12-08T07:00:00Z",
   "backlog": 0,
   "borderline": [
-    "סטודנט.ית למדמ\"ח /תוכנה/ מערכות מידע- תחום סימולציות — לא כפילות",
-    "Student Planner — לא כפילות",
-    "Software Engineer Student — לא כפילות",
-    "Algorithms Student in the fields of Comp — לא כפילות",
-    "Software Engineer Student — לא כפילות",
-    "Internship Software Engineer — לא כפילות",
-    "Software Engineer Student, Virtual Platforms, Annapurna Labs — כפילות של amazon-10622283: אותו שם משרה ייחודי (Software Engineer Student, Virtual Platforms, Annapurna Labs), אותו מיקום (תל אביב) ואותו מועד; ב-HireMeTech אין תיאור, אין סתירה",
-    "Software Engineer Student, Virtual Platforms, Annapurna Labs — כפילות של amazon-10622283: אותו שם משרה ייחודי (Software Engineer Student, Virtual Platforms, Annapurna Labs), אותו מיקום (תל אביב), תגית AWS; ב-HireMeTech אין תיאור, אין סתירה"
+    "Software Engineer Student, Virtual Platforms, Annapurna Labs — כפילות של amazon-10622283: אותה כותרת בדיוק (Software Engineer Student, Virtual Platforms, Annapurna Labs), אותו מיקום (תל אביב), פורסמה באותו יום; HireMeTech מסתיר את שם החברה אבל הכותרת כוללת Annapurna Labs, ואין סתירה",
+    "Software Engineer Student, Virtual Platforms, Annapurna Labs — כפילות של amazon-10622283: אותה כותרת בדיוק כולל Annapurna Labs, אותו מיקום (תל אביב), מתויגת aws ב-HireMeTech; אין סתירה למשרה של Amazon"
   ],
-  "brain_filtered": 4,
-  "candidates": 19,
+  "brain_filtered": 2,
+  "candidates": 36,
   "closed": 0,
   "compacted": 0,
   "down_sources": [],
-  "dry_days": 1,
+  "dry_days": 0,
   "duplicates_code": 0,
   "errors": [
     "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
@@ -25,15 +19,13 @@
     "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Drushim: FetchError: network error from https://webapi.drushim.co.il/api/jobs/search?searchterm=%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98&catdir=5&page=4: <urlopen error [Errno 11001] getaddrinfo failed>",
-    "JobMaster: FetchError: network error from https://www.jobmaster.co.il/jobs/q-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/: <urlopen error [Errno 11001] getaddrinfo failed>"
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה."
   ],
-  "far": 1,
-  "found_new": 19,
+  "far": 0,
+  "found_new": 27,
   "kind": "daily",
   "merged": 2,
-  "passed": 6,
+  "passed": 1,
   "prefiltered": [
     {
       "company": "Marvell",
@@ -90,13 +82,110 @@
       "source": "hiremetech:juniors",
       "title": "סטודנט.ית לשיווק",
       "url": "https://hiremetech.com/en-il/job/155558220"
+    },
+    {
+      "company": "Marvell",
+      "location": "Yokneam",
+      "reason": "תחום אחר (Signal Integrity בשם המשרה)",
+      "source": "workday:marvell",
+      "title": "Signal Integrity Intern",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (חשבונאות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לכלכלה/חשבונאות/מנהל עסקים לאגף משאבי אנוש לשכר ויחסי עבודה לעבודה בחיפה",
+      "url": "https://hiremetech.com/en-il/job/155537268"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya, Rehovot",
+      "reason": "תחום אחר (Supply Chain בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Supply Chain Student",
+      "url": "https://hiremetech.com/en-il/job/155569289"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Israel",
+      "reason": "תחום אחר (Accounting בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Accounting Intern / Executive Assistant - Active Students Only",
+      "url": "https://hiremetech.com/en-il/job/155576625"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (רכש בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "קניין.ית רכש תפעולי - משרת סטודנט.ית",
+      "url": "https://hiremetech.com/en-il/job/155559343"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Nof HaGalil",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית למנהל עסקים / שיווק",
+      "url": "https://hiremetech.com/en-il/job/155558221"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Lod",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית לשיווק",
+      "url": "https://hiremetech.com/en-il/job/155558220"
+    },
+    {
+      "company": "גב מערכות בע\"מ",
+      "location": "נשר, קריית אתא, קריית ביאליק, טירת כרמל, קריית מוצקין, חיפה, קריית חיים",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ת שירות ותמיכה למותגים הכי חכמים!",
+      "url": "https://www.drushim.co.il/job/39293143/7c1c13e9/"
+    },
+    {
+      "company": "חסוי — דרך דרושים",
+      "location": "גבעתיים, ראש העין, פתח תקווה, רמת גן, גבעת שמואל, הוד השרון, בני ברק, תל אביב",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "איש תמיכה טכנית בפ\"ת-שכר גבוה ואופציה להיברידי!",
+      "url": "https://www.drushim.co.il/job/39333822/b23526b3/"
+    },
+    {
+      "company": "חסוי — דרך דרושים",
+      "location": "נשר, חיפה, קריית מוצקין, קריית אתא, טירת כרמל, עכו, קריית ביאליק",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ת תמיכה טכנית בנשר- שכר גבוה + בונוסים!",
+      "url": "https://www.drushim.co.il/job/39333233/cc8b31be/"
+    },
+    {
+      "company": "חסוי — דרך דרושים",
+      "location": "ירושלים, מעלה אדומים, בית שמש, נווה אילן, ביתר עילית, אפרתה",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ת תמיכה טכנית בירושלים- שכר גבוה + בונוסים!",
+      "url": "https://www.drushim.co.il/job/39333157/7817b415/"
+    },
+    {
+      "company": "קורן טק טכנולוגיות",
+      "location": "יהוד",
+      "reason": "תחום אחר (תעשייה וניהול בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "סטודנט/ית להנדסת תעשייה וניהול לחברה בטחונית",
+      "url": "https://www.drushim.co.il/job/39332264/fcccf7b2/"
     }
   ],
-  "prefiltered_count": 7,
-  "removed": 0,
-  "sources_read": 31,
+  "prefiltered_count": 19,
+  "removed": 10,
+  "retry_pass": true,
+  "sources_read": 33,
   "sources_total": 39,
-  "summary": "6 עברו · 4 סוננו ע\"י המוח · 7 סוננו בקוד · 2 כפילויות · 0 ממתינות",
-  "to_brain": 12,
+  "summary": "1 עברו · 2 סוננו ע\"י המוח · 19 סוננו בקוד · 2 כפילויות · 0 ממתינות",
+  "to_brain": 17,
   "warnings": []
 }

@@ -1,0 +1,65 @@
+{
+  "agent_id": "drushim:39324721",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39324721/327a184b/",
+  "company": "אוטוריטה לאבס בע\"מ",
+  "deadline": null,
+  "degree_time": "סטודנט בשנה האחרונה",
+  "description": "בדיקת מערכות כיבוי אש לפי תקנים ישראליים ובינלאומיים במעבדה מוסמכת, עבודת שטח מול לקוחות בכל הארץ.",
+  "education": "תואר ראשון מהנדס/ת או הנדסאי/ת (אפשרי סטודנט בשנה האחרונה); יתרון למכונות / מים / בניין",
+  "employment": null,
+  "experience": "ללא ניסיון (לפי האתר)",
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "באר שבע, אשדוד, תל אביב, ראשון לציון, נתניה, חיפה, נהריה, טבריה, ירושלים",
+  "not_stated": [
+    "employment",
+    "salary",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-07",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר (בדיקת מערכות כיבוי אש, הנדסת מכונות/בניין), משרה מלאה ושנה אחרונה בלבד"
+  },
+  "requirements_adv": [
+    "ידע בתורת הזרימה",
+    "הנדסת מכונות / מים / בניין"
+  ],
+  "requirements_must": [
+    "תואר ראשון מהנדס/ת / הנדסאי/ת (אפשרי סטודנט בשנה האחרונה)",
+    "רישיון נהיגה",
+    "אוריינטציה טכנית טובה",
+    "כושר גופני תקין"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39324721/327a184b/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "מהנדסים /ות /הנדסאי /ות לבדיקת מערכות כיבוי אש",
+  "url": "https://www.drushim.co.il/job/39324721/327a184b/",
+  "work_mode": "בשטח"
+}
