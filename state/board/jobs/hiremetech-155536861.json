@@ -1,0 +1,67 @@
+{
+  "agent_id": "hiremetech:155536861",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק הוא Orah AI"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155536861",
+  "company": "Orah AI — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "ניהול רשתות חברתיות וקהילה, יצירת תוכן והופעה מול מצלמה עבור פלטפורמת חיפוש עבודה מבוססת AI.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "כניסה לתחום"
+  ],
+  "location": "הרצליה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-07",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — שיווק ורשתות חברתיות, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155536861"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Social Media & Community Manager (Student / Graduate)",
+  "url": "https://hiremetech.com/en-il/job/155536861",
+  "work_mode": null
+}

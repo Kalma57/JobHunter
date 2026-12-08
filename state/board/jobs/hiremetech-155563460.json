@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:155563460",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "המיקום סותר: כתובת בנתניה (הגביש 5), אך האתר מציין גם חיפה — לבדוק",
+    "ייתכן שזו אותה משרה כמו hiremetech-155563541 (אותו שם, כתובת ושעת פרסום) — הטקסט מוסתר ולכן לא סומנה ככפילות"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155563460",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית להנדסת תוכנה בנתניה; הפרטים המלאים מוסתרים באתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "נתניה (רח' הגביש 5)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט בהנדסת תוכנה, כתובת בנתניה; שאר דרישות החובה לא צוינו"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155563460"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Software Engineer Student",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155563460",
+  "work_mode": null
+}

@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:155552280",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "תגיות האתר (C++, MATLAB, OOP, Python) — לא מהטקסט עצמו",
+    "משרה באותו שם בחיפה (hiremetech-150600426, רפאל) נסגרה בעבר — ייתכן שזו פרסומת חוזרת"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155552280",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית לפיתוח בתחום הסימולציות בחיפה; הפרטים המלאים מוסתרים באתר.",
+  "education": "סטודנט/ית למדעי המחשב / הנדסת תוכנה / מערכות מידע",
+  "employment": null,
+  "experience": null,
+  "far": true,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "רחוקה — חיפה (צפון); שאר דרישות החובה לא צוינו"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155552280"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט.ית למדמ\"ח /תוכנה/ מערכות מידע- תחום סימולציות",
+  "url": "https://hiremetech.com/en-il/job/155552280",
+  "work_mode": null
+}

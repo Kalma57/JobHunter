@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:155585113",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק הוא משרד עורכי הדין GNY"
+  ],
+  "apply_instructions": "לשלוח קורות חיים, גיליון ציונים ומכתב מקדים שמסביר את העניין בקניין רוחני",
+  "apply_url": "https://hiremetech.com/en-il/job/155585113",
+  "company": "GNY — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מתמחה לעורך/ת פטנטים במחלקת הקניין הרוחני של משרד עורכי הדין GNY.",
+  "education": "B.Sc לפחות, עדיפות להנדסת מכונות, אווירונאוטיקה, חשמל או פיזיקה; ממוצע 80+ (מכללות 87+)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-08",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — התמחות בעריכת פטנטים (משפטים), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "תואר בהנדסת מכונות / אווירונאוטיקה / חשמל / פיזיקה"
+  ],
+  "requirements_must": [
+    "B.Sc לפחות",
+    "ממוצע 80+ מאוניברסיטה מובילה (87+ ממכללה)",
+    "אנגלית ועברית ברמה גבוהה"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155585113"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position (Trainee Patent Attorney)",
+  "url": "https://hiremetech.com/en-il/job/155585113",
+  "work_mode": null
+}

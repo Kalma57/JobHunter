@@ -1,0 +1,85 @@
+{
+  "agent_id": "amazon:10622283",
+  "alerts": [
+    "דרישה ל'לפחות שנתיים לסיום התואר' — סיום ב-2028 עומד בזה, אבל כדאי לוודא לפי החודש המדויק",
+    "אוחדה עם משרה דומה — בדוק",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": "לצרף גיליון ציונים יחד עם קורות החיים בקובץ PDF אחד",
+  "apply_url": "https://account.amazon.jobs/jobs/10622283/apply",
+  "company": "Amazon (Annapurna Labs Ltd.)",
+  "deadline": null,
+  "degree_time": "לפחות שנתיים לסיום התואר",
+  "description": "פיתוח ותחזוקה של מודלי סימולציה לרכיבי חומרה וסביבות Virtual Platform בצוות של Annapurna Labs (AWS), דיבוג ממשק חומרה-תוכנה וכלי אוטומציה.",
+  "education": "סטודנט/ית ל-B.Sc במדעי המחשב, הנדסת תוכנה או תחום קרוב",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-07",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [
+    "AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט בפיתוח תוכנה בתל אביב, 2-3 ימים בשבוע, לפחות שנתיים לסיום ← עובר"
+  },
+  "requirements_adv": [
+    "ניסיון בתכנות ב-C / C++",
+    "Linux, מערכות משובצות או תכנות low-level",
+    "ארכיטקטורת מחשבים, סימולציה/מידול או ממשקי חומרה-תוכנה",
+    "שימוש מוקדם בכלי פיתוח מבוססי AI"
+  ],
+  "requirements_must": [
+    "סטודנט/ית ל-B.Sc במדעי המחשב / הנדסת תוכנה / תחום קרוב",
+    "לפחות שנתיים לסיום התואר",
+    "זמינות של לפחות 2-3 ימים בשבוע"
+  ],
+  "salary": null,
+  "scope": "חלקית — לפחות 2-3 ימים בשבוע לצד הלימודים",
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10622283/software-engineer-student-virtual-platforms-annapurna-labs"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155584927"
+    },
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155568207"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "new",
+  "title": "Software Engineer Student, Virtual Platforms, Annapurna Labs",
+  "url": "https://www.amazon.jobs/en/jobs/10622283/software-engineer-student-virtual-platforms-annapurna-labs",
+  "work_mode": null
+}

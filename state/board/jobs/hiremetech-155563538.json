@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:155563538",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech), גם שם המשרה קטוע",
+    "לבדיקה שלך — מיקום לא ברור: האתר מציין חיפה, אבל משרה באותו שם (hiremetech-152065648, נסגרה) הייתה בכתובת הגביש 5 בנתניה, ושתי משרות של אותו מפרסם היום מסומנות 'נתניה, חיפה'. אם זה באמת חיפה — רחוקה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155563538",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית לאלגוריתמים (השם קטוע — כנראה Computer Vision); הפרטים המלאים מוסתרים באתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח אלגוריתמים לסטודנט; המיקום (חיפה או נתניה) לא ברור ← עוברת לבדיקה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155563538"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Algorithms Student in the fields of Comp",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155563538",
+  "work_mode": null
+}

@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:155592688",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "לבדיקה שלך: אין פרטים על היקף, שנה בתואר ודרישות; תגיות האתר (C++, networking, tax, regulatory) לא מהטקסט עצמו",
+    "רעננה (שרון) — אזור גבולי למרכז"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155592688",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בפיתוח (DirectX) ברעננה; הפרטים המלאים מוסתרים באתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות",
+    "סטודנט"
+  ],
+  "location": "רעננה (רח' זרחין 24)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות בפיתוח תוכנה ברעננה; שאר דרישות החובה לא צוינו"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155592688"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Direct X Intern Developer",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155592688",
+  "work_mode": null
+}

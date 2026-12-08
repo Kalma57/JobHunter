@@ -1,0 +1,102 @@
+{
+  "after_prefilter": 12,
+  "at": "2026-12-08T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "סטודנט.ית למדמ\"ח /תוכנה/ מערכות מידע- תחום סימולציות — לא כפילות",
+    "Student Planner — לא כפילות",
+    "Software Engineer Student — לא כפילות",
+    "Algorithms Student in the fields of Comp — לא כפילות",
+    "Software Engineer Student — לא כפילות",
+    "Internship Software Engineer — לא כפילות",
+    "Software Engineer Student, Virtual Platforms, Annapurna Labs — כפילות של amazon-10622283: אותו שם משרה ייחודי (Software Engineer Student, Virtual Platforms, Annapurna Labs), אותו מיקום (תל אביב) ואותו מועד; ב-HireMeTech אין תיאור, אין סתירה",
+    "Software Engineer Student, Virtual Platforms, Annapurna Labs — כפילות של amazon-10622283: אותו שם משרה ייחודי (Software Engineer Student, Virtual Platforms, Annapurna Labs), אותו מיקום (תל אביב), תגית AWS; ב-HireMeTech אין תיאור, אין סתירה"
+  ],
+  "brain_filtered": 4,
+  "candidates": 19,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Drushim: FetchError: network error from https://webapi.drushim.co.il/api/jobs/search?searchterm=%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98&catdir=5&page=4: <urlopen error [Errno 11001] getaddrinfo failed>",
+    "JobMaster: FetchError: network error from https://www.jobmaster.co.il/jobs/q-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/: <urlopen error [Errno 11001] getaddrinfo failed>"
+  ],
+  "far": 1,
+  "found_new": 19,
+  "kind": "daily",
+  "merged": 2,
+  "passed": 6,
+  "prefiltered": [
+    {
+      "company": "Marvell",
+      "location": "Yokneam",
+      "reason": "תחום אחר (Signal Integrity בשם המשרה)",
+      "source": "workday:marvell",
+      "title": "Signal Integrity Intern",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Signal-Integrity-Intern_2604465"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (חשבונאות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לכלכלה/חשבונאות/מנהל עסקים לאגף משאבי אנוש לשכר ויחסי עבודה לעבודה בחיפה",
+      "url": "https://hiremetech.com/en-il/job/155537268"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya, Rehovot",
+      "reason": "תחום אחר (Supply Chain בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Supply Chain Student",
+      "url": "https://hiremetech.com/en-il/job/155569289"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Israel",
+      "reason": "תחום אחר (Accounting בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Accounting Intern / Executive Assistant - Active Students Only",
+      "url": "https://hiremetech.com/en-il/job/155576625"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (רכש בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "קניין.ית רכש תפעולי - משרת סטודנט.ית",
+      "url": "https://hiremetech.com/en-il/job/155559343"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Nof HaGalil",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית למנהל עסקים / שיווק",
+      "url": "https://hiremetech.com/en-il/job/155558221"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Lod",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית לשיווק",
+      "url": "https://hiremetech.com/en-il/job/155558220"
+    }
+  ],
+  "prefiltered_count": 7,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "6 עברו · 4 סוננו ע\"י המוח · 7 סוננו בקוד · 2 כפילויות · 0 ממתינות",
+  "to_brain": 12,
+  "warnings": []
+}

@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:155558222",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "לבדיקה שלך: אין פרטים על היקף, שנה בתואר ודרישות",
+    "ייתכן שזו פרסומת חוזרת של hiremetech-153895386 (אותו שם, נתניה, מ-16/11) — הטקסט מוסתר ולכן לא סומנה ככפילות"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155558222",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בהנדסת תוכנה בנתניה; הפרטים המלאים מוסתרים באתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-08",
+  "history": [
+    {
+      "at": "2026-12-08T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות",
+    "סטודנט"
+  ],
+  "location": "נתניה (רח' הגביש 5)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות בהנדסת תוכנה בנתניה; שאר דרישות החובה לא צוינו"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-08",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155558222"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Internship Software Engineer",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155558222",
+  "work_mode": null
+}
