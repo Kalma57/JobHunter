@@ -3,13 +3,11 @@
   "alerts": [
     "מפרסם ≠ מעסיק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152055064",
+  "compacted": "2026-12-09",
   "company": "חסוי — דרך HireMeTech (חברת ניהול תיקים)",
   "deadline": null,
   "degree_time": "לפחות שנה",
-  "description": "שיחות יוצאות למשקיעים ותיאום פגישות במחלקת שיווק.",
-  "education": "סטודנט לתואר ראשון בתחומים פיננסיים",
   "employment": null,
   "experience": "לא נדרש",
   "first_seen": "2026-11-08",
@@ -20,33 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "employment",
-    "salary",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-10-28",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד ותואר — מכירות/שיווק פיננסי"
   },
-  "requirements_adv": [
-    "ניסיון מכירות/שירות"
-  ],
-  "requirements_must": [
-    "סטודנט בתחום פיננסי",
-    "שנה לפחות לסיום",
-    "3 ימים בשבוע"
-  ],
   "salary": null,
   "scope": "מינימום 3 ימים בשבוע",
   "sightings": [

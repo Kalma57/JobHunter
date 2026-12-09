@@ -4,13 +4,11 @@
     "המודעה קטועה — אין תיאור תפקיד אמיתי",
     "מפרסם ≠ מעסיק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152076035",
+  "compacted": "2026-12-09",
   "company": "חסוי — דרך HireMeTech (מנהלת המרכבה והרק\"ם)",
   "deadline": null,
   "degree_time": null,
-  "description": "סיוע בענף האוטומטיבי במנהלת המרכבה והרק\"ם; הטקסט כולל בעיקר רעש של האתר.",
-  "education": null,
   "employment": null,
   "experience": "לא נדרש",
   "first_seen": "2026-11-08",
@@ -21,30 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-10-29",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד — סיוע בענף האוטומטיבי, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

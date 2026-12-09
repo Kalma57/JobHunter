@@ -1,0 +1,64 @@
+{
+  "agent_id": "hiremetech:155602753",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, הגייסת לפי הטקסט היא Elad Software Systems; העבודה עצמה במרכז הדפסות תלת-ממד (ייתכן שזה לקוח של Elad)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155602753",
+  "company": "Elad Software Systems — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": "שנה ג' או ד'",
+  "description": "סטודנט/ית PMO / בקרת תפעול למרכז הדפסות תלת-ממד: מעקב הזמנות רכש וספקים, בקרת תקציב, מלאי חומרי גלם ודשבורדים להנהלה.",
+  "education": "סטודנט/ית שנה ג' או ד' בהנדסת תעשייה וניהול",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-09",
+  "history": [
+    {
+      "at": "2026-12-09T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "Tel Aviv-Yafo",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-08",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — PMO / בקרת תפעול לסטודנטים להנדסת תעשייה וניהול, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית שנה ג' או ד' בהנדסת תעשייה וניהול"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-09",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155602753"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Junior PMO Student Position",
+  "url": "https://hiremetech.com/en-il/job/155602753",
+  "work_mode": null
+}

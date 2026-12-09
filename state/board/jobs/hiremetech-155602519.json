@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:155602519",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים ב-HireMeTech",
+    "לבדיקה שלך: תגיות האתר (patent, attorney, litigation, intellectual property) מרמזות שזו התמחות בעריכת פטנטים, כמו משרת GNY (hiremetech-155692654) שנמצאה היום — אם כן, זה תחום אחר. לא סוננה כי אין טקסט שמאשר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155602519",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת מתמחה בתל אביב. הטקסט המלא מוסתר; לפי תגיות האתר (patent, attorney, intellectual property, litigation) נראה שזו התמחות בקניין רוחני / פטנטים.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-09",
+  "history": [
+    {
+      "at": "2026-12-09T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "level": "מתגית האתר \"Student / Intern · Internship\" בלבד",
+    "posted_at": "\"23h ago\" בכרטיס הרשימה, מחושב מתאריך האיסוף 2026-12-09"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "Tel Aviv",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-08",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "עוברת בספק — המודעה קטועה ואין טקסט שמוכיח כישלון בדרישת חובה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-09",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155602519"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Intern Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155602519",
+  "work_mode": null
+}

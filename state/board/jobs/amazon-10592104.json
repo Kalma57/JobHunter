@@ -4,13 +4,11 @@
     "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://account.amazon.jobs/jobs/10592104/apply",
+  "compacted": "2026-12-09",
   "company": "Amazon",
   "deadline": null,
   "degree_time": "לפחות שנה לסיום",
-  "description": "התמחות פיתוח תוכנה (SDE) חלקית: שירותים סקיילביליים, code review ו-CI/CD.",
-  "education": "סטודנט לתואר ראשון במדעי המחשב / הנדסת מחשבים",
   "employment": "חלקית",
   "experience": "לא נדרש",
   "first_seen": "2026-11-08",
@@ -21,44 +19,19 @@
       "status": "new"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט",
     "התמחות"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "salary",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-10-29",
-  "prefs_down": [
-    "C++",
-    "C#"
-  ],
-  "prefs_up": [
-    "Java",
-    "Python",
-    "AI"
-  ],
   "rank": "high",
   "relevance": {
     "pass": true,
     "reason": "פיתוח תוכנה, תל אביב, 20 שעות בשבוע, ללא ניסיון, לפחות שנה לסיום"
   },
-  "requirements_adv": [
-    "התמחות טכנית",
-    "מערכות מבוזרות",
-    "AWS",
-    "כלי AI"
-  ],
-  "requirements_must": [
-    "סטודנט BSc",
-    "יסודות מדעי המחשב",
-    "שפת תכנות אחת"
-  ],
   "salary": null,
   "scope": "חלקית, 20 שעות בשבוע",
   "sightings": [
