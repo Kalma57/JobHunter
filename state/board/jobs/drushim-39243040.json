@@ -1,0 +1,64 @@
+{
+  "agent_id": "drushim:39243040",
+  "alerts": [
+    "נמצאה דרך מילת החיפוש 'סטודנט' — אבל זו משרת מכירות מלאה, לא משרת סטודנט"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39243040/2d5bda38/",
+  "company": "Israel Cyber Campus",
+  "deadline": null,
+  "degree_time": null,
+  "description": "יועץ/ת לימודים (מכירות טלפוניות) בקמפוס ללימודי סייבר ו-AI בהרצליה פיתוח: שיחות ייעוץ ללידים, התאמת תכניות לימוד ומעקב.",
+  "education": null,
+  "employment": null,
+  "experience": "ניסיון במכירות — חובה (לפי האתר: 1-2 שנים)",
+  "first_seen": "2026-12-09",
+  "history": [
+    {
+      "at": "2026-12-09T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [],
+  "location": "הרצליה פיתוח",
+  "not_stated": [
+    "level",
+    "employment",
+    "education",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-11-30",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — משרת מכירות/ייעוץ לימודים במשרה מלאה, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "ניסיון במכירות טלפוניות"
+  ],
+  "requirements_must": [
+    "ניסיון במכירות",
+    "כושר שכנוע ויכולת ורבלית גבוהה"
+  ],
+  "salary": "12,000-16,000 ש\"ח בחודש (לפי הכותרת); שכר בסיס + בונוסים לפי ביצועים",
+  "scope": "משרה מלאה, 09:30-17:30 ימים ראשון-חמישי",
+  "sightings": [
+    {
+      "date": "2026-12-09",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39243040/2d5bda38/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "יועצי לימודים 12,000-16,000 ש\"ח בחודש",
+  "url": "https://www.drushim.co.il/job/39243040/2d5bda38/",
+  "work_mode": "משרד"
+}
