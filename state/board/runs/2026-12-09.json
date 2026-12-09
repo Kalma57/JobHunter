@@ -2,15 +2,13 @@
   "after_prefilter": 4,
   "at": "2026-12-09T07:00:00Z",
   "backlog": 0,
-  "borderline": [
-    "Junior PMO Student Position — לא כפילות"
-  ],
-  "brain_filtered": 2,
-  "candidates": 10,
+  "borderline": [],
+  "brain_filtered": 0,
+  "candidates": 16,
   "closed": 0,
   "compacted": 9,
   "down_sources": [],
-  "dry_days": 1,
+  "dry_days": 0,
   "duplicates_code": 0,
   "errors": [
     "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
@@ -28,8 +26,56 @@
   "found_new": 10,
   "kind": "daily",
   "merged": 0,
-  "passed": 2,
+  "passed": 0,
   "prefiltered": [
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "תחום אחר (NOC בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "NOC Analyst למשרת סטודנט בארגון מוביל באזור המרכז",
+      "url": "https://hiremetech.com/en-il/job/155690796"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "השלושה 2, מגדל אדגר 360 קומה 33, תל אביב-יפו 6701203, Tel Aviv",
+      "reason": "תחום אחר (Support Engineer בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Operational Support Engineer - Student Position",
+      "url": "https://hiremetech.com/en-il/job/155610918"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ramla",
+      "reason": "תחום אחר (חשבונאות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לחשבונאות החלפה לחל\"ד JB-",
+      "url": "https://hiremetech.com/en-il/job/155622303"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "המחקר 6, אזור תעשייה רמת גבריאל, מגדל העמק 2306990, North District",
+      "reason": "תחום אחר (Mechanical בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Mechanical Engineering Student",
+      "url": "https://hiremetech.com/en-il/job/155619363"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "תחום אחר (Talent Acquisition בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "2027 Applied Scientist Internship – Masters, Amazon University Talent Acquisition",
+      "url": "https://hiremetech.com/en-il/job/155694265"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ramla",
+      "reason": "תחום אחר (הנדסת מכונות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית להנדסת מכונות/ חומרים / כימיה JB-",
+      "url": "https://hiremetech.com/en-il/job/155622302"
+    },
     {
       "company": "חסוי — דרך HireMeTech",
       "location": "Tel Aviv",
@@ -79,11 +125,12 @@
       "url": "https://hiremetech.com/en-il/job/155622302"
     }
   ],
-  "prefiltered_count": 6,
+  "prefiltered_count": 12,
   "removed": 0,
+  "retry_pass": true,
   "sources_read": 29,
   "sources_total": 39,
-  "summary": "2 עברו · 2 סוננו ע\"י המוח · 6 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "summary": "0 עברו · 0 סוננו ע\"י המוח · 12 סוננו בקוד · 0 כפילויות · 0 ממתינות",
   "to_brain": 4,
   "warnings": []
 }
