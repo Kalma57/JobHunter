@@ -4,13 +4,11 @@
     "אין תיאור תפקיד; הטקסט כולל משרות דומות — רעש",
     "לא סומן ככפילות של G STAT (drushim-38958154): מיקום שונה ואין ודאות"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152716719",
+  "compacted": "2026-12-10",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "סטודנט/ית לתפקיד אנליסט/ית מתחיל/ה; אין תיאור נוסף.",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-09",
@@ -21,31 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "פתח תקווה (6 גרניט) / ישראל",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-09",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד אנליסט, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

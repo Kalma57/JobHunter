@@ -1,0 +1,78 @@
+{
+  "after_prefilter": 8,
+  "at": "2026-12-10T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "Research Intern - Deep Learning — לא כפילות"
+  ],
+  "brain_filtered": 6,
+  "candidates": 13,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה."
+  ],
+  "far": 0,
+  "found_new": 11,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 2,
+  "prefiltered": [
+    {
+      "company": "טי.סי.אם טכנולוגיות",
+      "location": "אשקלון",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "רכז/ת מחשוב, מערכות מידע ותפעול דיגיטלי",
+      "url": "https://www.drushim.co.il/job/39354684/703a9b80/"
+    },
+    {
+      "company": "מאגרי אנוש - תל אביב - חולון",
+      "location": "חולון",
+      "reason": "תחום אחר (הנהלת חשבונות בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "לחברה ממשלתית בחולון דרוש/ה סטודנט/ית הנהלת חשבונות",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9939792"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya, Haifa",
+      "reason": "תחום אחר (מזכיר בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מזכיר.ה- משרת סטודנט.ית",
+      "url": "https://hiremetech.com/en-il/job/155705092"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "North District",
+      "reason": "תחום אחר (תעשייה וניהול בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "התמחות בהנדסת תעשייה וניהול",
+      "url": "https://hiremetech.com/en-il/job/155717310"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "דרך מנחם בגין 144א', מידטאון, תל אביב-יפו 6492102, Tel Aviv",
+      "reason": "תחום אחר (מיסוי בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "עו\"ד למחלקת מיסוי בינ\"ל - התמחות במיסוי אמריקאי (US Tax Desk) (Tel Aviv, Israel, 6706703)",
+      "url": "https://hiremetech.com/en-il/job/155735021"
+    }
+  ],
+  "prefiltered_count": 5,
+  "removed": 0,
+  "sources_read": 32,
+  "sources_total": 39,
+  "summary": "2 עברו · 6 סוננו ע\"י המוח · 5 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 8,
+  "warnings": []
+}

@@ -1,0 +1,67 @@
+{
+  "agent_id": "hiremetech:155721412",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, שם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155721412",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בקשרי ממשל ומדיניות ציבורית גלובלית בוושינגטון. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-10",
+  "history": [
+    {
+      "at": "2026-12-10T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"16h ago\" לפי תאריך האיסוף 2026-12-10"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "וושינגטון DC (חו\"ל)",
+  "not_stated": [
+    "scope",
+    "employment",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-09",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר (מדיניות וקשרי ממשל) ובחו\"ל — וושינגטון"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": "$37.91–$52.10 לשעה",
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-10",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155721412"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern - Government & Public Affairs (Global Policy)",
+  "url": "https://hiremetech.com/en-il/job/155721412",
+  "work_mode": "משרד"
+}

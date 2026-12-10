@@ -1,0 +1,68 @@
+{
+  "agent_id": "jobmaster:9873028",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9873028",
+  "company": "תומר חברה ממשלתית בע\"מ",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לענף ההנדסה — הזנת חומרים למאגר מידע, כתיבת תוכניות הוכחה לחליפיות חומרים וליווי ביצוען במעבדות.",
+  "education": "סטודנט/ית להנדסת חומרים, הנדסת כימיה או כימיה",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-10",
+  "history": [
+    {
+      "at": "2026-12-10T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רמלה (מרכז)",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תואר לא קשור — דורש סטודנט להנדסת חומרים / כימיה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית להנדסת חומרים, הנדסת כימיה או כימיה",
+    "לפחות יומיים עבודה בשבוע",
+    "הכרת המחשב ותוכנות אופיס",
+    "סדר וארגון",
+    "עבודה עצמאית ובצוות"
+  ],
+  "salary": null,
+  "scope": "יומיים בשבוע לפחות",
+  "sightings": [
+    {
+      "date": "2026-12-10",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9873028"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "לחברה ממשלתית דרוש/ה סטודנט/ית לענף הנדסה",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9873028",
+  "work_mode": null
+}

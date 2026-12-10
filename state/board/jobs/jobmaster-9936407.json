@@ -1,0 +1,70 @@
+{
+  "agent_id": "jobmaster:9936407",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9936407",
+  "company": "תומר חברה ממשלתית בע\"מ",
+  "deadline": null,
+  "degree_time": "יתרת לימודים של שנתיים לפחות",
+  "description": "סטודנט/ית למערך החירום — כתיבת נהלים, קידום פרויקטי מיגון ורציפות תפקודית ותהליכי רכש.",
+  "education": "סטודנט/ית (תחום לא צוין)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-10",
+  "history": [
+    {
+      "at": "2026-12-10T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רמלה (מרכז)",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — מערך חירום ורכש, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "אוריינטציה מבצעית",
+    "הכרת תחומי חירום (חפ\"ק / רגולציה / חילוץ והצלה)"
+  ],
+  "requirements_must": [
+    "סטודנט/ית עם יתרת לימודים של שנתיים לפחות",
+    "זמינות ל-3 ימי עבודה בשבוע לפחות",
+    "הכרת המחשב ותוכנות אופיס",
+    "סדר וארגון",
+    "עבודה עצמאית ובצוות",
+    "תקשורת בינאישית טובה"
+  ],
+  "salary": null,
+  "scope": "3 ימים בשבוע לפחות",
+  "sightings": [
+    {
+      "date": "2026-12-10",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9936407"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "לחברה ממשלתית דרוש/ה סטודנט/ית למערך חירום",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9936407",
+  "work_mode": null
+}

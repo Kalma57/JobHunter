@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:155717880",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים; התחום נקבע מתגיות האתר",
+    "נראית כמו אותה משרת מתמחה לפטנטים של GNY (hiremetech-155774316)",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, שם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155717880",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בקניין רוחני / פטנטים (תגיות: patent, attorney, litigation, due diligence). הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-10",
+  "history": [
+    {
+      "at": "2026-12-10T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"17h ago\" לפי תאריך האיסוף 2026-12-10"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב (מרכז)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-09",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — קניין רוחני / פטנטים, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-10",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155717880"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position",
+  "url": "https://hiremetech.com/en-il/job/155717880",
+  "work_mode": null
+}

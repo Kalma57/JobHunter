@@ -1,0 +1,78 @@
+{
+  "agent_id": "hiremetech:155703575",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים; הנתונים מתגיות האתר בלבד",
+    "תגיות האתר כוללות PhD ו-MSc — ייתכן שנדרש תואר שני / דוקטורט (אז נפסלת)",
+    "האתר מתייג Full-time — לא מאומת בטקסט",
+    "אותה כותרת כמו hiremetech-155704031 אבל תגיות שונות — לא סומנה ככפילות",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, שם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155703575",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מתמחה מחקר בלמידה עמוקה (תגיות: computer vision, embedded, PyTorch, TensorFlow, Python, C++, PhD, MSc). הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": "0+ שנים (לפי תגית האתר)",
+  "first_seen": "2026-12-10",
+  "history": [
+    {
+      "at": "2026-12-10T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"21h ago\" לפי תאריך האיסוף 2026-12-10"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב (מרכז)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-09",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות מחקר בלמידה עמוקה (AI) בתל אביב; תואר והיקף לא מאומתים — לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-10",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155703575"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Research Intern - Deep Learning",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155703575",
+  "work_mode": null
+}
