@@ -1,0 +1,88 @@
+{
+  "agent_id": "eightfold:qualcomm:446722609807",
+  "alerts": [
+    "זמן לסיום לא בטוח: המשרה דורשת לפחות 4 סמסטרים לסיום; עם סיום ב-2028 (חודש לא ידוע) נשארו בערך 3-4 סמסטרים — לבדיקה שלך",
+    "Firmware משובץ ב-C, קרוב לחומרה — עדיין פיתוח תוכנה",
+    "סתירה במיקום: שדה המיקום באתר אומר 'Hod Hasharon, Haifa District', שם המשרה אומר הוד השרון — לפי הטקסט",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://careers.qualcomm.com/careers/job/446722609807",
+  "company": "Qualcomm",
+  "deadline": null,
+  "degree_time": "לפחות 4 סמסטרים לסיום",
+  "description": "סטודנט/ית בצוות Firmware של מודם 5G/6G: פיתוח firmware משובץ בזמן אמת ב-C, דיבאג ואינטגרציה מול חומרה.",
+  "education": "סטודנט/ית B.Sc בהנדסת חשמל, הנדסת מחשבים או מדעי המחשב",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י eightfold:qualcomm",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "הוד השרון",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-10",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python"
+  ],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח firmware לסטודנט בהוד השרון; דרישת 4 סמסטרים לסיום גבולית — עוברת לבדיקה"
+  },
+  "requirements_adv": [
+    "מערכות משובצות וארכיטקטורת מחשבים",
+    "מערכות זמן אמת",
+    "מערכות הפעלה ו-concurrency",
+    "Python",
+    "מערכות תקשורת אלחוטית",
+    "כלי פיתוח מבוססי AI"
+  ],
+  "requirements_must": [
+    "סטודנט/ית B.Sc בהנדסת חשמל / מחשבים / מדעי המחשב",
+    "לפחות 4 סמסטרים לסיום התואר",
+    "ידע טוב ב-C",
+    "יכולת אנליטית ופתרון בעיות",
+    "עבודה עצמאית ובצוות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "eightfold:qualcomm",
+      "url": "https://careers.qualcomm.com/careers/job/446722609807"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155804345"
+    }
+  ],
+  "source": "eightfold:qualcomm",
+  "status": "new",
+  "title": "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon",
+  "uncertain": true,
+  "url": "https://careers.qualcomm.com/careers/job/446722609807",
+  "work_mode": null
+}

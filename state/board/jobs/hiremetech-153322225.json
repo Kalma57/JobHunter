@@ -6,13 +6,11 @@
     "המעסיק (MKS / Ophir Optics) מופיע בטקסט; מפרסם: HireMeTech",
     "'C+' כנראה טעות הקלדה (C/C++), לא ברור"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153322225",
+  "compacted": "2026-12-11",
   "company": "MKS Instruments — Ophir Optics (דרך HireMeTech)",
   "deadline": null,
   "degree_time": null,
-  "description": "פיתוח ותחזוקה של כלי תוכנה פנימיים בצוות הנדסת רכיבים: ניתוח נתונים, העברת נתונים לייצור, ופיתוח ושילוב כלי AI.",
-  "education": "לימודים מתקדמים בהנדסת תוכנה",
   "employment": "חלקית",
   "experience": "לא צוין",
   "first_seen": "2026-11-10",
@@ -23,43 +21,19 @@
       "status": "new"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט",
     "התמחות"
   ],
   "location": "ירושלים (פארק תעשייה מדעי הר חוצבים)",
-  "not_stated": [
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-09",
-  "prefs_down": [
-    "C++"
-  ],
-  "prefs_up": [
-    "Python",
-    "AI"
-  ],
   "rank": "high",
   "relevance": {
     "pass": true,
     "reason": "משרת סטודנט בפיתוח תוכנה (Python, SQL, כלי AI) בירושלים, חלקית; ניסיון לא צוין ← עובר"
   },
-  "requirements_adv": [
-    "אנגלית ברמה גבוהה",
-    "כלי Office"
-  ],
-  "requirements_must": [
-    "לימודים מתקדמים בהנדסת תוכנה",
-    "Python",
-    "SQL",
-    "C+ (כך כתוב במודעה)"
-  ],
   "salary": null,
   "scope": "משרה חלקית",
   "sightings": [

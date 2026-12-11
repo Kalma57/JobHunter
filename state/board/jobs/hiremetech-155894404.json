@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:155894404",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155894404",
+  "company": "משטרת ישראל — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית בייעוץ ארגוני וחוסן במשטרת ישראל.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '9h ago' ביחס לתאריך האיסוף 2026-12-11"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "בת ים",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-11",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "ייעוץ ארגוני — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155894404"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Student Position- Organizational Consulting & Resilience | Israel Police",
+  "url": "https://hiremetech.com/en-il/job/155894404",
+  "work_mode": null
+}

@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:155796931",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155796931",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מומחה/ית תובנות התנהגותיות (B2C/B2B, A/B testing) לבוגרי/סטודנטים לתואר שני.",
+  "education": "תואר שני (Master's)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '19h ago' ביחס לתאריך האיסוף 2026-12-11"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רעננה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-10",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "דורשת תואר שני, ותחום מחקר התנהגותי — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "תואר שני"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155796931"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Behavioral Insights Specialist (Master's Graduated student)",
+  "url": "https://hiremetech.com/en-il/job/155796931",
+  "work_mode": null
+}

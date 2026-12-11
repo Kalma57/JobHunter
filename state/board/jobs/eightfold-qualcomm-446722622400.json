@@ -1,0 +1,80 @@
+{
+  "agent_id": "eightfold:qualcomm:446722622400",
+  "alerts": [
+    "התואר הנדרש: מדעי המחשב — תואר קרוב להנדסת תוכנה, עוברת לפי הכללים",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://careers.qualcomm.com/careers/job/446722622400",
+  "company": "Qualcomm",
+  "deadline": null,
+  "degree_time": "לפחות 3 סמסטרים לסיום",
+  "description": "סטודנט/ית בקבוצת פיתוח תוכנה: מערכות גדולות, Backend, מערכות מבוזרות, ML ואפליקציות AI, מתכנון ועד פרודקשן.",
+  "education": "סטודנט/ית B.Sc/M.Sc במדעי המחשב, ממוצע 85+",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י eightfold:qualcomm",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "רמת גן",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-10",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "Java",
+    "AI"
+  ],
+  "rank": "high",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח תוכנה לסטודנט, ברמת גן, דורש 3+ סמסטרים לסיום — מתאים"
+  },
+  "requirements_adv": [
+    "פרויקטים/קורסים במערכות מבוזרות, למידת מכונה או תשתיות agent-based / agentic"
+  ],
+  "requirements_must": [
+    "סטודנט/ית למדעי המחשב (B.Sc/M.Sc) עם לפחות 3 סמסטרים לסיום",
+    "שליטה טובה ב-Python או Java",
+    "ממוצע 85+"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "eightfold:qualcomm",
+      "url": "https://careers.qualcomm.com/careers/job/446722622400"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155917251"
+    }
+  ],
+  "source": "eightfold:qualcomm",
+  "status": "new",
+  "title": "FY27 Intern - Software Engineering Intern - Ramat Gan",
+  "url": "https://careers.qualcomm.com/careers/job/446722622400",
+  "work_mode": null
+}

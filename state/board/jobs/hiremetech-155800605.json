@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:155800605",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר",
+    "נראה כמו אותה משרה של Qualcomm (eightfold-qualcomm-446722609472, System Integration) — שם זהה; לא הוצע כמועמד לכפילות, כדאי לבדוק",
+    "תפקיד גבולי: אינטגרציה ובדיקות מערכת (קרוב ל-QA)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155800605",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בצוות System Integration בהוד השרון; אין תיאור מפורט.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '18h ago' ביחס לתאריך האיסוף 2026-12-11"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "הוד השרון",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-10",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות בהוד השרון; התפקיד גבולי (אינטגרציה/בדיקות) — עוברת לבדיקה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155800605"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "FY27 Intern - System Integration - Hod Ha Sharon",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/155800605",
+  "work_mode": null
+}

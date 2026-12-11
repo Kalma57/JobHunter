@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
     "מפרסם ≠ מעסיק: פורסם ב-HireMeTech"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153273768",
+  "compacted": "2026-12-11",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מחלקת אוירודינמיקה; כלים: Matlab, Python, C, C++. הטקסט המלא לא זמין.",
-  "education": "סטודנט לאוירונאוטיקה",
   "employment": null,
   "experience": "לא צוין",
   "first_seen": "2026-11-10",
@@ -21,38 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "מכון דוד, אזור חיפה",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [
-    "C++"
-  ],
-  "prefs_up": [
-    "Python"
-  ],
   "relevance": {
     "pass": false,
     "reason": "תחום לימודים ותפקיד — אוירונוטיקה / אוירודינמיקה, לא פיתוח תוכנה; וגם אזור חיפה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "סטודנט לאוירונאוטיקה (לפי הכותרת)"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

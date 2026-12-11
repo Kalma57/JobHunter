@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:155798531",
+  "alerts": [
+    "המודעה קטועה — אין תיאור מפורט",
+    "סתירה: האתר מסמן Full-time וגם Student / Intern",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155798531",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לתואר שני לניתוח נתונים בתכנון אסטרטגי של השקעות הון ב-FAB 28 בקריית גת.",
+  "education": "סטודנט/ית לתואר שני (M.Sc)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "קריית גת",
+  "not_stated": [
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-10",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "דורשת סטודנט לתואר שני, ותפקיד ניתוח נתונים ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית לתואר שני"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155798531"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155796498"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "FAB 28 Capital Strategic Planning data analyst - Msc Student position",
+  "url": "https://hiremetech.com/en-il/job/155798531",
+  "work_mode": "משרד"
+}

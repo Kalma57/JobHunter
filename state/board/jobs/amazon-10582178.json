@@ -4,6 +4,7 @@
     "סתירה במודעה: 'לפחות 3 סמסטרים לסיום' לצד 'graduating in 2026'",
     "תשתית אוטומציה — ייתכן שמדובר באוטומציית בדיקות; כדאי לבדוק",
     "אוחדה עם משרה דומה — בדוק",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": "לצרף גיליון ציונים יחד עם קו\"ח בקובץ PDF אחד",
@@ -74,6 +75,11 @@
       "date": "2026-12-05",
       "source": "hiremetech:juniors",
       "url": "https://hiremetech.com/en-il/job/155165583"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155796737"
     }
   ],
   "source": "amazon:amazon",

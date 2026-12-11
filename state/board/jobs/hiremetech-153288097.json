@@ -6,13 +6,11 @@
     "מיקום לא צוין (רק 'Israel') — לבדוק",
     "משרה מלאה או סטודנט (50%+) — לבדוק שההיקף מתאים ל-3 ימים בשבוע"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153288097",
+  "compacted": "2026-12-11",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מפתח/ת תוכנה (משרה מלאה או סטודנט, לפחות 50%): Python, AI, למידת מכונה, טכנולוגיות web, כלי קוד LLM ו-AI agents. הטקסט המלא לא זמין.",
-  "education": null,
   "employment": null,
   "experience": "0+ שנים (לפי תגית האתר)",
   "first_seen": "2026-11-10",
@@ -23,35 +21,18 @@
       "status": "new"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "ישראל (לא צוין אזור)",
-  "not_stated": [
-    "work_mode",
-    "employment",
-    "salary",
-    "degree_time",
-    "education",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [
-    "Python",
-    "AI"
-  ],
   "rank": "high",
   "relevance": {
     "pass": true,
     "reason": "משרת סטודנט (50%+) בפיתוח תוכנה עם Python ו-AI; מיקום וניסיון לא צוינו ← עובר"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "לפחות 50% משרה (מלאה או סטודנט)",
   "sightings": [

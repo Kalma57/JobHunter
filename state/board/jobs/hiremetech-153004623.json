@@ -5,13 +5,11 @@
     "מפרסם ≠ מעסיק: פורסם ב-HireMeTech (מקור: LinkedIn)",
     "התמחות '2027' — יש לוודא מועד התחלה והיקף"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153004623",
+  "compacted": "2026-12-11",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "התמחות כמהנדס/ת AI יישומי (Applied AI): Python, Java, C++, JavaScript, SQL, למידת מכונה. הטקסט המלא לא זמין.",
-  "education": null,
   "employment": null,
   "experience": "לא צוין",
   "first_seen": "2026-11-10",
@@ -22,41 +20,19 @@
       "status": "new"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט",
     "התמחות"
   ],
   "location": "רמת גן (מגדל משה אביב, ז'בוטינסקי 7)",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [
-    "C++"
-  ],
-  "prefs_up": [
-    "Python",
-    "Java",
-    "AI"
-  ],
   "rank": "high",
   "relevance": {
     "pass": true,
     "reason": "התמחות בפיתוח AI יישומי ברמת גן (מרכז); היקף וניסיון לא צוינו ← עובר"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

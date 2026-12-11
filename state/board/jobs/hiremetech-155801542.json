@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:155801542",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר",
+    "תפקיד גבולי (Security Operations) — לא ברור אם זה פיתוח"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/155801542",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית בצוות Sec Ops Core בחיפה.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "far": true,
+  "first_seen": "2026-12-11",
+  "history": [
+    {
+      "at": "2026-12-11T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '18h ago' ביחס לתאריך האיסוף 2026-12-11"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-10",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "רחוקה — חיפה בצפון; התפקיד גבולי ושאר הדרישות לא צוינו"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155801542"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט.ית לצוות Sec Ops Core",
+  "url": "https://hiremetech.com/en-il/job/155801542",
+  "work_mode": null
+}

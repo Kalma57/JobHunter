@@ -3,13 +3,11 @@
   "alerts": [
     "מפרסם ≠ מעסיק: פורסם ב-HireMeTech; הטקסט מזכיר את משרד GNY"
   ],
-  "apply_instructions": "קורות חיים, גיליון ציונים ומכתב מקדים על העניין בקניין רוחני",
   "apply_url": "https://juniors.hiremetech.com/job/153203570",
+  "compacted": "2026-12-11",
   "company": "חסוי — דרך HireMeTech (משרד עורכי דין GNY)",
   "deadline": null,
   "degree_time": null,
-  "description": "התמחות כעורך/ת פטנטים במשרד עורכי דין לקניין רוחני.",
-  "education": "B.Sc בהנדסת מכונות / אוירונוטיקה / חשמל / פיזיקה, ממוצע 80+",
   "employment": null,
   "experience": "לא צוין",
   "first_seen": "2026-11-10",
@@ -20,34 +18,18 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט",
     "התמחות"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "deadline",
-    "degree_time"
-  ],
   "notes": "",
   "posted_at": "2026-11-07",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד — התמחות בקניין רוחני / פטנטים, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "B.Sc בהנדסת מכונות, אוירונוטיקה, חשמל או פיזיקה",
-    "ממוצע 80 לפחות (87 למכללות)",
-    "עברית ואנגלית ברמה גבוהה"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

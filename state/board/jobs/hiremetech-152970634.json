@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
     "מפרסם ≠ מעסיק: פורסם ב-HireMeTech"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152970634",
+  "compacted": "2026-12-11",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מחלקת מעבר חום ומסה: ניתוח תרמי, CFD ובדיקות מעבדה. הטקסט המלא לא זמין.",
-  "education": "סטודנט להנדסת מכונות / אוירונוטיקה",
   "employment": null,
   "experience": "לא צוין",
   "first_seen": "2026-11-10",
@@ -21,34 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "מכון דוד, אזור חיפה",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד — ניתוח תרמי / הנדסת מכונות, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "סטודנט להנדסת מכונות / אוירו (לפי הכותרת)"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [
