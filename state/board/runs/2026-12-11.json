@@ -1,21 +1,19 @@
 {
-  "after_prefilter": 20,
+  "after_prefilter": 24,
   "at": "2026-12-11T07:00:00Z",
   "backlog": 0,
   "borderline": [
-    "Student Software Engineer — לא כפילות",
-    "24641 - Student Satellite Imagery Annotation Specialist — לא כפילות",
-    "Software Automation Student , Annapurna Labs — כפילות של amazon-10582178: אותו תפקיד בדיוק (Software Automation Student, Annapurna Labs) באותו מיקום (חיפה) — אותה משרה של Amazon דרך HireMeTech",
-    "FAB 28 Capital Strategic Planning data analyst - Msc Student position — כפילות של hiremetech-155798531: אותו שם משרה בדיוק (FAB 28 Capital Strategic Planning data analyst - Msc Student) ואותו מיקום (קריית גת) — פרסום כפול ב-HireMeTech",
-    "FY27 Intern - Software Engineering Intern - Ramat Gan — כפילות של eightfold-qualcomm-446722622400: אותו שם משרה בדיוק (FY27 Intern - Software Engineering Intern - Ramat Gan) — אותה משרה של Qualcomm שנמצאה היום גם באתר החברה",
-    "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod Ha Sharon — כפילות של eightfold-qualcomm-446722609807: אותו שם משרה (FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon) — אותה משרה של Qualcomm; הכתובת בחיפה היא כתובת ברירת מחדל של החברה באתר"
+    "Software Automation Student , Annapurna Labs — כפילות של amazon-10582178: אותה כותרת בדיוק (Software Automation Student, Annapurna Labs), אותו מיקום (חיפה), אותן דרישות (Python, OOP, מבני נתונים) — פרסום חוזר ב-HireMeTech של משרת Amazon",
+    "FAB 28 Capital Strategic Planning data analyst - Msc Student position — כפילות של hiremetech-155798531: אותה כותרת בדיוק (FAB 28 Capital Strategic Planning data analyst - Msc Student), אותה כתובת בקריית גת, אותו אתר — פרסום כפול",
+    "FY27 Intern - Software Engineering Intern - Ramat Gan — כפילות של eightfold-qualcomm-446722622400: אותה כותרת בדיוק (FY27 Intern - Software Engineering Intern - Ramat Gan), כתובת משרדי Qualcomm, אותו מיקום — פרסום חוזר ב-HireMeTech של משרת Qualcomm",
+    "FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod Ha Sharon — כפילות של eightfold-qualcomm-446722609807: אותה כותרת (FY27 Intern - Firmware Engineering Intern, 5G/6G Modem - Hod HaSharon), כתובת משרדי Qualcomm וסתירת מיקום חיפה/הוד השרון זהה למקור — פרסום חוזר של משרת Qualcomm"
   ],
-  "brain_filtered": 8,
-  "candidates": 28,
+  "brain_filtered": 0,
+  "candidates": 41,
   "closed": 0,
   "compacted": 32,
   "down_sources": [],
-  "dry_days": 1,
+  "dry_days": 0,
   "duplicates_code": 0,
   "errors": [
     "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
@@ -24,14 +22,13 @@
     "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Drushim: FetchError: HTTP 404 from https://webapi.drushim.co.il/api/jobs/search?searchterm=%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98&catdir=5&page=1"
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה."
   ],
-  "far": 2,
-  "found_new": 28,
+  "far": 0,
+  "found_new": 29,
   "kind": "daily",
   "merged": 4,
-  "passed": 8,
+  "passed": 0,
   "prefiltered": [
     {
       "company": "מכון ויצמן למדע",
@@ -96,13 +93,86 @@
       "source": "hiremetech:juniors",
       "title": "Digital Hardware Student Engineer",
       "url": "https://hiremetech.com/en-il/job/155859333"
+    },
+    {
+      "company": "מכון ויצמן למדע",
+      "location": "רחובות",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "משרת סטודנט/ית - רכז/ת מאגרי מידע בתחום דוברות ויחסי ציבור",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9944871"
+    },
+    {
+      "company": "דנאל מרכז",
+      "location": "הרצליה",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "(פ) הזדמנות להיות בלב הפעילות האקדמית! למוסד אקדמי דרוש/ה רכז/ת מנהל לפקולטה",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9944628"
+    },
+    {
+      "company": "הקריה האקדמית אונו",
+      "location": "קריית אונו",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "לקריה האקדמית אונו דרוש.ה רכז.ת מדור שכר לימוד",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9343904"
+    },
+    {
+      "company": "תיגבור חברה ארצית לשרותי כ\"א",
+      "location": "באר יעקב",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "סטודנט/ית לתפקיד בקר/ית SOC- באר יעקוב",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9944246"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "דרך מנחם בגין 144, תל אביב-יפו, Tel Aviv",
+      "reason": "תחום אחר (Legal בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Student Position - Legal Operations Internship",
+      "url": "https://hiremetech.com/en-il/job/155800636"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Netanya",
+      "reason": "תחום אחר (Hardware בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Analog & Digital Hardware Student",
+      "url": "https://hiremetech.com/en-il/job/155859334"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Netanya",
+      "reason": "תחום אחר (Hardware בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Analog & Digital Hardware Student",
+      "url": "https://hiremetech.com/en-il/job/155892659"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Netanya",
+      "reason": "תחום אחר (Hardware בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Digital Hardware Student Engineer",
+      "url": "https://hiremetech.com/en-il/job/155859333"
+    },
+    {
+      "company": "אוניברסיטת תל אביב",
+      "location": "תל אביב",
+      "reason": "תחום אחר (מעבדות בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "אחראי/ת טכני/ת מעבדות הוראה לביו-אלקטרוניקה",
+      "url": "https://www.drushim.co.il/job/39351435/c400b2ad/"
     }
   ],
-  "prefiltered_count": 8,
+  "prefiltered_count": 17,
   "removed": 0,
-  "sources_read": 31,
+  "retry_pass": true,
+  "sources_read": 32,
   "sources_total": 39,
-  "summary": "8 עברו · 8 סוננו ע\"י המוח · 8 סוננו בקוד · 4 כפילויות · 0 ממתינות",
-  "to_brain": 20,
+  "summary": "0 עברו · 0 סוננו ע\"י המוח · 17 סוננו בקוד · 4 כפילויות · 0 ממתינות",
+  "to_brain": 24,
   "warnings": []
 }

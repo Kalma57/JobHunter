@@ -4,6 +4,7 @@
     "זמן לסיום לא בטוח: המשרה דורשת לפחות 4 סמסטרים לסיום; עם סיום ב-2028 (חודש לא ידוע) נשארו בערך 3-4 סמסטרים — לבדיקה שלך",
     "Firmware משובץ ב-C, קרוב לחומרה — עדיין פיתוח תוכנה",
     "סתירה במיקום: שדה המיקום באתר אומר 'Hod Hasharon, Haifa District', שם המשרה אומר הוד השרון — לפי הטקסט",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -72,6 +73,11 @@
       "date": "2026-12-11",
       "source": "eightfold:qualcomm",
       "url": "https://careers.qualcomm.com/careers/job/446722609807"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155804345"
     },
     {
       "date": "2026-12-11",

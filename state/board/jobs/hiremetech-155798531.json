@@ -3,6 +3,7 @@
   "alerts": [
     "המודעה קטועה — אין תיאור מפורט",
     "סתירה: האתר מסמן Full-time וגם Student / Intern",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -57,6 +58,11 @@
       "date": "2026-12-11",
       "source": "hiremetech:juniors",
       "url": "https://hiremetech.com/en-il/job/155798531"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155796498"
     },
     {
       "date": "2026-12-11",

@@ -2,6 +2,7 @@
   "agent_id": "eightfold:qualcomm:446722622400",
   "alerts": [
     "התואר הנדרש: מדעי המחשב — תואר קרוב להנדסת תוכנה, עוברת לפי הכללים",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -65,6 +66,11 @@
       "date": "2026-12-11",
       "source": "eightfold:qualcomm",
       "url": "https://careers.qualcomm.com/careers/job/446722622400"
+    },
+    {
+      "date": "2026-12-11",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/155917251"
     },
     {
       "date": "2026-12-11",
