@@ -1,0 +1,74 @@
+{
+  "agent_id": "hiremetech:156106530",
+  "alerts": [
+    "המודעה קטועה — HireMeTech מסתיר את הטקסט ואת שם החברה (צריך להתחבר)",
+    "תפקיד גבולי: Platform Engineering / DevOps — לבדיקה שלך",
+    "האתר מתייג 'Full-time' — תגית של האתר ולא מהטקסט; משרה מלאה הייתה נפסלת, לבדוק",
+    "שם התפקיד בסגנון של Qualcomm ('FY27 Intern ... - Ramat Gan'), אבל החברה לא כתובה. דומה למשרה eightfold-qualcomm-446722622400 בלוח, אבל התפקיד שונה (Platform/DevOps מול Software Engineering כללי) — לא אוחדה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156106530",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט (Intern) בהנדסת תוכנה בצוות Platform Engineering / DevOps ברמת גן. פרטי המשרה מוסתרים באתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-12",
+  "history": [
+    {
+      "at": "2026-12-12T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "level": "משם התפקיד: 'FY27 Intern'"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "רמת גן",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-12",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "סטודנט בהנדסת תוכנה ברמת גן; התפקיד DevOps גבולי והמודעה קטועה — עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-12",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156106530"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "FY27 Intern - Software Engineering – Platform Engineering / Dev Ops - Ramat Gan",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156106530",
+  "work_mode": null
+}

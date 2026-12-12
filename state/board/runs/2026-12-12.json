@@ -1,0 +1,38 @@
+{
+  "after_prefilter": 3,
+  "at": "2026-12-12T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "FY27 Intern - Software Engineering – Platform Engineering / Dev Ops - Ramat Gan — לא כפילות"
+  ],
+  "brain_filtered": 2,
+  "candidates": 3,
+  "closed": 0,
+  "compacted": 17,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: FetchError: not JSON from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: FetchError: not JSON from https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
+    "Qualcomm: FetchError: HTTP 429 from https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=&location=Israel&start=31"
+  ],
+  "far": 0,
+  "found_new": 3,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 1,
+  "prefiltered": [],
+  "prefiltered_count": 0,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "1 עברו · 2 סוננו ע\"י המוח · 0 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 3,
+  "warnings": []
+}

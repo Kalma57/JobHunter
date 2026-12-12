@@ -5,13 +5,11 @@
     "מפרסם ≠ מעסיק: חברה חסויה דרך HireMeTech",
     "אוחדה עם משרה דומה — בדוק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153442383",
+  "compacted": "2026-12-12",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "תפקיד NOC (ניטור ותפעול) לסטודנט למדעי המחשב.",
-  "education": "סטודנט/ית מדעי המחשב",
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-11",
@@ -22,34 +20,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "נתניה",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד NOC (ניטור / תפעול), לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "סטודנט/ית מדעי המחשב"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

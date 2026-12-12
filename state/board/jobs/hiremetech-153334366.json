@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא מוסתר באתר",
     "מפרסם ≠ מעסיק: חברה חסויה דרך HireMeTech"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153334366",
+  "compacted": "2026-12-12",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "התמחות במחקר AI (נהיגה אוטונומית) לסטודנטים לדוקטורט.",
-  "education": "סטודנט/ית לדוקטורט",
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-11",
@@ -21,37 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "התמחות"
   ],
   "location": "הרצליה",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [
-    "Python",
-    "AI"
-  ],
   "relevance": {
     "pass": false,
     "reason": "מיועדת לסטודנטים לדוקטורט"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "סטודנט/ית לדוקטורט"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [
