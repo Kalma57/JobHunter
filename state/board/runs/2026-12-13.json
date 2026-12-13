@@ -1,0 +1,114 @@
+{
+  "after_prefilter": 12,
+  "at": "2026-12-13T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "Junior VLSI Verification Engineer — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Associate – Hi-Tech, Cross-Border And M&A — לא כפילות",
+    "Junior Full Stack Developer — לא כפילות",
+    "FY27 Intern - Software Engineering – Platform Engineering / DevOps - Ramat Gan — כפילות של hiremetech-156106530: אותו תפקיד בדיוק (FY27 Intern - Software Engineering – Platform Engineering / DevOps - Ramat Gan), אותו מיקום ואותה רמה; המשרה ב-HireMeTech היא פרסום חסוי של משרת Qualcomm הזו, ואין סתירה ביניהן"
+  ],
+  "brain_filtered": 9,
+  "candidates": 21,
+  "closed": 13,
+  "compacted": 9,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=10"
+  ],
+  "far": 0,
+  "found_new": 21,
+  "kind": "weekly",
+  "merged": 1,
+  "passed": 2,
+  "prefiltered": [
+    {
+      "company": "Mobileye",
+      "location": "Jerusalem, Israel",
+      "reason": "תחום אחר (Administrative בשם המשרה)",
+      "source": "lever:mobileye",
+      "title": "Administrative Assistant for AVV",
+      "url": "https://jobs.eu.lever.co/mobileye/3598731b-e2b3-4bd2-8bce-7a17aecf7421"
+    },
+    {
+      "company": "Mobileye",
+      "location": "Tel-Aviv, Israel",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "lever:mobileye",
+      "title": "Senior Information Systems Engineer",
+      "url": "https://jobs.eu.lever.co/mobileye/77fd426c-ce10-4ac5-a2ad-7c8714d1e70e"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Tel Aviv, IL",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "Senior Staff Cloud Security Engineer (InfoSec Cloud Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-staff-cloud-security-engineer-infosec-cloud-security/47263/104399360576"
+    },
+    {
+      "company": "מאגרי אנוש - תל אביב - חולון",
+      "location": "חולון",
+      "reason": "תחום אחר (הנהלת חשבונות בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "דרוש/ה סטודנט/ית הנהלת חשבונות לחברה ממשלתית בחולון",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9945162"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "HaHarash St 20, Tel Aviv-Yafo, 6761310, Israel",
+      "reason": "תחום אחר (Business Development בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Business Development & Marketing Associate",
+      "url": "https://hiremetech.com/en-il/job/156161525"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Kfar Saba",
+      "reason": "משרה בכירה (Manager בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Sales Manager – Cybersecurity Software | Entry Level Welcome",
+      "url": "https://hiremetech.com/en-il/job/156162214"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "HaHarash St 20, Tel Aviv-Yafo, 6761310, Israel",
+      "reason": "תחום אחר (Business Development בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Business Development & Marketing Associate",
+      "url": "https://hiremetech.com/en-il/job/156144499"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "תחום אחר (Business Development בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Business Development & Marketing Associate",
+      "url": "https://hiremetech.com/en-il/job/156113373"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Israel",
+      "reason": "תחום אחר (Support Associate בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Administrative Support Associate II (IL)",
+      "url": "https://hiremetech.com/en-il/job/155773726"
+    }
+  ],
+  "prefiltered_count": 9,
+  "removed": 29,
+  "sources_read": 34,
+  "sources_total": 39,
+  "summary": "2 עברו · 9 סוננו ע\"י המוח · 9 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 12,
+  "warnings": []
+}

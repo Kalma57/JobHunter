@@ -18,6 +18,11 @@
       "at": "2026-11-17T07:00:00Z",
       "note": "נמצא ע\"י workday:marvell",
       "status": "new"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-11-22, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -62,7 +67,7 @@
     }
   ],
   "source": "workday:marvell",
-  "status": "new",
+  "status": "closed",
   "title": "Software/Firmware Engineering Intern",
   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496",
   "work_mode": null

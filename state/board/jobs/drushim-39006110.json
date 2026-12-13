@@ -16,6 +16,11 @@
       "at": "2026-11-11T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-06, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -54,7 +59,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "Junior BI Analyst - בוגרי תואר",
   "url": "https://www.drushim.co.il/job/39006110/8f358a87/",
   "work_mode": null

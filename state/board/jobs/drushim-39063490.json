@@ -21,6 +21,11 @@
       "at": "2026-12-08T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "new"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-10, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {
@@ -67,7 +72,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "new",
+  "status": "closed",
   "title": "סטודנט/ית למשרת מיישם/ת AI ואוטומציה",
   "uncertain": true,
   "url": "https://www.drushim.co.il/job/39063490/fa8a983a/",

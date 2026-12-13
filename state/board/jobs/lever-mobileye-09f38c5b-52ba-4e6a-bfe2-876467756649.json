@@ -17,6 +17,11 @@
       "at": "2026-12-06T07:00:00Z",
       "note": "נמצא ע\"י lever:mobileye",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-06, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -65,7 +70,7 @@
     }
   ],
   "source": "lever:mobileye",
-  "status": "filtered",
+  "status": "closed",
   "title": "Software Engineering Student",
   "url": "https://jobs.eu.lever.co/mobileye/09f38c5b-52ba-4e6a-bfe2-876467756649",
   "work_mode": null

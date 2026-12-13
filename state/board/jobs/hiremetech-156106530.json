@@ -4,7 +4,8 @@
     "המודעה קטועה — HireMeTech מסתיר את הטקסט ואת שם החברה (צריך להתחבר)",
     "תפקיד גבולי: Platform Engineering / DevOps — לבדיקה שלך",
     "האתר מתייג 'Full-time' — תגית של האתר ולא מהטקסט; משרה מלאה הייתה נפסלת, לבדוק",
-    "שם התפקיד בסגנון של Qualcomm ('FY27 Intern ... - Ramat Gan'), אבל החברה לא כתובה. דומה למשרה eightfold-qualcomm-446722622400 בלוח, אבל התפקיד שונה (Platform/DevOps מול Software Engineering כללי) — לא אוחדה"
+    "שם התפקיד בסגנון של Qualcomm ('FY27 Intern ... - Ramat Gan'), אבל החברה לא כתובה. דומה למשרה eightfold-qualcomm-446722622400 בלוח, אבל התפקיד שונה (Platform/DevOps מול Software Engineering כללי) — לא אוחדה",
+    "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
   "apply_url": "https://hiremetech.com/en-il/job/156106530",
@@ -63,6 +64,11 @@
       "date": "2026-12-12",
       "source": "hiremetech:juniors",
       "url": "https://hiremetech.com/en-il/job/156106530"
+    },
+    {
+      "date": "2026-12-13",
+      "source": "eightfold:qualcomm",
+      "url": "https://careers.qualcomm.com/careers/job/446722646396"
     }
   ],
   "source": "hiremetech:juniors",

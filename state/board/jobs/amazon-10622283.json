@@ -22,6 +22,11 @@
       "at": "2026-12-08T07:00:00Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "new"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-12, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -90,7 +95,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "new",
+  "status": "closed",
   "title": "Software Engineer Student, Virtual Platforms, Annapurna Labs",
   "url": "https://www.amazon.jobs/en/jobs/10622283/software-engineer-student-virtual-platforms-annapurna-labs",
   "work_mode": null

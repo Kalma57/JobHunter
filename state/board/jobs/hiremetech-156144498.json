@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156144498",
+  "alerts": [
+    "המודעה קטועה — HireMeTech מסתיר את הטקסט ואת שם החברה",
+    "לפי פרטי הכרטיס (patent, attorney, intellectual property, litigation) זו כנראה משרת המתמחה בפטנטים של GNY שמתפרסמת שוב ושוב"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156144498",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת התמחות בתחום הקניין הרוחני / פטנטים (לפי פרטי הכרטיס). הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-13",
+  "history": [
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"13h ago\" ביום האיסוף 2026-12-13 — כנראה 12/12"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-12",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — התמחות בפטנטים / קניין רוחני (משפטים)"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-13",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156144498"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position",
+  "url": "https://hiremetech.com/en-il/job/156144498",
+  "work_mode": null
+}

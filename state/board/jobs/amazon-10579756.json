@@ -14,6 +14,11 @@
       "at": "2026-10-24T07:00:00Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-06, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -37,7 +42,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "filtered",
+  "status": "closed",
   "title": "Formal Verification Engineer, Annapurna Labs",
   "url": "https://www.amazon.jobs/en/jobs/10579756/formal-verification-engineer-annapurna-labs",
   "work_mode": null

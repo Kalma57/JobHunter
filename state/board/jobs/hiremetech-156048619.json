@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156048619",
+  "alerts": [
+    "המודעה קטועה — HireMeTech מסתיר את הטקסט ואת שם החברה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156048619",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "אגרונום/ית ג'וניור ברחובות. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-13",
+  "history": [
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"21h ago\" ביום האיסוף 2026-12-13 — כנראה 12/12"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "רחובות",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-12",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — אגרונומיה, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-13",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156048619"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Junior Agronomist",
+  "url": "https://hiremetech.com/en-il/job/156048619",
+  "work_mode": null
+}

@@ -16,6 +16,11 @@
       "at": "2026-11-23T07:00:00Z",
       "note": "נמצא ע\"י apple:apple",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-06, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -61,7 +66,7 @@
     }
   ],
   "source": "apple:apple",
-  "status": "filtered",
+  "status": "closed",
   "title": "Sourcing student",
   "url": "https://jobs.apple.com/en-us/details/200696452-1451/sourcing-student",
   "work_mode": null

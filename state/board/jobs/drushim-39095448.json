@@ -18,6 +18,11 @@
       "at": "2026-12-01T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-10, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -59,7 +64,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "מנתח/ת נתונים לחצי משרה",
   "url": "https://www.drushim.co.il/job/39095448/bf70c64a/",
   "work_mode": null

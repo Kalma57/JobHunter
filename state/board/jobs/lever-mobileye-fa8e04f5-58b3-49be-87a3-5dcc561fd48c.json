@@ -16,6 +16,11 @@
       "at": "2026-11-08T07:00:00Z",
       "note": "נמצא ע\"י lever:mobileye",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-09, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -39,7 +44,7 @@
     }
   ],
   "source": "lever:mobileye",
-  "status": "filtered",
+  "status": "closed",
   "title": "SOC Analyst (Student position)",
   "url": "https://jobs.eu.lever.co/mobileye/fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
   "work_mode": null

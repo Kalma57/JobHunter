@@ -21,6 +21,11 @@
       "at": "2026-11-28T07:00:00Z",
       "note": "נמצא ע\"י smartrecruiters:wix",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-06, לא הופיעה בסריקה השבועית של 2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -88,7 +93,7 @@
     }
   ],
   "source": "smartrecruiters:wix",
-  "status": "filtered",
+  "status": "closed",
   "title": "Social Media Specialist AI, Tech & Brand – Student",
   "url": "https://jobs.smartrecruiters.com/Wix2/744000164124159-social-media-specialist-ai-tech-brand-student",
   "work_mode": null

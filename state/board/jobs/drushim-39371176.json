@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39371176",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39371176/fb09bcb5/",
+  "company": "תומר חברה ממשלתית",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לענף הנדסה: איתור והזנת חומרים במאגר מידע, כתיבת תוכניות הוכחה לחליפיות חומרים וליווי ביצוען במעבדות.",
+  "education": "סטודנט/ית להנדסת חומרים, הנדסת כימיה או כימיה",
+  "employment": "חלקית",
+  "experience": "לא נדרש",
+  "first_seen": "2026-12-13",
+  "history": [
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רמלה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-13",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — הנדסת חומרים / כימיה, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית להנדסת חומרים, הנדסת כימיה או כימיה",
+    "התחייבות ליומיים עבודה בשבוע לפחות",
+    "הכרת המחשב ותוכנות אופיס",
+    "סדר וארגון",
+    "עבודה עצמאית ובצוות",
+    "יחסי אנוש טובים"
+  ],
+  "salary": null,
+  "scope": "לפחות יומיים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-13",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39371176/fb09bcb5/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "לחברה ממשלתית דרוש/ה סטודנט/ית לענף הנדסה",
+  "url": "https://www.drushim.co.il/job/39371176/fb09bcb5/",
+  "work_mode": null
+}

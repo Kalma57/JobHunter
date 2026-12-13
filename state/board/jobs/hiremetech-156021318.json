@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156021318",
+  "alerts": [
+    "המודעה קטועה — HireMeTech מסתיר את הטקסט ואת שם החברה",
+    "לא כתוב שזו משרת סטודנט, מה ההיקף או כמה ניסיון נדרש — ג'וניור יכול להיות משרה מלאה, לבדוק",
+    "לא כפילות של hiremetech-152339212 (Full Stack Developer) — שם המיקום תל אביב, כאן אשקלון"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156021318",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפתח/ת Full Stack ג'וניור באשקלון. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-13",
+  "history": [
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"23h ago\" ביום האיסוף 2026-12-13 — כנראה 12/12"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "אשקלון",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-12",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח תוכנה באשקלון (דרום); רמת סטודנט והיקף לא צוינו — עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-13",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156021318"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Junior Full Stack Developer",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156021318",
+  "work_mode": null
+}

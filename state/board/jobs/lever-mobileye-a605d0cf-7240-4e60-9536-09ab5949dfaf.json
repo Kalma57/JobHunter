@@ -1,0 +1,71 @@
+{
+  "agent_id": "lever:mobileye:a605d0cf-7240-4e60-9536-09ab5949dfaf",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.eu.lever.co/mobileye/a605d0cf-7240-4e60-9536-09ab5949dfaf/apply",
+  "company": "Mobileye",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מהנדס/ת וריפיקציה ג'וניור בקבוצת הרדאר: פיתוח סביבות וריפיקציה, בדיקות ו-checkers לשבבים לרכב.",
+  "education": "B.Sc בהנדסת חשמל או הנדסת מחשבים",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-13",
+  "history": [
+    {
+      "at": "2026-12-13T07:00:00Z",
+      "note": "נמצא ע\"י lever:mobileye",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-08",
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "חומרה (וריפיקציית VLSI) בחיפה (צפון), דורש תואר גמור — לא משרת סטודנט"
+  },
+  "requirements_adv": [
+    "SystemVerilog, UVM, מתודולוגיות וריפיקציה, אוטומציה או כלי AI"
+  ],
+  "requirements_must": [
+    "B.Sc בהנדסת חשמל או הנדסת מחשבים",
+    "ידע בחומרה דיגיטלית ו-VLSI",
+    "יכולות תכנות וחשיבה אנליטית",
+    "פתרון בעיות",
+    "עבודה עצמאית ובצוות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-13",
+      "source": "lever:mobileye",
+      "url": "https://jobs.eu.lever.co/mobileye/a605d0cf-7240-4e60-9536-09ab5949dfaf"
+    }
+  ],
+  "source": "lever:mobileye",
+  "status": "filtered",
+  "title": "Junior VLSI Verification Engineer",
+  "url": "https://jobs.eu.lever.co/mobileye/a605d0cf-7240-4e60-9536-09ab5949dfaf",
+  "work_mode": null
+}

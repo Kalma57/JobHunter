@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/151543249",
+  "compacted": "2026-12-13",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "אנליסט תפעול גלובלי (Excel, Power BI).",
-  "education": null,
   "employment": null,
   "experience": "עד 2 שנים",
   "first_seen": "2026-11-12",
@@ -20,31 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "Haifa",
-  "not_stated": [
-    "work_mode",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד תפעול/אנליסט, משרה מלאה, חיפה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [
