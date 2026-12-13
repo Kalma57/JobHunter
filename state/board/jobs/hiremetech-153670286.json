@@ -4,13 +4,11 @@
     "המודעה קטועה",
     "דומה למשרה hiremetech-152639422 (סוננה) אך לא ודאי שזו אותה משרה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153670286",
+  "compacted": "2026-12-14",
   "company": "בנק ישראל (חסוי באתר — דרך HireMeTech)",
   "deadline": null,
   "degree_time": null,
-  "description": "משרת סטודנט ביחידת ניהול מסלקות במערכות תשלומים.",
-  "education": null,
   "employment": "שעתי",
   "experience": null,
   "first_seen": "2026-11-13",
@@ -21,31 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "ירושלים",
-  "not_stated": [
-    "work_mode",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד תפעולי במסלקות תשלומים, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "שעות (סטודנטים)",
   "sightings": [

@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152489134",
+  "compacted": "2026-12-14",
   "company": "חסוי — דרך HireMeTech (עיריית נתניה)",
   "deadline": null,
   "degree_time": null,
-  "description": "פיקוח על תשתיות (הנדסה אזרחית).",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-13",
@@ -20,33 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "נתניה",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at",
-    "requirements_must"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "הנדסה אזרחית ופיקוח, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

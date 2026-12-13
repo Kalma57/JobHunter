@@ -1,0 +1,79 @@
+{
+  "agent_id": "apple:200697678-0865",
+  "alerts": [
+    "לא בטוח: אימות פורמלי של חומרה (RTL/Verilog) — משלב מתמטיקה ותורת מדמ\"ח אבל בהקשר של חומרה; בעבר משרת Formal Verification של אמזון סוננה כ'תחום אחר'",
+    "לא בטוח: הדרישה כתובה 'Excellent graduates' למרות שזו משרת סטודנט",
+    "היקף המשרה לא צוין",
+    "המשרה רלוונטית גם לאתר חיפה (מודעה נפרדת)",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.apple.com/en-us/details/200697678-0865/formal-verification-student",
+  "company": "Apple",
+  "deadline": null,
+  "degree_time": null,
+  "description": "כתיבת הוכחות מתמטיות בכלי model checking כדי למצוא באגים ב-RTL (Verilog) או להוכיח שאין; ניתנת הכשרה מלאה בתחום.",
+  "education": "\"Excellent graduates from leading universities\" (המשרה היא משרת סטודנט)",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-14",
+  "history": [
+    {
+      "at": "2026-12-14T07:00:00Z",
+      "note": "נמצא ע\"י apple:apple",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "הרצליה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-13",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט בהרצליה עם הכשרה, אבל התחום (אימות פורמלי של חומרה) גבולי — לבדיקתך."
+  },
+  "requirements_adv": [
+    "חשיבה אנליטית"
+  ],
+  "requirements_must": [
+    "מצוינות אקדמית מאוניברסיטה מובילה",
+    "מוטיבציה גבוהה"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-14",
+      "source": "apple:apple",
+      "url": "https://jobs.apple.com/en-us/details/200697678-0865/formal-verification-student"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156170476"
+    }
+  ],
+  "source": "apple:apple",
+  "status": "new",
+  "title": "Formal Verification student",
+  "uncertain": true,
+  "url": "https://jobs.apple.com/en-us/details/200697678-0865/formal-verification-student",
+  "work_mode": null
+}

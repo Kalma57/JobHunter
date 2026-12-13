@@ -21,6 +21,11 @@
       "at": "2026-10-10T17:15:23.798Z",
       "note": "",
       "status": "hold"
+    },
+    {
+      "at": "2026-12-14T07:00:00Z",
+      "note": "מועד ההגשה עבר (2026-12-13)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -65,7 +70,7 @@
     }
   ],
   "source": "google:google",
-  "status": "hold",
+  "status": "closed",
   "title": "Student Researcher, 2027",
   "url": "https://www.google.com/about/careers/applications/jobs/results/120211620121977542-student-researcher-2027",
   "work_mode": null

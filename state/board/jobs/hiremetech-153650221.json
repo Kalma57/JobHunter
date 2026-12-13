@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153650221",
+  "compacted": "2026-12-14",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "התמחות בקניין רוחני ופטנטים (אותו תחום כמו משרות GNY).",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-13",
@@ -20,35 +18,18 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט",
     "התמחות"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at",
-    "requirements_must"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד משפטי של קניין רוחני (patent, litigation), לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

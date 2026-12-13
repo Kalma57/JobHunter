@@ -1,0 +1,78 @@
+{
+  "after_prefilter": 6,
+  "at": "2026-12-14T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "PMO Student – — לא כפילות",
+    "Formal Verification student — כפילות של apple-200697678-0865: אותו טקסט מילה במילה של Apple Formal Verification student, אותו מיקום (הרצליה פיתוח) — פרסום חוזר ב-HireMeTech."
+  ],
+  "brain_filtered": 4,
+  "candidates": 10,
+  "closed": 1,
+  "compacted": 16,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-12",
+      "since": "2026-12-13",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=10",
+    "JobMaster: FetchError: HTTP 500 from https://www.jobmaster.co.il/jobs/q-student-software/"
+  ],
+  "far": 1,
+  "found_new": 10,
+  "kind": "daily",
+  "merged": 1,
+  "passed": 1,
+  "prefiltered": [
+    {
+      "company": "חסוי — דרך דרושים",
+      "location": "תל אביב",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ת שירות ותמיכה - שכר גבוה!",
+      "url": "https://www.drushim.co.il/job/39381873/31411434/"
+    },
+    {
+      "company": "MATRIX",
+      "location": "תל אביב",
+      "reason": "תחום אחר (NOC בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "MATRIX (מטריקס) -NOC - בקר/ית מערכות שליטה ובקרה",
+      "url": "https://www.drushim.co.il/job/39268937/8a48f5b6/"
+    },
+    {
+      "company": "פלאפון",
+      "location": "פתח תקווה",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "משרה היברידית! נציגי.ות שירות ותמיכה לחברת פלאפון",
+      "url": "https://www.drushim.co.il/job/39374102/c230c237/"
+    },
+    {
+      "company": "MATRIX",
+      "location": "תל אביב",
+      "reason": "דורש 3+ שנות ניסיון",
+      "source": "drushim:drushim",
+      "title": "MATRIX (מטריקס)- SOC מיישם/מיישמת הגנת סייבר",
+      "url": "https://www.drushim.co.il/job/39268842/94b21ae6/"
+    }
+  ],
+  "prefiltered_count": 4,
+  "removed": 18,
+  "sources_read": 32,
+  "sources_total": 39,
+  "summary": "1 עברו · 4 סוננו ע\"י המוח · 4 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 6,
+  "warnings": []
+}

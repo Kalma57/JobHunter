@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/151850949",
+  "compacted": "2026-12-14",
   "company": "חסוי — דרך HireMeTech (אסותא)",
   "deadline": null,
   "degree_time": null,
-  "description": "כוח עזר בבית חולים.",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-13",
@@ -20,34 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "ראשון לציון",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at",
-    "requirements_must"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "עבודה בבית חולים, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

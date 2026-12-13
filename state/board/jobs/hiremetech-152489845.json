@@ -3,13 +3,11 @@
   "alerts": [
     "סתירה בתאריך: 'פורסם היום' מול 1 Nov 2026"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152489845",
+  "compacted": "2026-12-14",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "ניקיון משרדים ואזורי ייצור בחולון.",
-  "education": null,
   "employment": "חלקית",
   "experience": "לא נדרש",
   "first_seen": "2026-11-13",
@@ -20,30 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "חולון",
-  "not_stated": [
-    "salary",
-    "education",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-01",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "עבודת ניקיון, לא פיתוח תוכנה"
   },
-  "requirements_adv": [
-    "ניסיון בניקיון"
-  ],
-  "requirements_must": [],
   "salary": null,
   "scope": "6 שעות ביום, משרה חלקית",
   "sightings": [

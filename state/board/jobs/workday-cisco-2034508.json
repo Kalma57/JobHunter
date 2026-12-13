@@ -1,0 +1,68 @@
+{
+  "agent_id": "workday:cisco:2034508",
+  "alerts": [
+    "המודעה מציינת שייתכן שהתפקיד לא פתוח כרגע (משרת 'פוטנציאלית')"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/DFT-Intern--ETR--Israel_2034508",
+  "company": "Cisco",
+  "deadline": null,
+  "degree_time": "2-3 סמסטרים לסיום",
+  "description": "התמחות בצוות Design for Test של Silicon One: הכנסת לוגיקת DFT לשבב, סינתזה, ATPG, סימולציות ברמת שערים ודיבוג רגרסיות.",
+  "education": "סטודנט/ית B.Sc או M.Sc בהנדסת חשמל / מחשבים, ממוצע מעל 85",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-14",
+  "history": [
+    {
+      "at": "2026-12-14T07:00:00Z",
+      "note": "נמצא ע\"י workday:cisco",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "קיסריה / תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-13",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "חומרה — תכנון לבדיקות שבבים (DFT/ATPG), לא פיתוח תוכנה."
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית B.Sc/M.Sc הנדסת חשמל/מחשבים מאוניברסיטה מובילה",
+    "ממוצע מעל 85",
+    "2-3 סמסטרים לסיום התואר",
+    "עבודת צוות, עצמאות, יכולת למידה מהירה"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-14",
+      "source": "workday:cisco",
+      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/DFT-Intern--ETR--Israel_2034508"
+    }
+  ],
+  "source": "workday:cisco",
+  "status": "filtered",
+  "title": "DFT Intern- ETR- Israel",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/DFT-Intern--ETR--Israel_2034508",
+  "work_mode": null
+}
