@@ -5,6 +5,7 @@
     "לא בטוח: הדרישה כתובה 'Excellent graduates' למרות שזו משרת סטודנט",
     "היקף המשרה לא צוין",
     "המשרה רלוונטית גם לאתר חיפה (מודעה נפרדת)",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -63,6 +64,11 @@
       "date": "2026-12-14",
       "source": "apple:apple",
       "url": "https://jobs.apple.com/en-us/details/200697678-0865/formal-verification-student"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156170476"
     },
     {
       "date": "2026-12-14",
