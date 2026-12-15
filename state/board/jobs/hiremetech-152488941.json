@@ -4,13 +4,11 @@
     "המודעה קטועה",
     "קורס הכשרה לבוגרים ולא משרת סטודנט"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152488941",
+  "compacted": "2026-12-15",
   "company": "קבוצת אמן — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "קורס הכשרה לפיתוח RPG (שפת IBM, מערכות מיינפריים) לבוגרי תואר ראשון.",
-  "education": "בוגר/ת תואר ראשון",
   "employment": null,
   "experience": "עד שנה",
   "first_seen": "2026-11-14",
@@ -21,33 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "company": "קבוצת אמן מופיעה בכותרת"
-  },
   "is_job": true,
   "level": [
     "כניסה לתחום"
   ],
   "location": "פתח תקווה",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-14",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "דורש בוגר/ת תואר ראשון (קורס הכשרה), לא משרת סטודנט"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "בוגר/ת תואר ראשון"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

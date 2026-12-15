@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:156198300",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר למשתמשים לא מחוברים.",
+    "תפקיד לא ברור: התגיות באתר (attorney, patent, litigation, intellectual property) מרמזות על התמחות משפטית / פטנטים ולא תוכנה, אבל אין טקסט — לבדיקה שלך.",
+    "אולי כפילות של hiremetech-156186611 (אותו שם ואותה כתובת).",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156198300",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בתל אביב; הטקסט מוסתר, והתגיות באתר מרמזות על תחום פטנטים / קניין רוחני.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-15",
+  "history": [
+    {
+      "at": "2026-12-15T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"לפני 14 שעות\" ביחס לאיסוף ב-2026-12-15 בבוקר"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב-יפו (הרכש 20)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-14",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות בתל אביב בלי טקסט; התגיות מרמזות על פטנטים — לא כישלון ברור, לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-15",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156198300"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Intern Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156198300",
+  "work_mode": null
+}

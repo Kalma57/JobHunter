@@ -4,13 +4,11 @@
     "המודעה קטועה",
     "המיקום סותר: ירושלים ובני ברק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152511569",
+  "compacted": "2026-12-15",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "יישום מערכות SAP CRM. תפקיד הטמעה, לא פיתוח תוכנה.",
-  "education": null,
   "employment": null,
   "experience": "2–3 שנים",
   "first_seen": "2026-11-14",
@@ -21,32 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "ירושלים / בני ברק",
-  "not_stated": [
-    "work_mode",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-14",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "ניסיון 2–3 שנים, משרה מלאה, תפקיד הטמעה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "SAP CRM",
-    "SQL"
-  ],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [

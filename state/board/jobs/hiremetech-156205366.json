@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156205366",
+  "alerts": [
+    "המודעה קטועה — הטקסט של HireMeTech מוסתר למשתמשים לא מחוברים; אין תיאור תפקיד בכלל.",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה.",
+    "לא ידוע אם זה תפקיד תוכנה — לבדיקה שלך."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156205366",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת התמחות בתל אביב; תוכן המודעה מוסתר באתר ואין פרטים על התפקיד.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-15",
+  "history": [
+    {
+      "at": "2026-12-15T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות בתל אביב בלי פרטים — אין כישלון ברור, ולכן לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-15",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156205366"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Intern Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156205366",
+  "work_mode": null
+}

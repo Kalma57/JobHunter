@@ -1,0 +1,74 @@
+{
+  "agent_id": "hiremetech:156198376",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156198376",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": "משנה ב' ומעלה, לפחות שנה לסיום",
+  "description": "פיתוח תוכניות בדיקה לכרטיסים אלקטרוניים (ICT, JTAG, DFT), ניתוח סכמות ואיתור תקלות בחומרה, לצד כלי אוטומציה.",
+  "education": "סטודנט/ית להנדסת חשמל ואלקטרוניקה (מתאים גם להנדסאים)",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-15",
+  "history": [
+    {
+      "at": "2026-12-15T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "נוף הגליל (צפון)",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-14",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [
+    "Python"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד חומרה (בדיקות כרטיסים אלקטרוניים) ובנוסף בצפון — נוף הגליל"
+  },
+  "requirements_adv": [
+    "JTAG ו-Boundary Scan",
+    "פרוטוקולי SPI, I2C, UART",
+    "ציוד בדיקה מעבדתי"
+  ],
+  "requirements_must": [
+    "סטודנט/ית להנדסת חשמל ואלקטרוניקה, משנה ב' ומעלה, עם לפחות שנה לסיום",
+    "ידע במעגלים אנלוגיים ודיגיטליים וקריאת סכמות",
+    "ידע בתכנות (עדיפות ל-Python או C/C++)",
+    "אנגלית טכנית טובה",
+    "זמינות ל-2-3 ימים בשבוע"
+  ],
+  "salary": null,
+  "scope": "2-3 ימים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-15",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156198376"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית להנדסת חשמל ואלקטרוניקה – פיתוח ICT / JTAG",
+  "url": "https://hiremetech.com/en-il/job/156198376",
+  "work_mode": null
+}

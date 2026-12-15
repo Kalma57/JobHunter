@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156197075",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech; המעסיק Stratasys לפי הטקסט."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156197075",
+  "company": "Stratasys (דרך HireMeTech)",
+  "deadline": null,
+  "degree_time": "לפחות שנה וחצי לסיום",
+  "description": "סטודנט/ית במו\"פ של Stratasys: הפעלת מדפסות תלת-ממד וציוד בדיקות מכניות, ניסויים וניתוח סטטיסטי.",
+  "education": "סטודנט/ית להנדסת מכונות, הנדסת חומרים או פיזיקה",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-15",
+  "history": [
+    {
+      "at": "2026-12-15T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "עבודה עם מדפסות וציוד מעבדה — מחייבת נוכחות"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רחובות",
+  "not_stated": [
+    "salary",
+    "experience",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-14",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "דרוש תואר בהנדסת מכונות / חומרים / פיזיקה ותפקיד מעבדה — לא תוכנה"
+  },
+  "requirements_adv": [
+    "ניסיון בבדיקות חומרה/מערכת ואמינות"
+  ],
+  "requirements_must": [
+    "סטודנט/ית להנדסת מכונות, הנדסת חומרים או פיזיקה, עם לפחות שנה וחצי לסיום",
+    "נכונות למשמרות לילה",
+    "היכרות עם מדע החומרים וטכניקות ייצור",
+    "כישורי תכנון וביצוע בדיקות, ניתוח סטטיסטי",
+    "זמינות ל-60% משרה (כ-3 משמרות בשבוע)"
+  ],
+  "salary": null,
+  "scope": "60% משרה (כ-3 משמרות בשבוע), כולל משמרות לילה",
+  "sightings": [
+    {
+      "date": "2026-12-15",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156197075"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "R&D Student",
+  "url": "https://hiremetech.com/en-il/job/156197075",
+  "work_mode": "משרד"
+}

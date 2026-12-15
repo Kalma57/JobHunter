@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156194292",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר למשתמשים לא מחוברים.",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156194292",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "פיתוח BI ו-ETL בכלי DataStage (DWH, XML, JSON); הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-15",
+  "history": [
+    {
+      "at": "2026-12-15T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"לפני 18 שעות\" ביחס לאיסוף ב-2026-12-15 בבוקר"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-14",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד BI / ETL (DataStage, DWH) — הנדסת נתונים ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-15",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156194292"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "מפתח/ת BI עם התמחות ב Data Stage",
+  "url": "https://hiremetech.com/en-il/job/156194292",
+  "work_mode": null
+}

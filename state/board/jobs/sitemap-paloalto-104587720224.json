@@ -1,0 +1,76 @@
+{
+  "agent_id": "sitemap:paloalto:104587720224",
+  "alerts": [
+    "תפקיד גבולי: מחקר אבטחה (סייבר) ולא פיתוח תוכנה קלאסי — כולל בניית אב-טיפוס וזיהויים ב-Python. לבדיקה שלך.",
+    "זמן לסיום: נדרשים לפחות 3 סמסטרים (שנה וחצי) לסיום. סיום ב-2028 כנראה עומד בזה, אבל החודש לא ידוע — לבדיקה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-dark-phoenix-idira-labs/47263/104587720224",
+  "company": "Palo Alto Networks",
+  "deadline": null,
+  "degree_time": "לפחות 3 סמסטרים (שנה וחצי) לסיום",
+  "description": "סטודנט/ית למחקר אבטחה ב-Idira (אבטחת זהויות) של Palo Alto: פיתוח אב-טיפוס ליכולות הגנה, בניית זיהויים מבוססי דאטה ומחקר אבטחה של סוכני AI.",
+  "education": "סטודנט/ית ל-B.Sc או M.Sc במדעי המחשב, הנדסת תוכנה, סייבר או תחום קרוב",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-15",
+  "history": [
+    {
+      "at": "2026-12-15T07:00:00Z",
+      "note": "נמצא ע\"י sitemap:paloalto",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "work_mode": "המודעה אומרת שרוב הצוותים עובדים מהמשרד במשרה מלאה, עם גמישות"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "salary",
+    "experience",
+    "deadline",
+    "apply_instructions"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-14",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "rank": "high",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט 2-3 ימים בפתח תקווה עם Python ו-AI; התפקיד מחקר אבטחה (גבולי) ולכן לבדיקה שלך"
+  },
+  "requirements_adv": [
+    "CTF, באג באונטי, תרומה לקוד פתוח או מחקר אבטחה אישי"
+  ],
+  "requirements_must": [
+    "סטודנט/ית ל-B.Sc/M.Sc במדעי המחשב, הנדסת תוכנה, סייבר או תחום קרוב, עם לפחות 3 סמסטרים לסיום",
+    "זמינות ל-2-3 ימים בשבוע (כ-20 שעות)",
+    "ידע באחד מהבאים: אבטחת אפליקציות, אבטחת ענן, DevOps, פרוטוקולי זהות (OAuth, MFA), פרוטוקולי רשת או אפליקציות ווב",
+    "Python או שפת סקריפטים דומה ועניין בניתוח דאטה גדול",
+    "יכולת למידה מהירה"
+  ],
+  "salary": null,
+  "scope": "2-3 ימים בשבוע (כ-20 שעות)",
+  "sightings": [
+    {
+      "date": "2026-12-15",
+      "source": "sitemap:paloalto",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-dark-phoenix-idira-labs/47263/104587720224"
+    }
+  ],
+  "source": "sitemap:paloalto",
+  "status": "new",
+  "title": "Security Researcher Intern (Dark Phoenix-Idira Labs)",
+  "uncertain": true,
+  "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/security-researcher-intern-dark-phoenix-idira-labs/47263/104587720224",
+  "work_mode": "משרד"
+}

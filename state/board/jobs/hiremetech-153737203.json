@@ -5,13 +5,11 @@
     "התפקיד משפטי (עורך פטנטים), לא פיתוח תוכנה",
     "הדרישה לבוגרי תואר ראשון"
   ],
-  "apply_instructions": "קורות חיים, גיליון ציונים ומכתב מקדים",
   "apply_url": "https://juniors.hiremetech.com/job/153737203",
+  "compacted": "2026-12-15",
   "company": "GNY — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "התמחות כמתמחה בעריכת פטנטים במשרד עו\"ד לקניין רוחני. תפקיד משפטי, לא פיתוח תוכנה.",
-  "education": "תואר ראשון לפחות, עדיף הנדסת מכונות / אוירונוטיקה / חשמל / פיזיקה; ממוצע 80+",
   "employment": null,
   "experience": "לא נדרש",
   "first_seen": "2026-11-14",
@@ -22,36 +20,18 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "company": "שם המשרד GNY מופיע בטקסט המודעה"
-  },
   "is_job": true,
   "level": [
     "התמחות",
     "סטודנט"
   ],
   "location": "Tel Aviv",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-14",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "התפקיד אינו פיתוח תוכנה (מתמחה בעריכת פטנטים) ודורש בוגר תואר"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "תואר ראשון (BSc) לפחות",
-    "ממוצע 80+ (87+ במכללה)",
-    "עברית ואנגלית ברמה גבוהה"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

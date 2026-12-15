@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/152488548",
+  "compacted": "2026-12-15",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "תיאום שירות רפואי.",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-14",
@@ -20,30 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "כפר סבא",
-  "not_stated": [
-    "scope",
-    "experience",
-    "education",
-    "degree_time",
-    "salary",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-14",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "שירות רפואי, לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

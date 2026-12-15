@@ -1,0 +1,70 @@
+{
+  "after_prefilter": 7,
+  "at": "2026-12-15T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 3,
+  "candidates": 10,
+  "closed": 0,
+  "compacted": 24,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-12",
+      "since": "2026-12-13",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0",
+    "Drushim: FetchError: network error from https://webapi.drushim.co.il/api/jobs/search?searchterm=%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98&catdir=5&page=1: <urlopen error [Errno 11001] getaddrinfo failed>",
+    "JobMaster: FetchError: network error from https://www.jobmaster.co.il/jobs/q-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/: <urlopen error [Errno 11001] getaddrinfo failed>"
+  ],
+  "far": 0,
+  "found_new": 10,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 4,
+  "prefiltered": [
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הרימון 2, אזור התעשייה חבל מודיעין, שוהם 6082929, Modiin",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לשיווק לחטיבת המאפה של אסם נסטלה (Industrial Zone Hevel Modiin, Israel, 7314200)",
+      "url": "https://hiremetech.com/en-il/job/156198291"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הרימון 2, אזור התעשייה חבל מודיעין, שוהם 6082929, Modiin",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה (Industrial Zone Hevel Modiin, Israel, 7314200)",
+      "url": "https://hiremetech.com/en-il/job/156198290"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya, Yokneam",
+      "reason": "תחום אחר (הנדסת מכונות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית להנדסת מכונות",
+      "url": "https://hiremetech.com/en-il/job/156198022"
+    }
+  ],
+  "prefiltered_count": 3,
+  "removed": 0,
+  "sources_read": 29,
+  "sources_total": 39,
+  "summary": "4 עברו · 3 סוננו ע\"י המוח · 3 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 7,
+  "warnings": []
+}
