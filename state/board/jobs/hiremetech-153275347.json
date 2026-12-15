@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153275347",
+  "compacted": "2026-12-16",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "תקשורת ואבטחת מידע (Fortinet, Cisco, רשתות).",
-  "education": null,
   "employment": null,
   "experience": "1+ שנים",
   "first_seen": "2026-11-15",
@@ -20,31 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "work_mode",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום IT / רשתות ואבטחה, 5 ימים בשבוע"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "5 ימים בשבוע",
   "sightings": [

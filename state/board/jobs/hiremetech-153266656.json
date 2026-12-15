@@ -3,13 +3,11 @@
   "alerts": [
     "מועמד הכפילות g18 (ZOLL Itamar) — תפקיד דומה אך מיקום וחברה שונים, לא כפילות"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153266656",
+  "compacted": "2026-12-16",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "פיתוח אלגוריתמי עיבוד אות ותקשורת (Matlab/Python, FPGA) בחטיבת מערכות טילים וחלל.",
-  "education": "תואר שני בהנדסת חשמל (חובה)",
   "employment": "קבועה",
   "experience": "שנתיים לפחות",
   "first_seen": "2026-11-15",
@@ -20,32 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "באר יעקב",
-  "not_stated": [
-    "salary",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-08",
-  "prefs_down": [],
-  "prefs_up": [
-    "Python"
-  ],
   "relevance": {
     "pass": false,
     "reason": "דורש תואר שני בחשמל, שנתיים ניסיון, משרה מלאה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "תואר שני בהנדסת חשמל",
-    "שנתיים ניסיון בעיבוד אות"
-  ],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [

@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
     "סתירה במיקום: כותרת רמלה-לוד מול תל אביב באתר"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153201275",
+  "compacted": "2026-12-16",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "אחות מרפאה.",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-15",
@@ -21,37 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "location": "מהכותרת; באתר מסומן תל אביב"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "רמלה-לוד",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "סיעוד, לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "רישיון אחות מוסמכת"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

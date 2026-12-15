@@ -1,0 +1,67 @@
+{
+  "agent_id": "hiremetech:156210985",
+  "alerts": [
+    "כתובת האתר (המרד 27, תל אביב) שונה מהמיקום בכותרת (אור יהודה / יהוד) — הכותרת קובעת"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156210985",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סיוע לאחות מוסמכת במתן שירותי סיעוד במרפאה: ניטור, מדידות, חבישות, אק\"ג.",
+  "education": "סטודנט/ית לתואר ראשון בסיעוד (שנים א'-ד') או הסבה לאחיות שנה א'",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-16",
+  "history": [
+    {
+      "at": "2026-12-16T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "הוסק מכך שהעבודה במרפאה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "אור יהודה / יהוד",
+  "not_stated": [
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — סיעוד, דורש סטודנט לסיעוד"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית לסיעוד שנים א'-ד' או הסבה לאחיות שנה א'",
+    "מכוונות ומחויבות טיפולית",
+    "יחסי אנוש טובים ועבודת צוות",
+    "בדיקה במרפאה תעסוקתית והשלמת חיסונים"
+  ],
+  "salary": null,
+  "scope": "40% משרה",
+  "sightings": [
+    {
+      "date": "2026-12-16",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156210985"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית לאֲחָיוּת- אור יהודה יהוד",
+  "url": "https://hiremetech.com/en-il/job/156210985",
+  "work_mode": "בשטח"
+}

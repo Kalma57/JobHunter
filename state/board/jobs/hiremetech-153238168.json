@@ -5,13 +5,11 @@
     "לא בטוח: תפקיד משולב Backend ו-DevOps (גבולי), ולא כתוב אם זו משרת סטודנט או היקף המשרה",
     "הבדיקה מול hiremetech-151850856 (אותו שם תפקיד, אותה עיר, חברה חסויה בשני הצדדים) — לא הוכח שזו אותה משרה, לכן לא סומנה ככפילות"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153238168",
+  "compacted": "2026-12-16",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "Backend ו-DevOps (TypeScript, Node.js, PostgreSQL, AWS, Docker).",
-  "education": null,
   "employment": null,
   "experience": "עד 2 שנים",
   "first_seen": "2026-11-15",
@@ -22,33 +20,18 @@
       "status": "new"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "rank": "mid",
   "relevance": {
     "pass": true,
     "reason": "פיתוח Backend, תל אביב (מרכז); תפקיד DevOps גבולי והיקף לא צוין ולכן עוברת לבדיקתך"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

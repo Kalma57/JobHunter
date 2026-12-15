@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156211234",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156211234",
+  "company": "משרד עורכי דין מורני שיטרית (דרך HireMeTech)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות במשרד עורכי דין באשקלון: ניסוח מסמכים משפטיים והוצאה לפועל. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-16",
+  "history": [
+    {
+      "at": "2026-12-16T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '9h ago' ביחס לתאריך האיסוף 2026-12-16",
+    "work_mode": "מתגית 'Office' של האתר"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "אשקלון",
+  "not_stated": [
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — התמחות במשפטים"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-16",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156211234"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "מתמחה במשרד עורכי דין מורני שיטרית, אשקלון",
+  "url": "https://hiremetech.com/en-il/job/156211234",
+  "work_mode": "משרד"
+}

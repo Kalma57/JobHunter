@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156207287",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "השכר בדולרים לשעה נראה כשגיאת תיוג של האתר (כנראה ₪)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156207287",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט בבית הדין הרבני בפתח תקווה / אריאל. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-16",
+  "history": [
+    {
+      "at": "2026-12-16T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '13h ago' ביחס לתאריך האיסוף 2026-12-16",
+    "work_mode": "מתגית 'Office' של האתר"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "פתח תקווה / אריאל",
+  "not_stated": [
+    "scope",
+    "employment",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — משרה מנהלית / משפטית בבית הדין הרבני"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": "$96–$120/hr (כפי שמופיע באתר)",
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-16",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156207287"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "משרת סטודנט/ית לבית הדין הרבני בפתח תקווה/אריאל",
+  "url": "https://hiremetech.com/en-il/job/156207287",
+  "work_mode": "משרד"
+}

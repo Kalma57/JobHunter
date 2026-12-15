@@ -1,0 +1,85 @@
+{
+  "agent_id": "eightfold:qualcomm:446722712848",
+  "alerts": [
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://careers.qualcomm.com/careers/job/446722712848",
+  "company": "Qualcomm",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בצוות RF System ו-RF & Digital HW: תכנון סכמות ו-PCB, bring-up לחומרה, מדידות RF במעבדה, אוטומציית בדיקות ודיבאג חומרה.",
+  "education": "סטודנט/ית לתואר ראשון שנה ג' או לתואר שני בהנדסת חשמל או תחום דומה",
+  "employment": null,
+  "experience": "לא נדרש (ניסיון כטכנאי אלקטרוניקה / הנדסאי — יתרון)",
+  "first_seen": "2026-12-16",
+  "history": [
+    {
+      "at": "2026-12-16T07:00:00Z",
+      "note": "נמצא ע\"י eightfold:qualcomm",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "הוסק מהעבודה במעבדה (\"willingness to work in a laboratory environment\")"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "כפר נטר (שרון)",
+  "not_stated": [
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד חומרה (תכנון PCB, RF, bring-up) — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "הבנה בסיסית ב-RF ותקשורת אלחוטית",
+    "היכרות עם כלי סכמות ו-PCB (OrCAD, Allegro, Altium)",
+    "ניסיון עם ציוד מעבדה (Spectrum Analyzer, Signal Generator, Oscilloscope, Network Analyzer)",
+    "ניסיון בתכנות / סקריפטים, בעיקר Python",
+    "ניסיון בפיתוח בדיקות אוטומטיות",
+    "ניסיון קודם כטכנאי אלקטרוניקה או הנדסאי",
+    "היכרות עם מעגלים אלקטרוניים ודיבאג חומרה"
+  ],
+  "requirements_must": [
+    "סטודנט/ית שנה ג' לתואר ראשון או תואר שני בהנדסת חשמל או תחום דומה",
+    "יכולת טכנית, חשיבה אנליטית ופתרון בעיות",
+    "גישה מעשית ונכונות לעבוד במעבדה",
+    "היכרות עם כלי AI ושימוש בהם למשימות הנדסיות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-16",
+      "source": "eightfold:qualcomm",
+      "url": "https://careers.qualcomm.com/careers/job/446722712848"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156213746"
+    }
+  ],
+  "source": "eightfold:qualcomm",
+  "status": "filtered",
+  "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
+  "url": "https://careers.qualcomm.com/careers/job/446722712848",
+  "work_mode": "משרד"
+}

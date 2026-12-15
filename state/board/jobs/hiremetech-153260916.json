@@ -7,13 +7,11 @@
     "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153260916",
+  "compacted": "2026-12-16",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "תרגום מעברית לאנגלית ועריכה והגהה.",
-  "education": null,
   "employment": "חלקית",
   "experience": "2+ שנים",
   "first_seen": "2026-11-15",
@@ -24,30 +22,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "work_mode",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תרגום, לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "משרה חלקית",
   "sightings": [

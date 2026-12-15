@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156210984",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156210984",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית לסיעוד בתל אביב. הטקסט המלא לא זמין.",
+  "education": "סטודנט/ית לתואר ראשון בסיעוד",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-16",
+  "history": [
+    {
+      "at": "2026-12-16T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '9h ago' ביחס לתאריך האיסוף 2026-12-16"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב (עבר הירקון)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — סיעוד, דורש סטודנט לסיעוד"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון בסיעוד",
+    "השלמת חיסונים"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-16",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156210984"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית לאֲחָיוּת בעבר הירקון- אזורי חן ת''א",
+  "url": "https://hiremetech.com/en-il/job/156210984",
+  "work_mode": null
+}

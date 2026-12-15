@@ -3,13 +3,11 @@
   "alerts": [
     "סתירה במיקום: שוהם מול תל אביב; הטקסט קובע — תל אביב"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153259694",
+  "compacted": "2026-12-16",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "פיתוח דוחות ודשבורדים ומודלי נתונים ב-Qlik Sense מול מחסן נתונים.",
-  "education": "תואר ראשון במדעי המחשב / הנדסה / כלכלה",
   "employment": "קבועה",
   "experience": "שנתיים לפחות (חובה)",
   "first_seen": "2026-11-15",
@@ -20,34 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "salary",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-08",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד BI / נתונים, משרה מלאה, שנתיים ניסיון חובה"
   },
-  "requirements_adv": [
-    "MSSQL",
-    "DWH"
-  ],
-  "requirements_must": [
-    "שנתיים ניסיון ב-Qlik Sense",
-    "תואר ראשון",
-    "פיתוח מודלים מורכבים"
-  ],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [
