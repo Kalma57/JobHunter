@@ -3,8 +3,8 @@
   "at": "2026-12-15T07:00:00Z",
   "backlog": 0,
   "borderline": [],
-  "brain_filtered": 3,
-  "candidates": 10,
+  "brain_filtered": 0,
+  "candidates": 17,
   "closed": 0,
   "compacted": 24,
   "down_sources": [
@@ -15,7 +15,7 @@
       "source": "eightfold:microsoft"
     }
   ],
-  "dry_days": 1,
+  "dry_days": 0,
   "duplicates_code": 0,
   "errors": [
     "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
@@ -25,15 +25,13 @@
     "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
     "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
-    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0",
-    "Drushim: FetchError: network error from https://webapi.drushim.co.il/api/jobs/search?searchterm=%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98&catdir=5&page=1: <urlopen error [Errno 11001] getaddrinfo failed>",
-    "JobMaster: FetchError: network error from https://www.jobmaster.co.il/jobs/q-%D7%A1%D7%98%D7%95%D7%93%D7%A0%D7%98-%D7%AA%D7%95%D7%9B%D7%A0%D7%94/: <urlopen error [Errno 11001] getaddrinfo failed>"
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0"
   ],
   "far": 0,
-  "found_new": 10,
+  "found_new": 14,
   "kind": "daily",
   "merged": 0,
-  "passed": 4,
+  "passed": 0,
   "prefiltered": [
     {
       "company": "חסוי — דרך HireMeTech",
@@ -58,13 +56,70 @@
       "source": "hiremetech:juniors",
       "title": "סטודנט.ית להנדסת מכונות",
       "url": "https://hiremetech.com/en-il/job/156198022"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הרימון 2, אזור התעשייה חבל מודיעין, שוהם 6082929, Modiin",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לשיווק לחטיבת המאפה של אסם נסטלה (Industrial Zone Hevel Modiin, Israel, 7314200)",
+      "url": "https://hiremetech.com/en-il/job/156198291"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הרימון 2, אזור התעשייה חבל מודיעין, שוהם 6082929, Modiin",
+      "reason": "תחום אחר (שיווק בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה (Industrial Zone Hevel Modiin, Israel, 7314200)",
+      "url": "https://hiremetech.com/en-il/job/156198290"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya, Yokneam",
+      "reason": "תחום אחר (הנדסת מכונות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט.ית להנדסת מכונות",
+      "url": "https://hiremetech.com/en-il/job/156198022"
+    },
+    {
+      "company": "פלאפון",
+      "location": "פתח תקווה",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "משרה היברידית! נציגי.ות שירות ותמיכה לחברת פלאפון",
+      "url": "https://www.drushim.co.il/job/39377579/6420fafd/"
+    },
+    {
+      "company": "בזן -בתי זיקוק בחיפה",
+      "location": "חיפה",
+      "reason": "תחום אחר (הנדסה כימית בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "לומד/ת הנדסה כימית/חומרים/סביבה- מקומכם איתנו!",
+      "url": "https://www.drushim.co.il/job/39398916/1327ff24/"
+    },
+    {
+      "company": "המרכץ לייעוץ והשמה",
+      "location": "רמת גן",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "רכז/ת אקדמי/ת וקשרי סטודנטים - שכר מעולה!",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9947862"
+    },
+    {
+      "company": "תיגבור חברה ארצית לשרותי כ\"א",
+      "location": "באר יעקב",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "סטודנט/ית לתפקיד בקר/ית SOC- באר יעקוב",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9946960"
     }
   ],
-  "prefiltered_count": 3,
-  "removed": 0,
-  "sources_read": 29,
+  "prefiltered_count": 10,
+  "removed": 5,
+  "retry_pass": true,
+  "sources_read": 31,
   "sources_total": 39,
-  "summary": "4 עברו · 3 סוננו ע\"י המוח · 3 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "summary": "0 עברו · 0 סוננו ע\"י המוח · 10 סוננו בקוד · 0 כפילויות · 0 ממתינות",
   "to_brain": 7,
   "warnings": []
 }
