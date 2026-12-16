@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:156229769",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech (רק כרטיס הרשימה).",
+    "סתירה במיקום: 'מגדל מילניום, תל אביב ... Webster Groves' (ארה\"ב).",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156229769",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "Co-op במדעי המזון, מאי-דצמבר 2027.",
+  "education": null,
+  "employment": "זמנית",
+  "experience": null,
+  "first_seen": "2026-12-17",
+  "history": [
+    {
+      "at": "2026-12-17T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "מהכותרת 'Co-op (May-Dec 2027)'",
+    "posted_at": "מ-'5h ago' ביחס לאיסוף בבוקר 17/12"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": null,
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-17",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — מדעי המזון, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-17",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156229769"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Food Science Co-op (May-Dec 2027)",
+  "url": "https://hiremetech.com/en-il/job/156229769",
+  "work_mode": null
+}

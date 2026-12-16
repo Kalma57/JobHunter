@@ -3,13 +3,11 @@
   "alerts": [
     "סתירה: האתר מסמן Full-time, הטקסט אומר משרה חלקית 13:00-18:00"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153886476",
+  "compacted": "2026-12-17",
   "company": "מכללת סייברנט ישראל (דרך HireMeTech)",
   "deadline": null,
   "degree_time": null,
-  "description": "הדרכת חוגי AI, רובוטיקה, גיימינג ואנגלית בבתי ספר.",
-  "education": "סטודנטים מכל החוגים עם זיקה טכנולוגית",
   "employment": "חלקית",
   "experience": "לא נדרש",
   "first_seen": "2026-11-16",
@@ -20,33 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "השפלה, השרון וגוש דן (בבתי ספר)",
-  "not_stated": [
-    "salary",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-16",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "הדרכה / הוראה, לא פיתוח תוכנה"
   },
-  "requirements_adv": [
-    "רקע בהדרכה בתנועת נוער",
-    "היכרות עם Minecraft"
-  ],
-  "requirements_must": [
-    "זיקה טכנולוגית",
-    "אהבה לעבודה עם ילדים"
-  ],
   "salary": null,
   "scope": "חלקית, 13:00-18:00",
   "sightings": [

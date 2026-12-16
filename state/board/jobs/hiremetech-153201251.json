@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153201251",
+  "compacted": "2026-12-17",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "אח/ות במרפאה בהרצליה.",
-  "education": "רישיון אחות מוסמכת",
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-16",
@@ -20,34 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "השרון (הרצליה)",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "סיעוד, לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "רישיון אחות מוסמכת"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

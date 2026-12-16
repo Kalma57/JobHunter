@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156224214",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech (רק כרטיס הרשימה).",
+    "סתירה במיקום: 'קרית המדע 11, ירושלים, ישראל, בני ברק' — לא ברור אם ירושלים או בני ברק.",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה.",
+    "לא כפילות של המשרה ברעננה (156224748) — שם זהה אבל מיקום שונה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156224214",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לתפקיד SDR (פיתוח מכירות) — מחקר, אנליזה ותקשורת.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-17",
+  "history": [
+    {
+      "at": "2026-12-17T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "מ-'10h ago' ביחס לאיסוף בבוקר 17/12"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": null,
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-16",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — מכירות (SDR), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-17",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156224214"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Student SDR Analyst",
+  "url": "https://hiremetech.com/en-il/job/156224214",
+  "work_mode": null
+}

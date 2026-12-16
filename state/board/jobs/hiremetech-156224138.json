@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:156224138",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech (רק כרטיס הרשימה).",
+    "סתירה במיקום: 'Ha-Gavish St 5, Netanya, Ramat HaSharon' — נתניה או רמת השרון (שתיהן בשרון).",
+    "לא בטוח: 'מיישם הגנת סייבר' יכול להיות תפעול/IT אבטחה ולא פיתוח תוכנה — בלי הטקסט המלא אי אפשר לדעת.",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156224138",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית ליישום הגנת סייבר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-17",
+  "history": [
+    {
+      "at": "2026-12-17T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "מ-'11h ago' ביחס לאיסוף בבוקר 17/12"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": null,
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-16",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "תפקיד סטודנט טכנולוגי גבולי (סייבר) — עוברת לבדיקה שלך כי המודעה קטועה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-17",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156224138"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "סטודנט.ית מיישם.ת הגנת הסייבר",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156224138",
+  "work_mode": null
+}

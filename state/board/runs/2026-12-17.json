@@ -1,0 +1,112 @@
+{
+  "after_prefilter": 13,
+  "at": "2026-12-17T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "Student SDR Analyst — לא כפילות",
+    "Project Management Officer — לא כפילות",
+    "People and Training Programs Support Student - Kiryat Gat — כפילות של hiremetech-156224139: אותו תפקיד בדיוק (People and Training Programs Support Student), אותו מיקום (קריית גת), אותו מפרסם חסוי — פרסום כפול (LinkedIn מול אתר החברה) בלי סתירה"
+  ],
+  "brain_filtered": 9,
+  "candidates": 21,
+  "closed": 0,
+  "compacted": 26,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-12",
+      "since": "2026-12-13",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 2,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=20"
+  ],
+  "far": 0,
+  "found_new": 21,
+  "kind": "daily",
+  "merged": 1,
+  "passed": 3,
+  "prefiltered": [
+    {
+      "company": "Partner",
+      "location": "ראש העין",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג.ת צ'אט - אווירה,שכר ותנאים אשששש",
+      "url": "https://www.drushim.co.il/job/39424946/50431171/"
+    },
+    {
+      "company": "מכללת אורנים",
+      "location": "קריית טבעון",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "רכז.ת מערכת ומכינה קדם - אקדמית",
+      "url": "https://www.drushim.co.il/job/39413641/060d9dfa/"
+    },
+    {
+      "company": "CALANIT by one",
+      "location": "פתח תקווה",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג תמיכה למוקד טכני בפתח תקווה",
+      "url": "https://www.drushim.co.il/job/39411190/636f198f/"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הרב כהנמן 129, בני ברק 5155366, דרום |",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לבקרת איכות- נתיבות",
+      "url": "https://hiremetech.com/en-il/job/156222072"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קדם 132, יפו, תל אביב-יפו, 6806632, Holon",
+      "reason": "תחום אחר (משפטי בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מתמחה לשירות המשפטי בעיריית חולון",
+      "url": "https://hiremetech.com/en-il/job/156221799"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv, Israel",
+      "reason": "תחום אחר (Technician בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
+      "url": "https://hiremetech.com/en-il/job/156223024"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "אליעזר קפלן 9, קריית הג׳וינט, גבעת רם, ירושלים 9103401, Jerusalem",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז/ת דיגיטל (משרת סטודנט – 50% משרה) - לקמפוס ג׳וינט-וואהל",
+      "url": "https://hiremetech.com/en-il/job/156225121"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קדם 132, יפו, תל אביב-יפו, 6806632, Rehovot",
+      "reason": "תחום אחר (מזכיר בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מזכיר/ה משפטי/ת במשרד עורכי דין דניאל נהרי ושות', רחובות",
+      "url": "https://hiremetech.com/en-il/job/156220902"
+    }
+  ],
+  "prefiltered_count": 8,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "3 עברו · 9 סוננו ע\"י המוח · 8 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 13,
+  "warnings": []
+}

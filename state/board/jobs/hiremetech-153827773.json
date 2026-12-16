@@ -5,13 +5,11 @@
     "לבדיקה שלך: תוכנה/קושחה — ייתכן שחלק מהתפקיד קרוב לחומרה; אין פרטים על שנה בתואר",
     "Python מופיע רק בתגיות האתר"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153827773",
+  "compacted": "2026-12-17",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "התמחות בפיתוח תוכנה/קושחה בפארק עופר, פתח תקווה (Python לפי תגיות האתר).",
-  "education": null,
   "employment": "חלקית",
   "experience": null,
   "first_seen": "2026-11-16",
@@ -22,35 +20,19 @@
       "status": "new"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "התמחות",
     "סטודנט"
   ],
   "location": "פתח תקווה",
-  "not_stated": [
-    "work_mode",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [
-    "Python"
-  ],
   "rank": "mid",
   "relevance": {
     "pass": true,
     "reason": "התמחות בפיתוח תוכנה, משרה חלקית במרכז"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "חלקית",
   "sightings": [

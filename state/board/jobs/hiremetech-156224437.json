@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156224437",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech (רק כרטיס הרשימה).",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה.",
+    "תגית '2+ yrs' באתר לסטודנט — לא ברור אם זו דרישת ניסיון."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156224437",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית ליחידה לניתוח מוניטרי בחטיבת המחקר (כתובת: רחוב בנק ישראל 2, ירושלים).",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-17",
+  "history": [
+    {
+      "at": "2026-12-17T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "מ-'10h ago' ביחס לאיסוף בבוקר 17/12"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "ירושלים",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-16",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — מחקר כלכלי/מוניטרי, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-17",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156224437"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית ביחידה לניתוח מוניטרי, באגף המוניטרי, בחטיבת המחקר (סטודנט)",
+  "url": "https://hiremetech.com/en-il/job/156224437",
+  "work_mode": null
+}

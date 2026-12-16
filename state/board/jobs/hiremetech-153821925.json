@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
     "סתירה במיקום: הכתובת בפתח תקווה, האזור מסומן שפלה"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153821925",
+  "compacted": "2026-12-17",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "אינטגרטור/ית DevOps (CI/CD, Azure DevOps, TFS, AWS).",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-16",
@@ -21,33 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": null,
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "משרת ג'וניור, לא משרת סטודנט"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

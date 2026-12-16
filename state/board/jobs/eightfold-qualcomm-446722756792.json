@@ -1,0 +1,83 @@
+{
+  "agent_id": "eightfold:qualcomm:446722756792",
+  "alerts": [
+    "סתירה במיקום: האתר כותב 'Hod Hasharon, Haifa District' — הוד השרון נמצאת באזור השרון/מרכז, לא במחוז חיפה. הכותרת אומרת Hod Hasharon.",
+    "לא בטוח: נדרשים לפחות 4 סמסטרים לסיום. עם סיום ב-2028, מאביב 2027 נשארים בערך 3-4 סמסטרים — תלוי בחודש הסיום ובספירת הסמסטר הנוכחי.",
+    "לא בטוח: קושחה (firmware) למודם — פיתוח תוכנה embedded בשפת C, קרוב לחומרה. כדאי לבדוק אם זה מעניין אותך.",
+    "נדרש ממוצע 80 לפחות + גיליון ציונים."
+  ],
+  "apply_instructions": "לצרף גיליון ציונים מלא לקורות החיים ולבקשה",
+  "apply_url": "https://careers.qualcomm.com/careers/job/446722756792",
+  "company": "Qualcomm",
+  "deadline": null,
+  "degree_time": "לפחות 4 סמסטרים לסיום התואר",
+  "description": "מתמחה בצוות Firmware של מודם 5G/6G: פיתוח קושחה משובצת בזמן אמת (בקרה, תזמון, מכונות מצבים, בקרת RF), אינטגרציה ודיבאג מול חומרה.",
+  "education": "סטודנט/ית פעיל/ה ל-B.Sc או M.Sc בהנדסת מחשבים, הנדסת חשמל, מדעי המחשב או תחום קשור",
+  "employment": "חלקית",
+  "experience": "לא נדרש",
+  "first_seen": "2026-12-17",
+  "history": [
+    {
+      "at": "2026-12-17T07:00:00Z",
+      "note": "נמצא ע\"י eightfold:qualcomm",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "הוד השרון",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-16",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [
+    "Python",
+    "עבודה עם AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות סטודנט בפיתוח קושחה (תוכנה) בהוד השרון, שני ימים בשבוע — עוברת, עם ספק לגבי מספר הסמסטרים לסיום"
+  },
+  "requirements_adv": [
+    "ניסיון בפיתוח embedded / מיקרו-בקרים",
+    "מערכות זמן אמת, פסיקות, מקביליות",
+    "C++, Python, Linux",
+    "תקשורת אלחוטית / RF",
+    "שימוש בכלי קוד AI (Copilot, Claude Code)",
+    "פרויקטים ב-embedded / firmware"
+  ],
+  "requirements_must": [
+    "סטודנט/ית ל-B.Sc/M.Sc בהנדסת מחשבים / חשמל / מדעי המחשב עם לפחות 4 סמסטרים לסיום",
+    "ממוצע 80 לפחות",
+    "זמינות לשני ימים מלאים בשבוע לפחות",
+    "תכנות טוב ב-C",
+    "מבני נתונים, אלגוריתמים וארכיטקטורת מחשבים",
+    "הבנה בסיסית במערכות הפעלה, ניהול זיכרון ותוכנה low-level"
+  ],
+  "salary": null,
+  "scope": "חלקית במהלך שנת הלימודים, מינימום שני ימים מלאים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-17",
+      "source": "eightfold:qualcomm",
+      "url": "https://careers.qualcomm.com/careers/job/446722756792"
+    }
+  ],
+  "source": "eightfold:qualcomm",
+  "status": "new",
+  "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
+  "uncertain": true,
+  "url": "https://careers.qualcomm.com/careers/job/446722756792",
+  "work_mode": null
+}

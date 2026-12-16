@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:156224844",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech (רק כרטיס הרשימה).",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, החברה חסויה.",
+    "לא כפילות של Project Management Intern (153526509) — כותרת שונה ואין מספיק פרטים."
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156224844",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תפקיד PMO (ניהול פרויקטים), Excel.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-17",
+  "history": [
+    {
+      "at": "2026-12-17T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "מתגית האתר 'Student / Intern' בלבד",
+    "posted_at": "מ-'10h ago' ביחס לאיסוף בבוקר 17/12"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "ישראל",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-16",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — ניהול פרויקטים (PMO), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-17",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156224844"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Project Management Officer",
+  "url": "https://hiremetech.com/en-il/job/156224844",
+  "work_mode": null
+}

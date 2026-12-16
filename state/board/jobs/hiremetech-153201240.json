@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153201240",
+  "compacted": "2026-12-17",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "עבודה סוציאלית טיפולית בבני ברק, החלפה לחופשת לידה.",
-  "education": "רישום בפנקס העובדים הסוציאליים",
   "employment": "זמנית (החלפה לחופשת לידה)",
   "experience": null,
   "first_seen": "2026-11-16",
@@ -20,33 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "בני ברק",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "salary",
-    "experience",
-    "degree_time",
-    "deadline",
-    "posted_at"
-  ],
   "notes": "",
   "posted_at": null,
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "עבודה סוציאלית, לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "רישום בפנקס העובדים הסוציאליים"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [
