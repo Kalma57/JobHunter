@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156236758",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים ב-HireMeTech",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, המעסיק חסוי",
+    "סתירה: הכותרת אומרת קרית אונו, הכתובת בתל אביב-יפו"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156236758",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית לסיעוד (אחיות) עבור קרית אונו.",
+  "education": "סטודנט/ית לתואר ראשון בסיעוד",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-19",
+  "history": [
+    {
+      "at": "2026-12-19T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"1 day ago\" לפי תאריך האיסוף 2026-12-19"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-18",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — סיעוד, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון בסיעוד",
+    "השלמת חיסונים"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-19",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156236758"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית לאֲחָיוּת לקרית אונו",
+  "url": "https://hiremetech.com/en-il/job/156236758",
+  "work_mode": null
+}

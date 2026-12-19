@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153972817",
+  "compacted": "2026-12-18",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מתמחה / רואה חשבון צעיר לחטיבת ייעוץ כלכלי בירושלים.",
-  "education": null,
   "employment": null,
   "experience": "עד 2 שנים",
   "first_seen": "2026-11-17",
@@ -20,35 +18,18 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "\"1h ago\" לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "התמחות",
     "ג'וניור"
   ],
   "location": "ירושלים",
-  "not_stated": [
-    "work_mode",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline",
-    "requirements_must",
-    "requirements_adv"
-  ],
   "notes": "",
   "posted_at": "2026-11-17",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום אחר — ראיית חשבון / ייעוץ כלכלי, משרה מלאה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [

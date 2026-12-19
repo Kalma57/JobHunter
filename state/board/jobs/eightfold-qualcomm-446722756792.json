@@ -4,7 +4,8 @@
     "סתירה במיקום: האתר כותב 'Hod Hasharon, Haifa District' — הוד השרון נמצאת באזור השרון/מרכז, לא במחוז חיפה. הכותרת אומרת Hod Hasharon.",
     "לא בטוח: נדרשים לפחות 4 סמסטרים לסיום. עם סיום ב-2028, מאביב 2027 נשארים בערך 3-4 סמסטרים — תלוי בחודש הסיום ובספירת הסמסטר הנוכחי.",
     "לא בטוח: קושחה (firmware) למודם — פיתוח תוכנה embedded בשפת C, קרוב לחומרה. כדאי לבדוק אם זה מעניין אותך.",
-    "נדרש ממוצע 80 לפחות + גיליון ציונים."
+    "נדרש ממוצע 80 לפחות + גיליון ציונים.",
+    "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": "לצרף גיליון ציונים מלא לקורות החיים ולבקשה",
   "apply_url": "https://careers.qualcomm.com/careers/job/446722756792",
@@ -72,6 +73,11 @@
       "date": "2026-12-17",
       "source": "eightfold:qualcomm",
       "url": "https://careers.qualcomm.com/careers/job/446722756792"
+    },
+    {
+      "date": "2026-12-19",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156234191"
     }
   ],
   "source": "eightfold:qualcomm",

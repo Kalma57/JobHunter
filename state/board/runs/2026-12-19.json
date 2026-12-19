@@ -1,0 +1,63 @@
+{
+  "after_prefilter": 6,
+  "at": "2026-12-19T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "V&V Student — לא כפילות",
+    "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon — כפילות של eightfold-qualcomm-446722756792: אותה כותרת בדיוק (FY27 Firmware Engineer Intern | 5G/6G Modem FW/RF), אותו מיקום (הוד השרון, החרש 4 — משרדי Qualcomm) ופורסמה באותם ימים; HireMeTech מציג רק את הכותרת, ואין סתירה"
+  ],
+  "brain_filtered": 4,
+  "candidates": 8,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-12",
+      "since": "2026-12-13",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 2,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0"
+  ],
+  "far": 0,
+  "found_new": 0,
+  "kind": "daily",
+  "merged": 1,
+  "passed": 1,
+  "prefiltered": [
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Rehovot",
+      "reason": "תחום אחר (Industrial Engineer בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Industrial Engineer - Student",
+      "url": "https://hiremetech.com/en-il/job/156245497"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קדם 132, יפו, תל אביב-יפו, 6806632, Ramla",
+      "reason": "תחום אחר (ביקורת בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית בבית הדין לביקורת משמורת, בתי הדין לאוכלוסין והגירה במשרד המשפטים",
+      "url": "https://hiremetech.com/en-il/job/156236849"
+    }
+  ],
+  "prefiltered_count": 2,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "1 עברו · 4 סוננו ע\"י המוח · 2 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 6,
+  "warnings": []
+}

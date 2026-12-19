@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153628590",
+  "compacted": "2026-12-18",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "תמיכת משתמשי קצה (EUC) — Windows, Office 365, Active Directory, רשתות — ביבנה.",
-  "education": null,
   "employment": null,
   "experience": "1-3 שנים",
   "first_seen": "2026-11-17",
@@ -20,35 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "\"1 day ago\" לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "יבנה",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline",
-    "requirements_must",
-    "requirements_adv"
-  ],
   "notes": "",
   "posted_at": "2026-11-16",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תמיכת IT, ונדרשות 1-3 שנות ניסיון"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

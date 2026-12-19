@@ -16,6 +16,11 @@
       "at": "2026-11-12T07:00:00Z",
       "note": "נמצא ע\"י workday:cisco",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-18T07:00:00Z",
+      "note": "ירדה מאתר החברה",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -39,7 +44,7 @@
     }
   ],
   "source": "workday:cisco",
-  "status": "filtered",
+  "status": "closed",
   "title": "Junior DFT Engineer- ETR- Israel",
   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Tel-Aviv-Yafo-Israel/Junior-DFT-Engineer--ETR--Israel_2025235",
   "work_mode": null

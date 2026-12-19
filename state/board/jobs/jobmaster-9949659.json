@@ -1,0 +1,66 @@
+{
+  "agent_id": "jobmaster:9949659",
+  "alerts": [
+    "מפרסם ≠ מעסיק: מרב\"ד חסוי דרך JobMaster"
+  ],
+  "apply_instructions": "לשלוח קורות חיים",
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9949659",
+  "company": "חסוי — דרך JobMaster",
+  "deadline": null,
+  "degree_time": null,
+  "description": "נציג/ת תמיכה טכנית ואפליקטיבית במרכז ידע בלוד, חומרה ותוכנה; משרה זמנית עד אוגוסט.",
+  "education": null,
+  "employment": "זמנית",
+  "experience": "חצי שנה לפחות בשירות לקוחות או תמיכה טכנית",
+  "first_seen": "2026-12-19",
+  "history": [
+    {
+      "at": "2026-12-19T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "משמרות במיקום בלוד"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "כניסה לתחום"
+  ],
+  "location": "לוד",
+  "not_stated": [
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תמיכה טכנית / IT — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "חצי שנה ניסיון בשירות לקוחות / תמיכה טכנית",
+    "אוריינטציה טכנית ותודעת שירות"
+  ],
+  "salary": "42 ש\"ח לשעה + 1,000 ש\"ח כל חודשיים",
+  "scope": "מלאה או חלקית, מינימום 3 משמרות בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-19",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9949659"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "רוצים להשתלב בעולמות המחשוב וה- IT זו ההזדמנות שלכם!",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9949659",
+  "work_mode": "משרד"
+}

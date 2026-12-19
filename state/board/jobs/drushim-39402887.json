@@ -1,0 +1,69 @@
+{
+  "agent_id": "drushim:39402887",
+  "alerts": [
+    "סתירה: האתר מתייג 'ללא ניסיון', הטקסט דורש ניסיון בעיבוד שבבי ו-CNC"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39402887/75710126/",
+  "company": "אוניברסיטת אריאל",
+  "deadline": null,
+  "degree_time": null,
+  "description": "אחראי/ת על סדנת העיבוד השבבי באוניברסיטת אריאל: הפעלת ציוד CNC, ייצור חלקים לפי שרטוט, הצעות מחיר והזמנת חומרים.",
+  "education": "הנדסאי/מהנדס מכונות",
+  "employment": null,
+  "experience": "ניסיון בעיבוד שבבי ו-CNC — חובה",
+  "first_seen": "2026-12-19",
+  "history": [
+    {
+      "at": "2026-12-19T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "עבודה פיזית בסדנה באוניברסיטה"
+  },
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "אריאל",
+  "not_stated": [
+    "employment",
+    "salary",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — עיבוד שבבי / הנדסת מכונות, משרה מלאה ודורשת ניסיון"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "הנדסאי/מהנדס מכונות",
+    "ניסיון בעיבוד שבבי",
+    "ניסיון כחרט/כרסם CNC",
+    "SolidWorks ו-SolidCAM",
+    "קריאת שרטוטים מכניים"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה (100%)",
+  "sightings": [
+    {
+      "date": "2026-12-19",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39402887/75710126/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "אחראי סדנה לעיבוד שבבי",
+  "url": "https://www.drushim.co.il/job/39402887/75710126/",
+  "work_mode": "משרד"
+}

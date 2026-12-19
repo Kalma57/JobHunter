@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156241130",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים ב-HireMeTech; מוצגות רק תגיות האתר (clinical, medical devices, matlab, python)",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, המעסיק חסוי",
+    "באתר מסומן 'Not available now'"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156241130",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לאימות ותיקוף (V&V) בתחום מכשור רפואי / מחקר קליני.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-19",
+  "history": [
+    {
+      "at": "2026-12-19T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "\"1 day ago\" לפי תאריך האיסוף 2026-12-19"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "קיבוץ אפק, גליל מערבי",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-18",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "V&V (אימות ובדיקות) של מכשור רפואי — לא פיתוח תוכנה, ובגליל המערבי (צפון)"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-19",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156241130"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "V&V Student",
+  "url": "https://hiremetech.com/en-il/job/156241130",
+  "work_mode": null
+}

@@ -20,6 +20,11 @@
       "at": "2026-11-11T07:00:00Z",
       "note": "נמצא ע\"י workday:cisco",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-18T07:00:00Z",
+      "note": "ירדה מאתר החברה",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -64,7 +69,7 @@
     }
   ],
   "source": "workday:cisco",
-  "status": "filtered",
+  "status": "closed",
   "title": "Junior Software Engineer - ETR - Israel",
   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/Junior-Software-Engineer---ETR--Israel_2031073",
   "work_mode": null
