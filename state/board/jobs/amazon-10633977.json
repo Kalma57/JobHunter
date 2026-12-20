@@ -1,0 +1,69 @@
+{
+  "agent_id": "amazon:10633977",
+  "alerts": [
+    "האתר תייג את המשרה במילת המפתח Internship, אבל הטקסט דורש שנת ניסיון מקצועי שאינו התמחות"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://account.amazon.jobs/jobs/10633977/apply",
+  "company": "Amazon (Annapurna Labs Ltd.)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מהנדס/ת תוכנה משובצת בצוות SRD של Annapurna Labs — פיתוח ואופטימיזציה של פרוטוקול תעבורה מהיר ברשת של AWS.",
+  "education": "יתרון: תואר ראשון במדעי המחשב או מקביל",
+  "employment": null,
+  "experience": "1+ שנות ניסיון מקצועי בפיתוח תוכנה (לא כולל התמחות)",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מדרישת שנת ניסיון מקצועי לפחות — משרה למועמד עם ניסיון, לא משרת סטודנט"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "לא משרת סטודנט — דורשת שנת ניסיון מקצועי, ובנוסף בחיפה (צפון)"
+  },
+  "requirements_adv": [
+    "תואר ראשון במדעי המחשב או מקביל"
+  ],
+  "requirements_must": [
+    "1+ שנות ניסיון מקצועי בפיתוח תוכנה (לא התמחות)",
+    "ניסיון בתכנות בשפה אחת לפחות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "Embedded Software Engineer, SRD Annapurna Labs",
+  "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs",
+  "work_mode": null
+}

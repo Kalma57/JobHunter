@@ -24,6 +24,11 @@
       "at": "2026-10-20T07:00:00Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-17, לא הופיעה בסריקה השבועית של 2026-12-20)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -89,7 +94,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "filtered",
+  "status": "closed",
   "title": "Software Automation Student , Annapurna Labs",
   "url": "https://www.amazon.jobs/en/jobs/10582178/software-automation-student-annapurna-labs",
   "work_mode": null

@@ -20,6 +20,11 @@
       "at": "2026-12-11T07:00:00Z",
       "note": "נמצא ע\"י eightfold:qualcomm",
       "status": "new"
+    },
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-15, לא הופיעה בסריקה השבועית של 2026-12-20)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -79,7 +84,7 @@
     }
   ],
   "source": "eightfold:qualcomm",
-  "status": "new",
+  "status": "closed",
   "title": "FY27 Intern - Software Engineering Intern - Ramat Gan",
   "url": "https://careers.qualcomm.com/careers/job/446722622400",
   "work_mode": null

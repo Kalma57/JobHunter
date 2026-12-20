@@ -1,0 +1,69 @@
+{
+  "agent_id": "amazon:10625338",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://account.amazon.jobs/jobs/10625338/apply",
+  "company": "Amazon (Annapurna Labs Ltd.)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מהנדס/ת מוצר בתחום השבבים (בדיקות, תפוקה ואיכות פוסט-סיליקון) לבוגרי הנדסת חשמל, כולל תוכנית הכשרה של 3 חודשים.",
+  "education": "תואר ראשון בהנדסת חשמל",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מ'looking for excellent electrical engineering graduates' — משרה לבוגרים"
+  },
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום חומרה/שבבים (לא פיתוח תוכנה), לבוגרי הנדסת חשמל, ובחיפה"
+  },
+  "requirements_adv": [
+    "ניסיון בתעשיית השבבים (Q&R, Test, Foundry, Product Engineering)",
+    "ניתוח נתוני ייצור בכלי BI / JMP"
+  ],
+  "requirements_must": [
+    "תואר ראשון בהנדסת חשמל",
+    "כישורי ניתוח ופתרון בעיות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10625338/product-engineer"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "Product Engineer",
+  "url": "https://www.amazon.jobs/en/jobs/10625338/product-engineer",
+  "work_mode": null
+}

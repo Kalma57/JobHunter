@@ -18,6 +18,11 @@
       "at": "2026-11-27T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-19, לא הופיעה בסריקה השבועית של 2026-12-20)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -60,7 +65,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "אחראי/ת פרויקטי גמר לתואר ראשון",
   "url": "https://www.drushim.co.il/job/39214483/8d951762/",
   "work_mode": null

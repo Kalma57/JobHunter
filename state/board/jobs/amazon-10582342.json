@@ -14,6 +14,11 @@
       "at": "2026-10-24T07:00:00Z",
       "note": "נמצא ע\"י amazon:amazon",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-13, לא הופיעה בסריקה השבועית של 2026-12-20)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -37,7 +42,7 @@
     }
   ],
   "source": "amazon:amazon",
-  "status": "filtered",
+  "status": "closed",
   "title": "Junior SW Engineer - Virtual Platforms",
   "url": "https://www.amazon.jobs/en/jobs/10582342/junior-sw-engineer-virtual-platforms",
   "work_mode": null

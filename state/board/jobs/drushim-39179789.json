@@ -18,6 +18,11 @@
       "at": "2026-11-25T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-14, לא הופיעה בסריקה השבועית של 2026-12-20)",
+      "status": "closed"
     }
   ],
   "inferred": {
@@ -59,7 +64,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "לחברה קטנה ביקיר ליד אלקנה הנדסאי/ת בניין",
   "url": "https://www.drushim.co.il/job/39179789/e1c54c29/",
   "work_mode": "בשטח"

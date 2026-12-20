@@ -16,6 +16,11 @@
       "at": "2026-12-13T07:00:00Z",
       "note": "נמצא ע\"י lever:mobileye",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-13, לא הופיעה בסריקה השבועית של 2026-12-20)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -64,7 +69,7 @@
     }
   ],
   "source": "lever:mobileye",
-  "status": "filtered",
+  "status": "closed",
   "title": "Junior VLSI Verification Engineer",
   "url": "https://jobs.eu.lever.co/mobileye/a605d0cf-7240-4e60-9536-09ab5949dfaf",
   "work_mode": null

@@ -1,0 +1,118 @@
+{
+  "after_prefilter": 3,
+  "at": "2026-12-20T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 3,
+  "candidates": 13,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0",
+    "HireMeTech: TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://hiremetech.com/en-il/jobs-app?view=jobs&sort_by=posted_date&sort_order=desc&country=IL&job_level=entry,junior,intern&page=1\", waiting until \"domcontentloaded\"\n"
+  ],
+  "far": 0,
+  "found_new": 3,
+  "kind": "weekly",
+  "merged": 0,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "Cato Networks",
+      "location": "Tel Aviv District, Israel",
+      "reason": "תחום אחר (Support Engineer בשם המשרה)",
+      "source": "greenhouse:catonetworks",
+      "title": "Tier 3 Product Support Engineer",
+      "url": "https://www.catonetworks.com/careers/careers-post/4727401101?gh_jid=4727401101"
+    },
+    {
+      "company": "Mobileye",
+      "location": "Ramat Gan, Israel",
+      "reason": "דורש 2+ שנות ניסיון",
+      "source": "lever:mobileye",
+      "title": "Junior DFT Engineer",
+      "url": "https://jobs.eu.lever.co/mobileye/19f2bd7b-2a34-416f-8e04-cdee78e84d55"
+    },
+    {
+      "company": "Mobileye",
+      "location": "Haifa, Israel",
+      "reason": "דורש 2+ שנות ניסיון",
+      "source": "lever:mobileye",
+      "title": "Junior DFT Engineer",
+      "url": "https://jobs.eu.lever.co/mobileye/618a3df6-c072-4688-b518-bd9bef588a88"
+    },
+    {
+      "company": "Palo Alto Networks",
+      "location": "Tel Aviv, IL",
+      "reason": "תחום אחר (Help Desk בשם המשרה)",
+      "source": "sitemap:paloalto",
+      "title": "IT Admin - Help Desk",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/it-admin-help-desk/47263/104722166832"
+    },
+    {
+      "company": "Teva",
+      "location": "Kfar Saba, Israel",
+      "reason": "דורש 2+ שנות ניסיון",
+      "source": "eightfold:teva",
+      "title": "Regulatory Affairs Associate",
+      "url": "https://www.careers.teva/careers/job/563602814005781"
+    },
+    {
+      "company": "Microsoft",
+      "location": "Israel, Multiple Locations, Multiple Locations",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:microsoft",
+      "title": "Senior Product Manager - Excel AI",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557052557"
+    },
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "תחום אחר (Hardware בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Product Hardware Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893399370765"
+    },
+    {
+      "company": "Deloitte",
+      "location": "Tel-Aviv, Tel Aviv",
+      "reason": "תחום אחר (Audit בשם המשרה)",
+      "source": "comeet:deloitte",
+      "title": "Internal Audit Junior",
+      "url": "https://careers.deloitte.co.il/position/2a-674-en/"
+    },
+    {
+      "company": "חסוי — דרך JobMaster",
+      "location": "בית שמש",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "רכז/ת דיגיטל ותוכן- סטודנט/ית / ג’וניור",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9949853"
+    },
+    {
+      "company": "DigitalHunters",
+      "location": "נס ציונה , ראשון לציון , רחובות",
+      "reason": "משרה בכירה (מנהל בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "מנהל/ת קשרי תעשייה ופיתוח שותפויות | מרכז אקדמי מוביל ברחובות",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9949890"
+    }
+  ],
+  "prefiltered_count": 10,
+  "removed": 0,
+  "sources_read": 30,
+  "sources_total": 39,
+  "summary": "0 עברו · 3 סוננו ע\"י המוח · 10 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 3,
+  "warnings": []
+}

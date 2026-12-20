@@ -1,0 +1,81 @@
+{
+  "agent_id": "apple:200699866-0865",
+  "alerts": [
+    "האתר תייג במילת המפתח Graduate, אבל המודעה פונה לחוקרים מנוסים עם תואר שני"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.apple.com/en-us/details/200699866-0865/ml-research-engineer-q",
+  "company": "Apple",
+  "deadline": null,
+  "degree_time": null,
+  "description": "חוקר/ת ומהנדס/ת ML בצוות חדש של Apple — אימון מודלים רב-מודאליים (דיבור, אודיו, ראייה, חיישנים) מקצה לקצה.",
+  "education": "M.Sc ומעלה במדעי המחשב, הנדסת חשמל או תחום קרוב, או ניסיון מעשי מקביל",
+  "employment": null,
+  "experience": "ניסיון במחקר ML באקדמיה או בתעשייה ובאימון רשתות עמוקות מקצה לקצה",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י apple:apple",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מ'experienced machine learning researchers' ודרישת M.Sc — לא משרת סטודנט"
+  },
+  "is_job": true,
+  "level": [
+    "ביניים"
+  ],
+  "location": "הרצליה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-15",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "דורשת תואר שני ומעלה וניסיון מחקרי — לא משרת סטודנט"
+  },
+  "requirements_adv": [
+    "למידה self-supervised / multimodal / LLM",
+    "זיהוי דיבור, אודיו או ראייה ממוחשבת",
+    "מודלים לאותות חיישנים",
+    "אימון מודלים גדולים מאפס",
+    "דחיסת מודלים",
+    "ארכיטקטורות streaming בזמן אמת",
+    "מחקר עצמאי — תזה, פרסומים, קוד פתוח"
+  ],
+  "requirements_must": [
+    "M.Sc ומעלה במדעי המחשב / הנדסת חשמל או ניסיון מעשי מקביל",
+    "ניסיון מעשי באימון רשתות עמוקות מקצה לקצה",
+    "ניסיון במחקר ML",
+    "הבנה באופטימיזציה, רגולריזציה והכללה",
+    "Python ו-PyTorch / JAX / TensorFlow"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "apple:apple",
+      "url": "https://jobs.apple.com/en-us/details/200699866-0865/ml-research-engineer-q"
+    }
+  ],
+  "source": "apple:apple",
+  "status": "filtered",
+  "title": "ML Research Engineer – Q",
+  "url": "https://jobs.apple.com/en-us/details/200699866-0865/ml-research-engineer-q",
+  "work_mode": null
+}
