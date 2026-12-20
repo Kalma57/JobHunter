@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156253349",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156253349",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תורם/ת דו-לשוני/ת (עברית/אנגלית) לפרויקט: דקדוק, כתיב, מחקר ברשת. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '4h ago' ביחס לתאריך האיסוף"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "Los Angeles, CA (חו\"ל)",
+  "not_stated": [
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — עבודת שפה, ובחו\"ל (לוס אנג'לס)"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "עברית"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156253349"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Bilingual Project Contributor (Hebrew / English)",
+  "url": "https://hiremetech.com/en-il/job/156253349",
+  "work_mode": "משרד"
+}

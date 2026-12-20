@@ -1,0 +1,65 @@
+{
+  "agent_id": "hiremetech:156266529",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266529",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "Pre-Sales / Solutions Engineer ל-SaaS ו-AI: POC, ייעוץ טכני ללקוחות ארגוניים. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "2+ שנים",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — Pre-Sales, ודורש 2+ שנות ניסיון"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266529"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Pre-Sales / Solutions Engineer - Saa S & AI",
+  "url": "https://hiremetech.com/en-il/job/156266529",
+  "work_mode": null
+}

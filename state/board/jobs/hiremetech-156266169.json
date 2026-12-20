@@ -1,0 +1,66 @@
+{
+  "agent_id": "hiremetech:156266169",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "סתירה במיקום: הכותרת אומרת אשקלון, האתר מסמן Rishon LeZion"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266169",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "עובד/ת משמרת בתחנת כוח באשקלון. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "אשקלון",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — תפעול תחנת כוח"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "משמרות",
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266169"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "עובד/ת משמרת לתחנת הכוח באשקלון",
+  "url": "https://hiremetech.com/en-il/job/156266169",
+  "work_mode": null
+}

@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156265291",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "סתירה במיקום: כתובת בנתניה אבל מסומן Jerusalem"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156265291",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סופרוויזר/ית לתחום הקפה באזור השרון (בריסטה, לטה ארט). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "לפי '2h ago' ביחס לתאריך האיסוף"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "נתניה (א.ת. פולג)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — קפה / הסעדה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "קורס בריסטה"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156265291"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סופרוויזר/ית לתחום הקפה- אזור שרון",
+  "url": "https://hiremetech.com/en-il/job/156265291",
+  "work_mode": null
+}

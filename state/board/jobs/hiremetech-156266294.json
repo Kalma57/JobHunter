@@ -1,0 +1,66 @@
+{
+  "agent_id": "hiremetech:156266294",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "סתירה במיקום: כתובת בפתח תקווה אבל מסומן Jerusalem"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266294",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תמיכה והטמעה של מערכות מידע (SAP, Excel). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "2+ שנים",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "פתח תקווה (פארק גיסין)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תמיכה והטמעת מערכות מידע, ודורש 2+ שנות ניסיון"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266294"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "תומכ.ת ומטמיע .ת מערכות מידע",
+  "url": "https://hiremetech.com/en-il/job/156266294",
+  "work_mode": null
+}

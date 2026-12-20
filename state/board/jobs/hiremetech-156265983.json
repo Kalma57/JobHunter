@@ -1,0 +1,65 @@
+{
+  "agent_id": "hiremetech:156265983",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, המעסיק Citi"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156265983",
+  "company": "Citi (דרך HireMeTech)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "אנליסט/ית שנה ראשונה בבנקאות השקעות של Citi בתל אביב: מודלים פיננסיים, מצגות ללקוחות, בדיקת נאותות.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "תל אביב (שטריקר 46)",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — בנקאות השקעות, ומשרה מלאה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156265983"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Banking, Investment Banking, Full-Time Analyst,",
+  "url": "https://hiremetech.com/en-il/job/156265983",
+  "work_mode": null
+}

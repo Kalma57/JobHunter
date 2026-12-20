@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:156266179",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "ייתכן שזו אותה משרה כמו 153260916 (אותה כותרת, פורסמה מזמן) — לא סומנה ככפילות כי אין מספיק פרטים",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266179",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מתרגם/ת מעברית לאנגלית ועורך/ת, משרה חלקית. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": "2+ שנים",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — תרגום, ודורש 2+ שנות ניסיון"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "עברית ואנגלית ברמת שפת אם"
+  ],
+  "salary": null,
+  "scope": "חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266179"
+    },
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156265110"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "דרוש/ה מתרגם/ת למשרה חלקית",
+  "url": "https://hiremetech.com/en-il/job/156266179",
+  "work_mode": null
+}

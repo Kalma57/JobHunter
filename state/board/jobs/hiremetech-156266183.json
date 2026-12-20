@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:156266183",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "ייתכן שזו אותה משרה כמו 153264530 (אותה כותרת, פורסמה מזמן) — לא סומנה ככפילות כי אין מספיק פרטים",
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266183",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "עורך/ת דין להייטק, בינלאומי ומיזוגים ורכישות (עברית, אנגלית ורוסית ברמת שפת אם). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "1+ שנים",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב (רח' החרש 20)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — משפטים"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "אנגלית, עברית ורוסית ברמת שפת אם"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266183"
+    },
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156265114"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "עו\"ד בתחום ההייטק, הבינלאומי והמיזוגים והרכישות",
+  "url": "https://hiremetech.com/en-il/job/156266183",
+  "work_mode": null
+}

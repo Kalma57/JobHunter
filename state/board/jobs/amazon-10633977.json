@@ -1,7 +1,8 @@
 {
   "agent_id": "amazon:10633977",
   "alerts": [
-    "האתר תייג את המשרה במילת המפתח Internship, אבל הטקסט דורש שנת ניסיון מקצועי שאינו התמחות"
+    "האתר תייג את המשרה במילת המפתח Internship, אבל הטקסט דורש שנת ניסיון מקצועי שאינו התמחות",
+    "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
   "apply_url": "https://account.amazon.jobs/jobs/10633977/apply",
@@ -59,6 +60,11 @@
       "date": "2026-12-20",
       "source": "amazon:amazon",
       "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs"
+    },
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266145"
     }
   ],
   "source": "amazon:amazon",

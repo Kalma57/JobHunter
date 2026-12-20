@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:156266256",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "לא ברור אם זה פיתוח אוטומציה כללי או אוטומציית בדיקות (QA) — התגית 'Web Testing' רומזת ל-QA, שאינו מבוקש",
+    "לא ברור אם זו משרת סטודנט (תגית Junior), והיקף לא צוין",
+    "סתירה במיקום: כתובת בפתח תקווה אבל מסומן Jerusalem"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266256",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפתח/ת אוטומציה בארגון ממשלתי גדול (Automation, Web Testing, AI). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "פתח תקווה (שמשון 9)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח אוטומציה עם AI בפתח תקווה (מרכז); ספק אם זה QA ואם זו משרת סטודנט ← עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266256"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "לארגון ממשלתי גדול דרוש/ה מפתח/ת אוטומציה",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156266256",
+  "work_mode": null
+}

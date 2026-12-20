@@ -1,0 +1,75 @@
+{
+  "agent_id": "hiremetech:156265832",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "מפרסם ≠ מעסיק: מקור LinkedIn דרך HireMeTech, החברה חסויה",
+    "לא ברור אם זו משרת סטודנט — כתוב 'Junior' ו-1–3 שנות ניסיון (חופף בקצה ל'עד שנה'); ייתכן שמשרה מלאה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156265832",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפתח/ת Full-Stack ג'וניור (Node.js, Python, Flutter, Google Cloud, Firestore, AI). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "1–3 שנים",
+  "first_seen": "2026-12-20",
+  "history": [
+    {
+      "at": "2026-12-20T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "experience": "מכרטיס הרשימה של HireMeTech ('1–3 yrs'), לא מטקסט המודעה",
+    "posted_at": "לפי '1h ago' ביחס לתאריך האיסוף"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח Full-Stack עם Python ו-AI בתל אביב; ספק לגבי רמה וניסיון (ג'וניור, 1–3 שנים) ← עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-20",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156265832"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Junior Full-Stack Engineer",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156265832",
+  "work_mode": null
+}
