@@ -3,6 +3,7 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
     "ייתכן שזו אותה משרה כמו 153260916 (אותה כותרת, פורסמה מזמן) — לא סומנה ככפילות כי אין מספיק פרטים",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -61,6 +62,11 @@
       "date": "2026-12-20",
       "source": "hiremetech:juniors",
       "url": "https://hiremetech.com/en-il/job/156265110"
+    },
+    {
+      "date": "2026-12-21",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156258895"
     }
   ],
   "source": "hiremetech:juniors",

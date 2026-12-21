@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156245575",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156245575",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מהנדס/ת הסמכת מערכות — אינטגרציה, ולידציה ותכנון בדיקות. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "2+ שנים",
+  "first_seen": "2026-12-21",
+  "history": [
+    {
+      "at": "2026-12-21T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "רחובות",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "דורש 2+ שנות ניסיון, תפקיד ולידציה/בדיקות ולא משרת סטודנט"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "system integration",
+    "qualification",
+    "validation",
+    "test planning"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-21",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156245575"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "System Qual Engineer",
+  "url": "https://hiremetech.com/en-il/job/156245575",
+  "work_mode": null
+}

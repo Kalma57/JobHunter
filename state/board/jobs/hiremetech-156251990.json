@@ -1,0 +1,67 @@
+{
+  "agent_id": "hiremetech:156251990",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "סתירה: האתר מציין Kiryat Gat, אבל המודעה (דולרים, Center of Hope) נראית כמשרה בחו\"ל — המיקום לא ברור"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156251990",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מדריך/ת מיומנויות במרכז טיפולי (ניהול משברים, מעקב תרופות). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "1–2 שנים",
+  "first_seen": "2026-12-21",
+  "history": [
+    {
+      "at": "2026-12-21T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": null,
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-21",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — הדרכה וטיפול, משרה מלאה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "Crisis management",
+    "Medication monitoring",
+    "Risk assessment"
+  ],
+  "salary": "בונוס התמדה $500 אחרי 6 חודשים",
+  "scope": "משרה מלאה (FT בכותרת)",
+  "sightings": [
+    {
+      "date": "2026-12-21",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156251990"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "SKILLS TRAINER - FT CENTER OF HOPE - $500.00 Retention Bonus After 6 Months",
+  "url": "https://hiremetech.com/en-il/job/156251990",
+  "work_mode": null
+}

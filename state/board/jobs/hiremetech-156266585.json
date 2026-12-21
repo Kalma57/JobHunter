@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156266585",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק Cisco (מופיע בטקסט)",
+    "מודעת מאגר (ETR) — התפקיד אולי לא פתוח היום",
+    "הטקסט מתאר מהנדס עם יכולת להוביל תכנון, לא בהכרח סטודנט"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156266585",
+  "company": "Cisco (Silicon One) — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תכנון מעגלים אנלוגיים/Mixed-Signal מהירים בצוות Silicon One של Cisco — מסימולציה ועד לייאאוט ובדיקות פוסט-סיליקון.",
+  "education": "B.Sc/M.Sc בהנדסת חשמל או תחום קרוב",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-21",
+  "history": [
+    {
+      "at": "2026-12-21T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "קיסריה (פארק התעשייה)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "חומרה — תכנון מעגלים אנלוגיים, ובנוסף בקיסריה (צפון)"
+  },
+  "requirements_adv": [
+    "ניסיון בתכנון אנלוגי מהיר ו-Mixed-Signal",
+    "ידע ב-CMOS מתקדם וממשקים מהירים"
+  ],
+  "requirements_must": [
+    "B.Sc/M.Sc בהנדסת חשמל או תחום קרוב",
+    "ידע בתהליכי וכלי תכנון מעגלים",
+    "יכולת לטפל במשימות תכנון מורכבות באופן עצמאי"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-21",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156266585"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Analog Design Student - Israel - ETR",
+  "url": "https://hiremetech.com/en-il/job/156266585",
+  "work_mode": null
+}

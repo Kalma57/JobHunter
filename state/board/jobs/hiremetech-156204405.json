@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156204405",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "מיקום כללי בלבד (ישראל)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156204405",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפתח/ת תוכנה משובצת (C++, Linux, Windows). הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "0+ שנים",
+  "first_seen": "2026-12-21",
+  "history": [
+    {
+      "at": "2026-12-21T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "ישראל",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-21",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "משרה מלאה לג'וניור, לא משרת סטודנט"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "C++",
+    "Linux",
+    "Windows"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-21",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156204405"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Embedded Software Engineer",
+  "url": "https://hiremetech.com/en-il/job/156204405",
+  "work_mode": null
+}

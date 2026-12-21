@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156246150",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר ב-HireMeTech",
+    "מפרסם ≠ מעסיק: Annapurna Labs מופיע בכותרת"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156246150",
+  "company": "Amazon (Annapurna Labs) — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מהנדס/ת תוכנה לענן ב-Annapurna Labs — פיתוח ואוטומציה ב-AWS. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": "1+ שנים",
+  "first_seen": "2026-12-21",
+  "history": [
+    {
+      "at": "2026-12-21T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "משרת ג'וניור (1+ שנים) ולא סטודנט, ובחיפה (צפון)"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "Software Development",
+    "Automation",
+    "Cloud Computing",
+    "AWS"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-21",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156246150"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Cloud Software Engineer, Annapurna Labs",
+  "url": "https://hiremetech.com/en-il/job/156246150",
+  "work_mode": null
+}

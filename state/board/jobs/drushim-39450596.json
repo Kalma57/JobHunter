@@ -1,0 +1,66 @@
+{
+  "agent_id": "drushim:39450596",
+  "alerts": [
+    "סתירה: האתר מציין משרה מלאה, הטקסט דורש מינימום 3 ימים מלאים"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39450596/e9179c86/",
+  "company": "קבוצת CivilEng",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנטים או בוגרים בהנדסה אזרחית לתפקידי בקרת פרויקטים, בקרת איכות וביצוע בחברת הנדסה אזרחית.",
+  "education": "סטודנט/בוגר הנדסה אזרחית — חובה",
+  "employment": null,
+  "experience": "ללא ניסיון (לפי האתר)",
+  "first_seen": "2026-12-21",
+  "history": [
+    {
+      "at": "2026-12-21T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "כניסה לתחום"
+  ],
+  "location": "תל אביב, בת ים, רעננה, גבעת שמואל",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תואר לא קשור — דורש הנדסה אזרחית (חובה), תחום ביצוע ובקרה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט להנדסה אזרחית או בוגר תואר בהנדסה אזרחית",
+    "זמינות למינימום 3 ימי עבודה מלאים בשבוע"
+  ],
+  "salary": null,
+  "scope": "מינימום 3 ימי עבודה מלאים בשבוע (האתר: משרה מלאה)",
+  "sightings": [
+    {
+      "date": "2026-12-21",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39450596/e9179c86/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "דרושים סטודנטים להנדסה אזרחית- מגוון תפקידים",
+  "url": "https://www.drushim.co.il/job/39450596/e9179c86/",
+  "work_mode": null
+}
