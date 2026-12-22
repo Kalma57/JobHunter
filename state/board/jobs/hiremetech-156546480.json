@@ -1,0 +1,65 @@
+{
+  "agent_id": "hiremetech:156546480",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech, המעסיק לפי הטקסט הוא SolarEdge"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156546480",
+  "company": "SolarEdge",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית בקבוצת Analog ASIC: אפיון מעבדה של רכיבים אנלוגיים ומעורבים, ניתוח מדידות ב-Excel/MATLAB ואוטומציית בדיקות.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "הרצליה פיתוח",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "deadline",
+    "requirements_must",
+    "requirements_adv"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-21",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "חומרה — אפיון ותכנון שבבים אנלוגיים במעבדה, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156546480"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Analog Chip Designer - Student Position",
+  "url": "https://hiremetech.com/en-il/job/156546480",
+  "work_mode": null
+}

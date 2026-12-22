@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156632469",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "המיקום לא ברור: כתוב 'Ha-Gavish St 5, Netanya, Karmiel' — נתניה (מרכז/שרון) או כרמיאל (צפון, רחוק). כדאי לבדוק באתר",
+    "מפרסם ≠ מעסיק: פורסם ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156632469",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית לתוכנה, עם עבודה בסביבות פיתוח מבוססות AI. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": null,
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "deadline",
+    "posted_at",
+    "requirements_must",
+    "requirements_adv"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "rank": "mid",
+  "relevance": {
+    "pass": true,
+    "reason": "לבדיקה שלך — משרת סטודנט בתוכנה, אבל המיקום סותר (נתניה או כרמיאל)"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156632469"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Software Student",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156632469",
+  "work_mode": null
+}

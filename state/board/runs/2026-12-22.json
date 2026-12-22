@@ -1,0 +1,96 @@
+{
+  "after_prefilter": 17,
+  "at": "2026-12-22T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "סטודנט.ית למדמ\"ח / תוכנה — לא כפילות",
+    "AI engineer intern — לא כפילות",
+    "Full Stack Developer — לא כפילות"
+  ],
+  "brain_filtered": 13,
+  "candidates": 24,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [],
+  "dry_days": 2,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=24"
+  ],
+  "far": 2,
+  "found_new": 20,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 4,
+  "prefiltered": [
+    {
+      "company": "Mobileye",
+      "location": "Jerusalem, Israel",
+      "reason": "תחום אחר (NOC בשם המשרה)",
+      "source": "lever:mobileye",
+      "title": "NOC Service Analyst (Student Position)",
+      "url": "https://jobs.eu.lever.co/mobileye/6892d38a-5370-4aa4-ac42-572e9afaeb25"
+    },
+    {
+      "company": "המרכז האקדמי הרב תחומי ירושלים",
+      "location": "ירושלים",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "למרכז האקדמי הרב תחומי ירושלים דרוש/ה רכז/ת חוג",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9951782"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קפלן 23, הקריה, תל אביב-יפו 6473424, ית",
+      "reason": "תחום אחר (משאבי אנוש בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "משרה מס' (135/26): לאגף משאבי אנוש במשרד הביטחון דרוש/ה סטודנט/ית לסיוע ביחידת האבחון וההערכה",
+      "url": "https://hiremetech.com/en-il/job/156537548"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הרכס 10, בניין 10.2 קומה 8, פארק מת\"ם, חיפה 3115001, Haifa",
+      "reason": "תחום אחר (Onboarding בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Customer Onboarding Operator - Student Position",
+      "url": "https://hiremetech.com/en-il/job/156610745"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "New York, NY",
+      "reason": "תחום אחר (Financial בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "2027 Financial Services Tax Intern",
+      "url": "https://hiremetech.com/en-il/job/156649079"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קפלן 23, הקריה, תל אביב-יפו 6473424, ית",
+      "reason": "תחום אחר (כספים בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "משרה מס' (136/26): לאגף הכספים במשרד הביטחון דרוש/ה סטודנט/ית לסיוע ביחידת השכר",
+      "url": "https://hiremetech.com/en-il/job/156537547"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קפלן 23, הקריה, תל אביב-יפו 6473424, ית",
+      "reason": "תחום אחר (ביטחון בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "משרה מס' (139/26): לרשות החירום הלאומית במשרד הביטחון דרוש/ה סטודנט/ית ליח’ להיערכות משרדי ממשלה",
+      "url": "https://hiremetech.com/en-il/job/156537546"
+    }
+  ],
+  "prefiltered_count": 7,
+  "removed": 3,
+  "sources_read": 32,
+  "sources_total": 39,
+  "summary": "4 עברו · 13 סוננו ע\"י המוח · 7 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 17,
+  "warnings": []
+}

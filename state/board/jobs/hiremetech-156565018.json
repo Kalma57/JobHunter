@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156565018",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "לא ברור מה התפקיד: V&I הוא בדרך כלל Verification & Integration — אולי קרוב ל-QA (לא רלוונטי), ואולי אינטגרציה של מערכת. כדאי לבדוק באתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156565018",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית ל-V&I (כנראה Verification & Integration) בחברה בתחום הרפואי. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "הוד השרון (רחוב הנגר 8)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "deadline",
+    "posted_at",
+    "requirements_must",
+    "requirements_adv"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "לבדיקה שלך — תפקיד גבולי (V&I, ייתכן שזה QA); מיקום (הוד השרון) ורמה (סטודנט) עוברים"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156565018"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "V&I Student",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156565018",
+  "work_mode": null
+}

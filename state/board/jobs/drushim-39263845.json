@@ -1,0 +1,67 @@
+{
+  "agent_id": "drushim:39263845",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39263845/ec7f374a/",
+  "company": "Malam מערכות",
+  "deadline": null,
+  "degree_time": "בוגרים או שנה אחרונה",
+  "description": "מפתח/ת Full Stack מתחיל/ה (Angular, .NET, SQL) במערכות לניהול מוסדות להשכלה גבוהה, בליווי צמוד.",
+  "education": "תואר ראשון במדעי המחשב / הנדסת תוכנה / מערכות מידע (או סטודנט/ית בשנה האחרונה), ציונים מצוינים",
+  "employment": null,
+  "experience": "ללא ניסיון",
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "כניסה לתחום",
+    "ג'וניור"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "employment",
+    "salary",
+    "deadline",
+    "requirements_adv"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-01",
+  "prefs_down": [
+    "C#"
+  ],
+  "prefs_up": [
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "משרה מלאה, לבוגרים או לסטודנטים בשנה האחרונה בלבד"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "תואר ראשון במדמ\"ח / הנדסת תוכנה / מערכות מידע או שנה אחרונה",
+    "ציונים מצוינים או הצטיינות דיקן",
+    "OOP, מבני נתונים, SQL בסיסי",
+    "שימוש בכלי AI"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39263845/ec7f374a/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "Full Stack Developer",
+  "url": "https://www.drushim.co.il/job/39263845/ec7f374a/",
+  "work_mode": "היברידי"
+}

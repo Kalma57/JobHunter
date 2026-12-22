@@ -1,0 +1,68 @@
+{
+  "agent_id": "jobmaster:9952738",
+  "alerts": [
+    "מפרסם ≠ מעסיק: החברה חסויה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952738",
+  "company": "חסוי — דרך JobMaster",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית להנדסה כימית בחברה תעשייתית בתחום הכימיקלים בדרום.",
+  "education": "סטודנט/ית בשנה א' או ב' לתואר ראשון בהנדסה כימית",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "סביבה תעשייתית עם שעות קבועות — הוסק עבודה במקום"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "באר שבע, דימונה, ירוחם, ערד",
+  "not_stated": [
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום ותואר אחרים — דרושה הנדסה כימית (חובה), לא תוכנה"
+  },
+  "requirements_adv": [
+    "ידע בקריאת שרטוטים"
+  ],
+  "requirements_must": [
+    "סטודנט/ית בשנה א' או ב' בהנדסה כימית",
+    "שליטה ב-Office",
+    "אנגלית טובה"
+  ],
+  "salary": null,
+  "scope": "2-3 ימים בשבוע, 07:00-16:00",
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952738"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "סטודנטים/ות להנדסת כימיה? בואו לצבור ניסיון בתעשייה!",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9952738",
+  "work_mode": "משרד"
+}

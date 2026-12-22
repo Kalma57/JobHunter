@@ -5,13 +5,11 @@
     "\"Career Path Leading to Future Employment\" — נראה כמו מסלול הכשרה ולא משרה",
     "לא כפילות של hiremetech-151979838 (Cybersecurity Specialist) — תפקיד אחר"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154241933",
+  "compacted": "2026-12-22",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מסלול כניסה לתחום הנדסת נתונים שמוביל להעסקה עתידית; הטקסט המלא מוסתר.",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-21",
@@ -22,37 +20,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "\"1 day ago\" לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "כניסה לתחום"
   ],
   "location": "רמת גן (ז'בוטינסקי 1)",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-20",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תפקיד מוחרג — הנדסת נתונים (Data Engineer), לא פיתוח תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

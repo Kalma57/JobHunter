@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
     "לא כפילות של hiremetech-154380086 למרות כותרת זהה — המיקום שונה (Northridge, ארה\"ב מול הרצליה)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154162332",
+  "compacted": "2026-12-22",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "משרת סטודנט זמנית במכירות טלפוניות וניהול לידים; הטקסט המלא מוסתר.",
-  "education": null,
   "employment": "זמנית",
   "experience": null,
   "first_seen": "2026-11-21",
@@ -21,34 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "\"2 days ago\" לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "Northridge, ארה\"ב (חו\"ל)",
-  "not_stated": [
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-19",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום אחר — מכירות טלפוניות וניהול לידים, ובנוסף בחו\"ל"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "חלקית",
   "sightings": [

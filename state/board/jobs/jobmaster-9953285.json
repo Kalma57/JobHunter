@@ -1,0 +1,66 @@
+{
+  "agent_id": "jobmaster:9953285",
+  "alerts": [
+    "אותה משרה פורסמה גם ב-HireMeTech בריצה הזו (hiremetech-156584889)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953285",
+  "company": "CBC ישראל (חלבת טרה)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סיוע לטכנולוגי פיתוח מוצרי חלב במעבדה ובמחלקת הפיתוח.",
+  "education": "סטודנט/ית בשנה ג' או ד' לביוטכנולוגיה / כימיה / מדעי המזון",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "נתיבות",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — פיתוח מוצרי מזון (ביוטכנולוגיה / כימיה), לא תוכנה"
+  },
+  "requirements_adv": [
+    "SAP ו/או Excel"
+  ],
+  "requirements_must": [
+    "סטודנט/ית בשנה ג'-ד' לביוטכנולוגיה / כימיה / מדעי המזון",
+    "זמינות 2-3 ימים בשבוע"
+  ],
+  "salary": null,
+  "scope": "2-3 ימים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953285"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "סטודנט/ית למחלקת הפיתוח בטרה בנתיבות",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953285",
+  "work_mode": null
+}

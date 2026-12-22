@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156584889",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
+    "סתירה במיקום: הכותרת אומרת נתיבות, באתר כתובת בבני ברק",
+    "כנראה אותה משרה כמו jobmaster-9953285 (CBC / טרה, מחלקת פיתוח מוצרי חלב בנתיבות, Excel/SAP) מהריצה הזו"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156584889",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "סטודנט/ית למחלקת הפיתוח בנתיבות (Excel, SAP) — כנראה אותה משרה כמו מחלקת פיתוח המוצרים של טרה. הטקסט המלא לא זמין.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-22",
+  "history": [
+    {
+      "at": "2026-12-22T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "location": "מהכותרת ('נתיבות'); בשדה המיקום של האתר כתובת בבני ברק"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "נתיבות",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "deadline",
+    "posted_at",
+    "requirements_must",
+    "requirements_adv"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תחום אחר — מחלקת פיתוח מוצרי מזון (Excel, SAP), לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-22",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156584889"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית למחלקת הפיתוח - נתיבות",
+  "url": "https://hiremetech.com/en-il/job/156584889",
+  "work_mode": null
+}
