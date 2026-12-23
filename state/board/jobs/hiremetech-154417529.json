@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
     "סתירה במיקום: הכותרת אומרת יבנה, האתר מציג רמת גן / באר שבע"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154417529",
+  "compacted": "2026-12-23",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "יועצת יופי בסניף סופר-פארם; הטקסט המלא מוסתר.",
-  "education": null,
   "employment": "שעתי",
   "experience": null,
   "first_seen": "2026-11-22",
@@ -21,36 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "employment": "היקף בשעות ומשמרות",
-    "posted_at": "'20h ago' לפי תאריך האיסוף",
-    "work_mode": "עבודה בסניף"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "יבנה (לפי הכותרת)",
-  "not_stated": [
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-21",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום אחר: מכירות וייעוץ בחנות — לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "103 שעות, משמרות וסופי שבוע",
   "sightings": [

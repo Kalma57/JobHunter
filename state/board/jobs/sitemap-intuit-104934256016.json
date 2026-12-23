@@ -1,0 +1,75 @@
+{
+  "agent_id": "sitemap:intuit:104934256016",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.intuit.com/job/petah-tikva/ai-science-intern/27595/104934256016",
+  "company": "Intuit",
+  "deadline": null,
+  "degree_time": "שנה אחת לסיום התואר",
+  "description": "התמחות מחקר של שנה בצוות Trust & Safety: מחקר, בנייה והערכה של מודלי למידת מכונה לזיהוי הונאות, כולל מודלי יסוד לנתונים טבלאיים.",
+  "education": "סטודנט/ית לתואר שני או דוקטורט במדעי המחשב, סטטיסטיקה, מתמטיקה שימושית, הנדסת חשמל או תחום קרוב",
+  "employment": "זמנית",
+  "experience": "ניסיון ב-Python (scikit-learn, XGBoost/LightGBM, PyTorch או דומה) או R; ניסיון בכתיבת פרויקטי מחקר",
+  "first_seen": "2026-12-23",
+  "history": [
+    {
+      "at": "2026-12-23T07:00:00Z",
+      "note": "נמצא ע\"י sitemap:intuit",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "הוסק מכך שתוכנית ההתמחות נמשכת שנה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-17",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "נדרש/ת סטודנט/ית לתואר שני או דוקטורט"
+  },
+  "requirements_adv": [
+    "ניסיון במודלי יסוד טבלאיים, in-context learning או transfer learning",
+    "ניסיון בהונאות, זיהוי אנומליות, סיכונים או אבטחה",
+    "ניסיון בלמידה לא מאוזנת, graph ML או עמידות אדברסרית",
+    "SQL או שפות שאילתה אחרות"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר שני או דוקטורט במדעי המחשב, סטטיסטיקה, מתמטיקה שימושית, הנדסת חשמל או תחום קרוב",
+    "שנה אחת לסיום התואר",
+    "בסיס חזק בלמידת מכונה וניסיון ב-Python או R",
+    "תשוקה ללמידה ויכולת הסתגלות מהירה לשיטות חדשות",
+    "ניסיון בכתיבת פרויקטי מחקר למאמרים אקדמיים או דוחות",
+    "תושייה, מוטיבציה וסדר"
+  ],
+  "salary": null,
+  "scope": "לפחות 2.5 ימים בשבוע במהלך הסמסטר; משרה מלאה בקיץ ובחופשות סמסטר; חופשה בשבועות ההכנה למבחנים",
+  "sightings": [
+    {
+      "date": "2026-12-23",
+      "source": "sitemap:intuit",
+      "url": "https://jobs.intuit.com/job/petah-tikva/ai-science-intern/27595/104934256016"
+    }
+  ],
+  "source": "sitemap:intuit",
+  "status": "filtered",
+  "title": "AI Science Intern",
+  "url": "https://jobs.intuit.com/job/petah-tikva/ai-science-intern/27595/104934256016",
+  "work_mode": null
+}

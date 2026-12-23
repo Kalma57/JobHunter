@@ -1,0 +1,84 @@
+{
+  "after_prefilter": 4,
+  "at": "2026-12-23T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 3,
+  "candidates": 9,
+  "closed": 0,
+  "compacted": 32,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-22",
+      "since": "2026-12-22",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0"
+  ],
+  "far": 0,
+  "found_new": 9,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 1,
+  "prefiltered": [
+    {
+      "company": "רנפון תקשורת",
+      "location": "אשדוד",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ה לערוצי הדיגיטל (WhatsApp\\Chat)",
+      "url": "https://www.drushim.co.il/job/39431976/634b6ab3/"
+    },
+    {
+      "company": "רנפון תקשורת",
+      "location": "אשדוד",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציג/ה לערוצי הדיגיטל (WhatsApp\\Chat)",
+      "url": "https://www.drushim.co.il/job/39431995/13f7a957/"
+    },
+    {
+      "company": "חסוי — דרך JobMaster",
+      "location": "קריית שמונה",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "רכז/ת אדמיניסטרציה - מעונות סטודנטים קריית שמונה",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9953878"
+    },
+    {
+      "company": "מאגרי אנוש - תל אביב - חולון",
+      "location": "חולון",
+      "reason": "תחום אחר (הנהלת חשבונות בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "סטודנט/ית הנהלת חשבונות",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9918470"
+    },
+    {
+      "company": "חסוי — דרך JobMaster",
+      "location": "אזור , בת ים , חולון",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "אחמ\"ש/ית לחדר בקרה של נתיבי איילון בחולון- מתאים לסטודנטים!",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9941821"
+    }
+  ],
+  "prefiltered_count": 5,
+  "removed": 1,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "1 עברו · 3 סוננו ע\"י המוח · 5 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 4,
+  "warnings": []
+}

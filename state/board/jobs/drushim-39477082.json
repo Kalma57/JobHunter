@@ -1,0 +1,69 @@
+{
+  "agent_id": "drushim:39477082",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39477082/31ce1474/",
+  "company": "קבוצת ד\"ר פישר",
+  "deadline": null,
+  "degree_time": null,
+  "description": "תכנון ייצור מאקרו ומיקרו במפעל, ניהול תהליכי תפ\"י-רכש, תמחיר, ניהול קבלני משנה והובלת פרויקטים לשיפור תהליכי ייצור.",
+  "education": "מהנדס/ת או הנדסאי/ת תעשייה וניהול",
+  "employment": null,
+  "experience": "ללא ניסיון (לפי האתר); ניסיון במפעל תהליכי או כפלנר/תפ\"י - יתרון",
+  "first_seen": "2026-12-23",
+  "history": [
+    {
+      "at": "2026-12-23T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מ\"ללא נסיון\" באתר ומהאפשרות לבוגר/ת עם ניסיון כסטודנט/ית"
+  },
+  "is_job": true,
+  "level": [
+    "כניסה לתחום"
+  ],
+  "location": "אזור תעשייה קדמת גליל (צפון)",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-22",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד תכנון ייצור במשרה מלאה לבוגרי תעשייה וניהול, לא פיתוח תוכנה (וגם בצפון)"
+  },
+  "requirements_adv": [
+    "ניסיון במפעל תהליכי בתחום מוצרי הצריכה",
+    "ניסיון כפלנר / תפ\"י / מנהל/ת פרויקטים",
+    "היכרות עם תוכנת פריוריטי"
+  ],
+  "requirements_must": [
+    "מהנדס/ת או הנדסאי/ת תעשייה וניהול (אפשרות לבוגר/ת התואר עם ניסיון כסטודנט/ית)",
+    "שליטה טובה באקסל",
+    "ראש גדול ויכולת להוביל תהליכים חוצי מפעל וחברה"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-23",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39477082/31ce1474/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "מתאמ/ת  תפ\"י",
+  "url": "https://www.drushim.co.il/job/39477082/31ce1474/",
+  "work_mode": null
+}

@@ -1,0 +1,75 @@
+{
+  "agent_id": "sitemap:intuit:104934255984",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.intuit.com/job/petah-tikva/fraud-and-risk-analyst-intern/27595/104934255984",
+  "company": "Intuit",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בקבוצת המדיניות והחקירות של Trust & Safety: סיוע בחקירות הונאה, ניתוח ביצועי מדיניות, ניתוח נתונים ודיווח.",
+  "education": "סטודנט/ית לתואר ראשון בהנדסת תעשייה, כלכלה, חשבונאות, מדעי המחשב או תחום כמותי דומה",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-23",
+  "history": [
+    {
+      "at": "2026-12-23T07:00:00Z",
+      "note": "נמצא ע\"י sitemap:intuit",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-20",
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "התפקיד הוא אנליסט הונאה וסיכונים (חקירות, מדיניות ודוחות), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "ידע בסיסי ב-SQL"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון בהנדסת תעשייה, כלכלה, חשבונאות, מדעי המחשב או תחום כמותי דומה",
+    "יכולת אנליטית חזקה ועניין בפתרון בעיות מבוסס נתונים",
+    "היכרות עם כלי AI או עניין רב בלמידתם",
+    "יכולת ביטוי ברורה בכתב ובעל פה",
+    "סקרנות וירידה לפרטים",
+    "פרואקטיביות ויכולת עבודה עצמאית",
+    "עבודת צוות ויחסים בין-אישיים טובים",
+    "אנגלית חזקה בכתב ובדיבור"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-23",
+      "source": "sitemap:intuit",
+      "url": "https://jobs.intuit.com/job/petah-tikva/fraud-and-risk-analyst-intern/27595/104934255984"
+    }
+  ],
+  "source": "sitemap:intuit",
+  "status": "filtered",
+  "title": "Fraud & Risk Analyst Intern",
+  "url": "https://jobs.intuit.com/job/petah-tikva/fraud-and-risk-analyst-intern/27595/104934255984",
+  "work_mode": null
+}

@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154420585",
+  "compacted": "2026-12-23",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מהנדס/ת AI בפריסה מול לקוחות (Python, TypeScript, LLMs, Claude Code); הטקסט המלא מוסתר.",
-  "education": null,
   "employment": null,
   "experience": "2+ שנים",
   "first_seen": "2026-11-22",
@@ -20,39 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "'16h ago' לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "הוד השרון",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-21",
-  "prefs_down": [],
-  "prefs_up": [
-    "Python",
-    "AI"
-  ],
   "relevance": {
     "pass": false,
     "reason": "ניסיון: דורש 2+ שנים (מעל שנה), ג'וניור ולא סטודנט"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154448713",
+  "compacted": "2026-12-23",
   "company": "טמפו משקאות (דרך HireMeTech)",
   "deadline": null,
   "degree_time": null,
-  "description": "מלגזן/ת באתר טמפו ברמלה; נדרש רישיון מלגזה בתוקף.",
-  "education": null,
   "employment": null,
   "experience": "1+ שנים",
   "first_seen": "2026-11-22",
@@ -20,37 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "'1h ago' לפי תאריך האיסוף",
-    "work_mode": "עבודה במחסן"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "רמלה",
-  "not_stated": [
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-22",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום אחר: לוגיסטיקה / מלגזה — לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [
-    "רישיון מלגזה בתוקף"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [

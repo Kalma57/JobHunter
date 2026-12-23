@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154450042",
+  "compacted": "2026-12-23",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מהנדס/ת אימות (Perl, Python); הטקסט המלא מוסתר.",
-  "education": null,
   "employment": null,
   "experience": null,
   "first_seen": "2026-11-22",
@@ -20,38 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "'within the last hour' לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "תל אביב",
-  "not_stated": [
-    "work_mode",
-    "employment",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-22",
-  "prefs_down": [],
-  "prefs_up": [
-    "Python"
-  ],
   "relevance": {
     "pass": false,
     "reason": "משרה מלאה לג'וניור באימות — לא משרת סטודנט"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [

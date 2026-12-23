@@ -1,0 +1,77 @@
+{
+  "agent_id": "sitemap:intuit:104934256032",
+  "alerts": [
+    "לא בטוח: המודעה דורשת \"1 year remaining to graduation\", ואצלך הסיום ב-2028 (יותר משנה). לא ברור אם זו דרישה מדויקת או מינימום",
+    "בקיץ ובחופשות הסמסטר העבודה במשרה מלאה; במהלך הסמסטר לפחות 2.5 ימים בשבוע"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.intuit.com/job/petah-tikva/backend-engineer-intern-trust-and-safety/27595/104934256032",
+  "company": "Intuit",
+  "deadline": null,
+  "degree_time": "שנה אחת לסיום התואר",
+  "description": "התמחות של שנה בפיתוח Backend בצוות Trust & Safety: שירותי Java ו-Spring Boot, REST APIs, AWS, Docker ו-Kubernetes, עבודה עם ציונים ממודלי למידת מכונה ושימוש יומיומי בכלי AI לפיתוח.",
+  "education": "סטודנט/ית לתואר ראשון במדעי המחשב או תחום קרוב",
+  "employment": "זמנית",
+  "experience": null,
+  "first_seen": "2026-12-23",
+  "history": [
+    {
+      "at": "2026-12-23T07:00:00Z",
+      "note": "נמצא ע\"י sitemap:intuit",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "employment": "הוסק מכך שתוכנית ההתמחות נמשכת שנה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-22",
+  "prefs_down": [],
+  "prefs_up": [
+    "Java",
+    "AI"
+  ],
+  "rank": "high",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות סטודנט בפיתוח Backend ב-Java עם AI בפתח תקווה, מ-2.5 ימים בשבוע; לבדיקה: נדרשת שנה אחת לסיום התואר"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון במדעי המחשב או תחום קרוב",
+    "שנה אחת לסיום התואר",
+    "ניסיון מעשי ב-Java מפרויקטים עצמאיים מקצה לקצה ותרומות קוד פתוח (למשל שיתוף GitHub)",
+    "מועמדים מצטיינים מאוניברסיטאות חזקות",
+    "תשוקה לפיתוח תוכנה שבאה לידי ביטוי בפרויקטי קוד פתוח ובעשייה טכנית מחוץ ללימודים",
+    "שימוש פעיל בכלי AI (למשל Codex, Claude) ויכולת פיתוח בעזרת AI"
+  ],
+  "salary": null,
+  "scope": "לפחות 2.5 ימים בשבוע במהלך הסמסטר; משרה מלאה בקיץ ובחופשות סמסטר; חופשה בשבועות ההכנה למבחנים",
+  "sightings": [
+    {
+      "date": "2026-12-23",
+      "source": "sitemap:intuit",
+      "url": "https://jobs.intuit.com/job/petah-tikva/backend-engineer-intern-trust-and-safety/27595/104934256032"
+    }
+  ],
+  "source": "sitemap:intuit",
+  "status": "new",
+  "title": "BackEnd Engineer intern - Trust & Safety",
+  "uncertain": true,
+  "url": "https://jobs.intuit.com/job/petah-tikva/backend-engineer-intern-trust-and-safety/27595/104934256032",
+  "work_mode": null
+}

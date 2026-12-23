@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154451894",
+  "compacted": "2026-12-23",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "תיאום פרויקטים והטמעה של כלי AI (Microsoft Copilot); הטקסט המלא מוסתר.",
-  "education": null,
   "employment": null,
   "experience": "2-3 שנים",
   "first_seen": "2026-11-22",
@@ -20,38 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "'within the last hour' לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "פתח תקווה",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-22",
-  "prefs_down": [],
-  "prefs_up": [
-    "AI"
-  ],
   "relevance": {
     "pass": false,
     "reason": "דורש 2-3 שנות ניסיון ותפקיד תיאום פרויקטים — לא פיתוח, לא סטודנט"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [

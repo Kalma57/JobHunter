@@ -4,13 +4,11 @@
     "המודעה קטועה — הטקסט המלא זמין רק למשתמשים מחוברים",
     "שם המעסיק מופיע בכותרת, המפרסם HireMeTech"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154431429",
+  "compacted": "2026-12-23",
   "company": "המכון הישראלי לדמוקרטיה (דרך HireMeTech)",
   "deadline": null,
   "degree_time": null,
-  "description": "עוזר/ת מחקר בתוכנית לרפורמות בשירות הציבורי; הטקסט המלא מוסתר.",
-  "education": null,
   "employment": null,
   "experience": "ניסיון במחקר השוואתי של מדיניות (תגית)",
   "first_seen": "2026-11-22",
@@ -21,36 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {
-    "posted_at": "'10h ago' לפי תאריך האיסוף"
-  },
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "ירושלים",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "requirements_must",
-    "requirements_adv",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-21",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום אחר: מחקר מדיניות ציבורית — לא תוכנה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": null,
   "sightings": [
