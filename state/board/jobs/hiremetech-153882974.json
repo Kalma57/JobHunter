@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/153882974",
+  "compacted": "2026-12-27",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "חווט/ת תעופה בלוד — חשמל ואלקטרוניקה. הטקסט המלא מוסתר.",
-  "education": null,
   "employment": null,
   "experience": "לא נדרש (0+ שנים)",
   "first_seen": "2026-11-23",
@@ -20,30 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "כניסה לתחום"
   ],
   "location": "Lod",
-  "not_stated": [
-    "work_mode",
-    "employment",
-    "salary",
-    "education",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-23",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "חיווט חשמל / חומרה, לא תוכנה; משרה מלאה"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "משרה מלאה",
   "sightings": [

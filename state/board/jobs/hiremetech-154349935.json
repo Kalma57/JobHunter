@@ -3,13 +3,11 @@
   "alerts": [
     "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
   ],
-  "apply_instructions": null,
   "apply_url": "https://juniors.hiremetech.com/job/154349935",
+  "compacted": "2026-12-27",
   "company": "חסוי — דרך HireMeTech",
   "deadline": null,
   "degree_time": null,
-  "description": "מתאם/ת טיפול בדיור מוגן (בריאות הנפש ושיקום) באילת. הטקסט המלא מוסתר.",
-  "education": null,
   "employment": "זמנית",
   "experience": null,
   "first_seen": "2026-11-23",
@@ -20,30 +18,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "ג'וניור"
   ],
   "location": "Eilat",
-  "not_stated": [
-    "work_mode",
-    "salary",
-    "experience",
-    "education",
-    "degree_time",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-11-22",
-  "prefs_down": [],
-  "prefs_up": [],
   "relevance": {
     "pass": false,
     "reason": "תחום טיפולי / רווחה, לא תוכנה; היקף 85%"
   },
-  "requirements_adv": [],
-  "requirements_must": [],
   "salary": null,
   "scope": "85%",
   "sightings": [

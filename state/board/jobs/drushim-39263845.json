@@ -16,6 +16,11 @@
       "at": "2026-12-22T07:00:00Z",
       "note": "נמצא ע\"י drushim:drushim",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-23, לא הופיעה בסריקה השבועית של 2026-12-27)",
+      "status": "closed"
     }
   ],
   "inferred": {},
@@ -60,7 +65,7 @@
     }
   ],
   "source": "drushim:drushim",
-  "status": "filtered",
+  "status": "closed",
   "title": "Full Stack Developer",
   "url": "https://www.drushim.co.il/job/39263845/ec7f374a/",
   "work_mode": "היברידי"

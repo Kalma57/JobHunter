@@ -1,0 +1,69 @@
+{
+  "agent_id": "hiremetech:156938547",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156938547",
+  "company": "LALINE (דרך HireMeTech)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "יועצי/ות מכירה בסניף LALINE בקניון הגדול פתח תקווה. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "company": "לפי הכותרת",
+    "posted_at": "5h ago ביום האיסוף 2026-12-27"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "פתח תקווה",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-27",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "מכירות בחנות, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "עבודה במשמרות"
+  ],
+  "salary": null,
+  "scope": "משמרות",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156938547"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "יועצי /ות מכירה לרשת LALINE סניף הקניון הגדול פתח תקווה",
+  "url": "https://hiremetech.com/en-il/job/156938547",
+  "work_mode": null
+}

@@ -1,0 +1,73 @@
+{
+  "agent_id": "comeet:deloitte:A2.77A",
+  "alerts": [
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.comeet.com/jobs/deloitte/F7.00B/sox-junior-consultant/A2.77A",
+  "company": "Deloitte",
+  "deadline": null,
+  "degree_time": null,
+  "description": "ייעוץ SOX וניהול סיכונים: ניתוח תהליכים עסקיים, זיהוי סיכונים ובחינת בקרות פנימיות.",
+  "education": "תואר ראשון בחשבונאות / כלכלה / מנהל עסקים / משפטים",
+  "employment": null,
+  "experience": "ניסיון ב-SOX (חובה)",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י comeet:deloitte",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-27",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "ייעוץ פיננסי (SOX) לבעלי תואר בחשבונאות / כלכלה, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "תואר ראשון בחשבונאות / כלכלה / מנהל עסקים / משפטים",
+    "עברית ואנגלית ברמה גבוהה",
+    "ניסיון ב-SOX",
+    "שליטה ב-Office"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "comeet:deloitte",
+      "url": "https://careers.deloitte.co.il/he/position/a2-77a-he/"
+    },
+    {
+      "date": "2026-12-27",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156936683"
+    }
+  ],
+  "source": "comeet:deloitte",
+  "status": "filtered",
+  "title": "SOX Junior Consultant",
+  "url": "https://careers.deloitte.co.il/he/position/a2-77a-he/",
+  "work_mode": null
+}

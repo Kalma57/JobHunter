@@ -24,6 +24,11 @@
       "at": "2026-10-21T15:00:00Z",
       "note": "נפתחה מחדש — הסגירה מ-20/10 הייתה שגויה (סריקה שבועית שלא רצה ביום ראשון)",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-20, לא הופיעה בסריקה השבועית של 2026-12-27)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -47,7 +52,7 @@
     }
   ],
   "source": "comeet:drivenets",
-  "status": "filtered",
+  "status": "closed",
   "title": "Software Engineer",
   "url": "https://drivenets.com/job/?id=F6.93A",
   "work_mode": null

@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:156939711",
+  "alerts": [
+    "המודעה קטועה — HireMeTech מסתיר את הטקסט ואת שם החברה",
+    "תפקיד גבולי: חקר ביצועים וסימולציה — לא ברור כמה פיתוח תוכנה יש, ואיזה תואר נדרש (ייתכן תעשייה וניהול)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156939711",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט בחקר ביצועים: מחקר, ניתוח נתונים, סימולציה והערכת ביצועים (לפי תגיות האתר). הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "4h ago ביום האיסוף 2026-12-27"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "נתניה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-27",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט בנתניה; לא ברור אם יש בה פיתוח תוכנה ואיזה תואר נדרש — לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156939711"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Operations Research Student Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156939711",
+  "work_mode": null
+}

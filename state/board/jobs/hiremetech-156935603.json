@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156935603",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "סתירה במיקום: כתובת בחיפה, אבל בכותרת גן שורק ובאתר ראשון לציון"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156935603",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "ניהול ושימור ידע ומצוינות תפעולית: ניהול פרויקטים, Excel, Lean. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": "2+ שנים",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "11h ago ביום האיסוף 2026-12-27 (ייתכן 26/12)"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "ראשון לציון (גן שורק)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-27",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "ניהול ידע ותפעול עם 2+ שנות ניסיון, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156935603"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "עובד/ת לתחום ניהול ושימור ידע ומצוינות תפעולית בגן שורק - המשרה מיועדת לאנשים עם מוגבלות",
+  "url": "https://hiremetech.com/en-il/job/156935603",
+  "work_mode": null
+}

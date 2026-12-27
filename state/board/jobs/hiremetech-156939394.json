@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156939394",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "סתירה במיקום: בכותרת אילת, באתר באר שבע וכתובת בתל אביב"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156939394",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "בנקאי/ת שירות בסניף אילת. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "4h ago ביום האיסוף 2026-12-27"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "אילת",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-27",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "בנקאות ושירות, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "משרה מלאה (לפי האתר)",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156939394"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "בנקאי.ת שירות לסניף אילת",
+  "url": "https://hiremetech.com/en-il/job/156939394",
+  "work_mode": null
+}

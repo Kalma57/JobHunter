@@ -1,0 +1,67 @@
+{
+  "agent_id": "jobmaster:9955968",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ע״י באבקום סנטרס עבור חברה פיננסית"
+  ],
+  "apply_instructions": "לשלוח הודעה בפרטי",
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9955968",
+  "company": "חסוי — דרך באבקום סנטרס",
+  "deadline": null,
+  "degree_time": null,
+  "description": "בק אופיס ושירות לקוחות בתחום ההלוואות והאשראי בחברה פיננסית.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "דלית אל כרמל",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "שירות לקוחות ותפעול הלוואות, לא תוכנה (וגם בצפון)"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "יכולת לעבוד בסופי שבוע",
+    "יכולת הגעה לדלית אל כרמל"
+  ],
+  "salary": null,
+  "scope": "החל מ-3 משמרות בשבוע, בוקר / ערב, אפשרות לסופי שבוע",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9955968"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "filtered",
+  "title": "משרת סטודנטים בעולם הפיננסים, האשראי וההלוואות!",
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9955968",
+  "work_mode": null
+}

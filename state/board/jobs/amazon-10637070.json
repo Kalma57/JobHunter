@@ -1,0 +1,79 @@
+{
+  "agent_id": "amazon:10637070",
+  "alerts": [
+    "סתירה במיקום: באתר חיפה, בטקסט תל אביב או חיפה"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://account.amazon.jobs/jobs/10637070/apply",
+  "company": "Amazon",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מדען/ית בכיר/ה למודלי יסוד ב-Amazon AGI: הובלת מחקר, אימון מודלים והעברה לייצור.",
+  "education": "דוקטורט, או תואר שני עם ניסיון",
+  "employment": null,
+  "experience": "דוקטורט, או תואר שני ו-4+ שנים; וגם 3+ שנים בבניית מודלים",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סניור"
+  ],
+  "location": "תל אביב או חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-23",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [
+    "Python",
+    "Java",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד בכיר שדורש דוקטורט או תואר שני עם 4+ שנים"
+  },
+  "requirements_adv": [
+    "יסודות LLM ואופטימיזציה",
+    "העברת מחקר לייצור בקנה מידה גדול",
+    "הובלת מחקר והנחיית מדענים ומתמחים",
+    "פרסומים ב-NeurIPS, ICML, ICLR, CVPR או ACL"
+  ],
+  "requirements_must": [
+    "דוקטורט, או תואר שני ו-4+ שנות ניסיון",
+    "3+ שנים בבניית מודלי למידת מכונה",
+    "פרסומים בכנסים מובילים",
+    "Python, Java, C++ או דומה",
+    "ניסיון במודלים גדולים"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10637070/applied-scientist-iii-agi-science"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "Applied Scientist III, AGI Science",
+  "url": "https://www.amazon.jobs/en/jobs/10637070/applied-scientist-iii-agi-science",
+  "work_mode": null
+}

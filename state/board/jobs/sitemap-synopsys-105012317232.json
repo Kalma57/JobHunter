@@ -1,0 +1,75 @@
+{
+  "agent_id": "sitemap:synopsys:105012317232",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://careers.synopsys.com/job/raanana/application-engineering-internship/44408/105012317232",
+  "company": "Synopsys",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בצוות Application Engineering: תמיכה בכלי ובתהליכי אימות (verification) של Synopsys, כולל פתרונות AI ו-agentic, מול לקוחות ו-R&D.",
+  "education": "סטודנט/ית לתואר ראשון או שני בהנדסת חשמל, מדעי המחשב, הנדסת מחשבים או תחום קרוב",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י sitemap:synopsys",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות",
+    "סטודנט"
+  ],
+  "location": "רעננה",
+  "not_stated": [
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-24",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "משרה מלאה (כתוב במפורש), והתפקיד הוא תמיכה באימות שבבים ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "TCL או Python",
+    "פרויקטים או קורסים בתכנון דיגיטלי / אימות ASIC / אוטומציה",
+    "עניין ב-AI ובפתרונות agentic",
+    "היכרות עם כלי אימות או דיבוג"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר ראשון או שני בחשמל / מדעי המחשב / הנדסת מחשבים",
+    "הבנה בסיסית בתכנון דיגיטלי, ASIC או אימות",
+    "היכרות עם SystemVerilog, UVM או מתודולוגיות אימות",
+    "היכרות בסיסית עם Unix/Linux",
+    "יכולת אנליטית ופתרון בעיות",
+    "תקשורת טובה ועבודת צוות"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה (Full-time), התחלה במרץ 2027",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "sitemap:synopsys",
+      "url": "https://careers.synopsys.com/job/raanana/application-engineering-internship/44408/105012317232"
+    }
+  ],
+  "source": "sitemap:synopsys",
+  "status": "filtered",
+  "title": "Application Engineering Internship",
+  "url": "https://careers.synopsys.com/job/raanana/application-engineering-internship/44408/105012317232",
+  "work_mode": "משרד"
+}

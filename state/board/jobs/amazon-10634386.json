@@ -1,0 +1,70 @@
+{
+  "agent_id": "amazon:10634386",
+  "alerts": [
+    "סתירה במודעה: הפתיחה פונה גם לבוגרים, אבל הדרישות מבקשות 1-3 שנות ניסיון"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://account.amazon.jobs/jobs/10634386/apply",
+  "company": "Amazon (Annapurna Labs)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "הנדסת Signal/Power Integrity ותכנון מארזי שבבים בצוות פיתוח השבבים של Annapurna Labs.",
+  "education": "תואר ראשון בהנדסת חשמל או תחום קרוב",
+  "employment": null,
+  "experience": "1-3 שנים",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "חיפה",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-23",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד חומרה לבוגרי הנדסת חשמל, לא פיתוח תוכנה (וגם בחיפה)"
+  },
+  "requirements_adv": [
+    "ממשקים מהירים כמו DRAM / PCIe / SerDes",
+    "ציוד מעבדה",
+    "HFSS, Sigrity, HSpice"
+  ],
+  "requirements_must": [
+    "תואר ראשון בהנדסת חשמל או תחום קרוב",
+    "1-3 שנות ניסיון בתכנון לוחות, מדידות מעבדה או layout",
+    "היכרות עם כלי סימולציה של SI/PI"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10634386/junior-si-pi-and-packaging-engineer"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "Junior SI/PI and Packaging Engineer",
+  "url": "https://www.amazon.jobs/en/jobs/10634386/junior-si-pi-and-packaging-engineer",
+  "work_mode": null
+}

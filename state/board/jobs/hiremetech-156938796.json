@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156938796",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156938796",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "דימותן/ית רפואי/ת בבני ברק. הטקסט המלא מוסתר.",
+  "education": "רישיון דימותן/ית רפואי/ת מטעם משרד הבריאות",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "5h ago ביום האיסוף 2026-12-27"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "בני ברק",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-27",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "מקצוע רפואי, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "רישיון דימותן/ית רפואי/ת מטעם משרד הבריאות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156938796"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "דימותן/ית רפואי לבני ברק",
+  "url": "https://hiremetech.com/en-il/job/156938796",
+  "work_mode": null
+}

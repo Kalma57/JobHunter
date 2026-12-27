@@ -14,6 +14,11 @@
       "at": "2026-11-12T07:00:00Z",
       "note": "נמצא ע\"י ashby:monday",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-20, לא הופיעה בסריקה השבועית של 2026-12-27)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -37,7 +42,7 @@
     }
   ],
   "source": "ashby:monday",
-  "status": "filtered",
+  "status": "closed",
   "title": "AI Solutions Builder",
   "url": "https://jobs.ashbyhq.com/monday.com/1f7fb90d-036a-4cd0-bb85-4b4db66f912e",
   "work_mode": null

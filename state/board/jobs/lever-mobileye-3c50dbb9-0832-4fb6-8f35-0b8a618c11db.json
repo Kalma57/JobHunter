@@ -1,0 +1,73 @@
+{
+  "agent_id": "lever:mobileye:3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db/apply",
+  "company": "Mobileye",
+  "deadline": null,
+  "degree_time": null,
+  "description": "ניהול מחזור השחרורים של תוכנת ADAS/AV: סקריפטים וכלי אוטומציה לבנייה ואינטגרציה, תיאום ומעקב.",
+  "education": null,
+  "employment": null,
+  "experience": "ניסיון בפיתוח תוכנה — יתרון",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י lever:mobileye",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "אחרי חצי שנה נדרשת נוכחות במשרד לפחות פעם בשבוע"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "ירושלים",
+  "not_stated": [
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-08",
+  "prefs_down": [
+    "C++"
+  ],
+  "prefs_up": [
+    "Python"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "חובה 4 ימים בשבוע במשרד בחצי השנה הראשונה — יותר מ-3 ימים, ולא משרת סטודנט"
+  },
+  "requirements_adv": [
+    "Jira / GitLab / Jenkins",
+    "ניסיון בפיתוח תוכנה"
+  ],
+  "requirements_must": [
+    "Python ו-C++",
+    "תקשורת ויכולת ניהול",
+    "עברית ואנגלית שוטפות",
+    "4 ימים בשבוע במשרד בירושלים בחצי השנה הראשונה"
+  ],
+  "salary": null,
+  "scope": "4 ימים בשבוע במשרד בחצי השנה הראשונה, אחר כך לפחות יום בשבוע במשרד",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "lever:mobileye",
+      "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db"
+    }
+  ],
+  "source": "lever:mobileye",
+  "status": "filtered",
+  "title": "Junior Release Integrator",
+  "url": "https://jobs.eu.lever.co/mobileye/3c50dbb9-0832-4fb6-8f35-0b8a618c11db",
+  "work_mode": "היברידי"
+}

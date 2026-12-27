@@ -16,6 +16,11 @@
       "at": "2026-10-11T09:28:23Z",
       "note": "נמצא ע\"י google:google",
       "status": "filtered"
+    },
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "ירדה מאתר החברה (נראתה לאחרונה 2026-12-23, לא הופיעה בסריקה השבועית של 2026-12-27)",
+      "status": "closed"
     }
   ],
   "is_job": true,
@@ -39,7 +44,7 @@
     }
   ],
   "source": "google:google",
-  "status": "filtered",
+  "status": "closed",
   "title": "Signal/Power Integrity Engineer, PhD Graduate",
   "url": "https://www.google.com/about/careers/applications/jobs/results/114836903953343174-signal-power-integrity-engineer-phd-graduate",
   "work_mode": null

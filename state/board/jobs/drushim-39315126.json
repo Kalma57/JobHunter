@@ -1,0 +1,70 @@
+{
+  "agent_id": "drushim:39315126",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ע״י ORS, שם המעסיק לא צוין",
+    "סתירה במיקום: בכותרת אזור גדרה, באתר יד בנימין"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39315126/06faf2ea/",
+  "company": "חסוי — דרך ORS ראשל״צ",
+  "deadline": null,
+  "degree_time": null,
+  "description": "הרכבת מכלולים של מכונות לתעשיית ההייטק בחדרים נקיים, במשמרות ערב.",
+  "education": "סטודנט/ית להנדסת מכונות / מכטרוניקה (חובה)",
+  "employment": "חלקית",
+  "experience": "ניסיון / ידע טכני; לפי האתר ללא ניסיון",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "company": "ORS היא חברת השמה, ושם המעסיק לא מופיע במודעה",
+    "work_mode": "עבודת הרכבה בחדרים נקיים, באתר"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "יד בנימין",
+  "not_stated": [
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-06",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "הרכבת מכונות לסטודנטים להנדסת מכונות — לא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "אנגלית טכנית ברמה טובה"
+  ],
+  "requirements_must": [
+    "סטודנט/ית להנדסת מכונות / מכטרוניקה",
+    "ניסיון או ידע טכני, הכרת כלי עבודה בסיסיים",
+    "גישה לעבודה עם מחשבים",
+    "דייקנות, אחריות ועבודת צוות"
+  ],
+  "salary": null,
+  "scope": "הכשרה של שבועיים 4-5 ימים בשבוע, ואז 3 משמרות ערב בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39315126/06faf2ea/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "דרוש.ה סטונדט.ית מכונות למשרת סטודנט.ית באזור גדרה",
+  "url": "https://www.drushim.co.il/job/39315126/06faf2ea/",
+  "work_mode": "משרד"
+}

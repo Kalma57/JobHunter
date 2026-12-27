@@ -1,0 +1,499 @@
+{
+  "after_prefilter": 53,
+  "at": "2026-12-27T07:00:00Z",
+  "backlog": 13,
+  "borderline": [
+    "Telesales Agent — לא כפילות",
+    "Planner — לא כפילות",
+    "דרוש.ה בוחן.ת חיובים — לא כפילות",
+    "Assistant Controller — לא כפילות",
+    "יועצי /ות מכירה לרשת LALINE סניף הקניון הגדול פתח תקווה — לא כפילות",
+    "Full Stack Developer /Full Stack Developer | Web Technologies — לא כפילות",
+    "טכנאי/ת IT מתחיל לחוות מחשבים - 3374 — כפילות של jobmaster-9953193: אותו תפקיד ואותו מספר משרה (3374), אותו מפרסם (In-Touch), מרכז ירושלים, אותן שעות ודרישות",
+    "SOX Junior Consultant — כפילות של comeet-deloitte-A2.77A: אותה כותרת (SOX Junior Consultant), חיפה, ואותן דרישות (SOX, Office, עברית ואנגלית) כמו המשרה של Deloitte מהבוקר"
+  ],
+  "brain_filtered": 35,
+  "candidates": 109,
+  "closed": 10,
+  "compacted": 15,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-22",
+      "since": "2026-12-22",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 4,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=10"
+  ],
+  "far": 0,
+  "found_new": 109,
+  "kind": "weekly",
+  "merged": 2,
+  "passed": 3,
+  "prefiltered": [
+    {
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "reason": "משרה בכירה (Senior בשם המשרה)",
+      "source": "eightfold:nvidia",
+      "title": "Senior FC Verification and Simulation Infrastructure Engineer",
+      "url": "https://jobs.nvidia.com/careers/job/893399517490"
+    },
+    {
+      "company": "Deloitte",
+      "location": "Tel-Aviv, Tel Aviv",
+      "reason": "תחום אחר (Audit בשם המשרה)",
+      "source": "comeet:deloitte",
+      "title": "Audit Senior",
+      "url": "https://careers.deloitte.co.il/he/position/d5-77c-he/"
+    },
+    {
+      "company": "יונילינק",
+      "location": "יקום",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "בקר NOC  למשרת סטודנט(י)",
+      "url": "https://www.drushim.co.il/job/39340092/fc312e39/"
+    },
+    {
+      "company": "אלטל טכנולוגיסטיקה",
+      "location": "אופקים, באר שבע, נתיבות, שדרות, אשקלון, אשדוד",
+      "reason": "תחום אחר (הנדסת ייצור בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "סטודנט/ית להנדסת ייצור-החלפה לחל\"ד עם אופציה להמשך",
+      "url": "https://www.drushim.co.il/job/39523442/0633d333/"
+    },
+    {
+      "company": "Elbit Systems",
+      "location": "רחובות",
+      "reason": "תחום אחר (Physics בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "Physics Master’s / PhD Student",
+      "url": "https://www.drushim.co.il/job/39512536/66abd7d5/"
+    },
+    {
+      "company": "דנאל משאבי אנוש",
+      "location": "תל אביב",
+      "reason": "משרה בכירה (מנהל בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "דרוש/ה לחברת הנדסה מנהל/ת פרויקטים בתחילת הדרך",
+      "url": "https://www.drushim.co.il/job/39357268/32025dab/"
+    },
+    {
+      "company": "שירותי בריאות כללית",
+      "location": "פתח תקווה",
+      "reason": "תחום אחר (מזכיר בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "מזכיר/ה רפואי/ת",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9954527"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Haifa",
+      "reason": "תחום אחר (מכירות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מהנדס/ת מכירות (Sales Engineer)",
+      "url": "https://hiremetech.com/en-il/job/156935949"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "נתניה, ישראל, Netanya",
+      "reason": "תחום אחר (Technician בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "T&I (testing and investigation) Technician",
+      "url": "https://hiremetech.com/en-il/job/156935605"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קרליבך 14, תל אביב-יפו 6473002, Tel Aviv",
+      "reason": "תחום אחר (Customer Support בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Customer Support Specialist",
+      "url": "https://hiremetech.com/en-il/job/156935369"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "HaYozma Street 3, Tirat Carmel, Haifa",
+      "reason": "תחום אחר (Recruiter בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Technical Recruiter",
+      "url": "https://hiremetech.com/en-il/job/156935367"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הירקון 111, תל אביב, דן",
+      "reason": "תחום אחר (פקיד בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "פקיד קבלה",
+      "url": "https://hiremetech.com/en-il/job/156937064"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "דרך השלום 5, מגדל ToHa, תל אביב-יפו 6789205, Tel Aviv",
+      "reason": "תחום אחר (QA בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "QA Automation Test Engineer",
+      "url": "https://hiremetech.com/en-il/job/156936333"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "שמשון 9, קומה 2, פתח תקווה, 4952707, רמת-השרון",
+      "reason": "תחום אחר (תמיכה בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "דרוש/ה איש/אשת תמיכה טכנית",
+      "url": "https://hiremetech.com/en-il/job/156936269"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "שלמה קפלן 5 / הסוללים 5, תל אביב-יפו 6789159, Tel Aviv",
+      "reason": "תחום אחר (Administrative בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Administrative Assistant",
+      "url": "https://hiremetech.com/en-il/job/156936192"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הסדנא 1, בית שאן 1171001, Beit Shean",
+      "reason": "תחום אחר (Technician בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "PWA Technician",
+      "url": "https://hiremetech.com/en-il/job/156938594"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "פתח תקווה, Petah Tikva",
+      "reason": "תחום אחר (Talent Acquisition בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Talent Acquisition Specialist",
+      "url": "https://hiremetech.com/en-il/job/156938563"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "המסגר 50, תל אביב, Ramla",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מכונאי/ת ניידת רכב כבד למרכז שירות רמלה",
+      "url": "https://hiremetech.com/en-il/job/156938476"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יגיע כפיים 24, Hope Town Tower, פתח תקווה 4913023, Petah Tikva",
+      "reason": "תחום אחר (Test Automation בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "24815 - Test Automation and Software development (Petach-. Tikva, Israel)",
+      "url": "https://hiremetech.com/en-il/job/156938316"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ramla",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז/ת קליטת ובקרת חשבוניות JB-",
+      "url": "https://hiremetech.com/en-il/job/156938314"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "ארלוזורוב 101, תל אביב-יפו 6209804, Yavne",
+      "reason": "תחום אחר (פקיד בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "פקיד/ת מרפאה",
+      "url": "https://hiremetech.com/en-il/job/156938312"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "דרך שלמה שמלצר 94, פתח תקווה, 4910402, Nof HaGalil",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "אחראי/ת משמרת למרכז שירות בטבריה- משרה זמנית",
+      "url": "https://hiremetech.com/en-il/job/156938306"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "רחוב השחם 14, פתח תקווה, Jerusalem",
+      "reason": "תחום אחר (מאבטח בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מאבטחים/ות למובילאיי - הר חוצבים",
+      "url": "https://hiremetech.com/en-il/job/156938304"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "שדרות אריאל שרון 8, אור יהודה, Jerusalem",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "נציג שירות היסעים – ירושלים",
+      "url": "https://hiremetech.com/en-il/job/156938243"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "אבן גבירול 124, מגדל המאה, תל אביב-יפו 6203854, Rishon LeZion",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז.ת גיוס וקליטה לחטיבת מוסדות בירושלים",
+      "url": "https://hiremetech.com/en-il/job/156938193"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יעל מן 1, ביג גלילות, רמת השרון, Haifa",
+      "reason": "תחום אחר (Test Engineer בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Algorithm Test Engineer – Student Position",
+      "url": "https://hiremetech.com/en-il/job/156938171"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "פארק תעשייה מדעי הר חוצבים, ירושלים, Jerusalem",
+      "reason": "תחום אחר (Accounting בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Accounting Support/ מנהל.ת חשבונות זמני.ת לשנה",
+      "url": "https://hiremetech.com/en-il/job/156938156"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Kibbutz Yizre'el, 19350, Yizra'el",
+      "reason": "תחום אחר (Operator בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Machine Operator",
+      "url": "https://hiremetech.com/en-il/job/156938145"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tzoran 18, קרית גת, 8258100, Israel, South District",
+      "reason": "תחום אחר (Sales בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Sales Development Representative",
+      "url": "https://hiremetech.com/en-il/job/156937608"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יגאל אלון 110, בית בלושטיין, תל אביב-יפו 6789149, Tel Aviv",
+      "reason": "תחום אחר (טכנאי בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "טכנאי/ת מדפסות מעבדה ושטח",
+      "url": "https://hiremetech.com/en-il/job/156940164"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Yigal Alon St 67, Tel Aviv-Yafo, Israel, מספר משרה: 3173",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "נציג.ת תיאום במוקד",
+      "url": "https://hiremetech.com/en-il/job/156940162"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Yehud Monosson",
+      "reason": "תחום אחר (Operator בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "SAP Operator",
+      "url": "https://hiremetech.com/en-il/job/156939998"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Shoham",
+      "reason": "תחום אחר (מחסן בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "עובד מחסן ונהג",
+      "url": "https://hiremetech.com/en-il/job/156939996"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קריית עתידים, בניין 4, קומה 1, תל אביב-יפו 6158002, Raanana",
+      "reason": "תחום אחר (מדריך בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מדריך.ה טכני.ת ומפתח.ת הדרכה",
+      "url": "https://hiremetech.com/en-il/job/156939672"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "דרך אבא הלל 12, רמת גן 5250606, Ramla",
+      "reason": "תחום אחר (פקיד בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "פקיד/ת קבלה ושירות למוסך ברמלה",
+      "url": "https://hiremetech.com/en-il/job/156939573"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Holon",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "בקר/ית קבלנים",
+      "url": "https://hiremetech.com/en-il/job/156939395"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "המלאכה 11, לוד 7152022, Givatayim",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז.ת קהילתי.ת רמת גן/גבעתיים",
+      "url": "https://hiremetech.com/en-il/job/156939256"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Tel Aviv",
+      "reason": "תחום אחר (Legal בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Legal Secretary/PA",
+      "url": "https://hiremetech.com/en-il/job/156939250"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יפת 27, יפו, תל אביב-יפו, Tel Aviv",
+      "reason": "תחום אחר (Receptionist בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Receptionist",
+      "url": "https://hiremetech.com/en-il/job/156938793"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הברזל 19, תל אביב-יפו 6971025, Tel Aviv",
+      "reason": "תחום אחר (Customer Support בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Customer Support Representative (Student Position)",
+      "url": "https://hiremetech.com/en-il/job/156940757"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יגאל אלון 110, בית בלושטיין, תל אביב-יפו 6789149, Tel Aviv",
+      "reason": "תחום אחר (Human Resources בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Human Resources Business Partner",
+      "url": "https://hiremetech.com/en-il/job/156940323"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Petah Tikva",
+      "reason": "משרה בכירה (מנהל בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מיישם מערכת ומנהל הצלחת לקוחות",
+      "url": "https://hiremetech.com/en-il/job/156945513"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Marpe St 7, Jerusalem, Caesarea",
+      "reason": "תחום אחר (Test Engineer בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Algorithm Test Engineer – Student Position",
+      "url": "https://hiremetech.com/en-il/job/156942806"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Yokneam",
+      "reason": "תחום אחר (Test Automation בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "24815 - Test Automation and Software development",
+      "url": "https://hiremetech.com/en-il/job/156941753"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ramat Gan",
+      "reason": "תחום אחר (משפטי בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית למשפטים",
+      "url": "https://hiremetech.com/en-il/job/156941751"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הפסגות 9, פארק עופר, פתח תקווה 4951041, Petah Tikva",
+      "reason": "תחום אחר (Finance בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Finance Operations analyst - Student position",
+      "url": "https://hiremetech.com/en-il/job/156941263"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "שדרות הראשונים 23, מגדל מילניה (מתחם האלף), ראשון לציון, Trivago Innovation Center",
+      "reason": "תחום אחר (Financial בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Financial Controller",
+      "url": "https://hiremetech.com/en-il/job/156940882"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "הירקון 111, תל אביב, Haifa",
+      "reason": "תחום אחר (חשמל בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "חשמלאי",
+      "url": "https://hiremetech.com/en-il/job/156935938"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "נתיב האור 1, חיפה 3508510, Rishon LeZion",
+      "reason": "תחום אחר (חשמל בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "הנדסאי/ת חשמל למחלקת מהנדס החשמל לתחנת הכח באשקלון",
+      "url": "https://hiremetech.com/en-il/job/156935602"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Yigal Alon St 98, Tel Aviv-Yafo",
+      "reason": "משרה בכירה (מנהל בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "מנהל/ת חשבונות ותפעול פיננסי בת\"א",
+      "url": "https://hiremetech.com/en-il/job/156936843"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Petah Tikva",
+      "reason": "תחום אחר (Financial בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Financial Analyst - Indirect Tax",
+      "url": "https://hiremetech.com/en-il/job/156937962"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ha-Gavish St 5, Netanya",
+      "reason": "תחום אחר (Mechanical בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Mechanical Engineer- Student Position",
+      "url": "https://hiremetech.com/en-il/job/156939509"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "איירפורט סיטי ערבה 1 קרית תעופה, 60850, Israel, Sharon",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז/ת מחסן ומלאי",
+      "url": "https://hiremetech.com/en-il/job/156939334"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יגאל אלון 110, בית בלושטיין, תל אביב-יפו 6789149, Raanana",
+      "reason": "תחום אחר (Recruiter בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Junior Tech Recruiter",
+      "url": "https://hiremetech.com/en-il/job/156939331"
+    },
+    {
+      "company": "Amazon",
+      "location": "Modi'in Makkabbim-Re'ut, Merkaz, ISR",
+      "reason": "תחום אחר (Technician בשם המשרה)",
+      "source": "amazon:amazon",
+      "title": "Capacity Installation Technician, Data Center, Infrastructure Delivery",
+      "url": "https://www.amazon.jobs/en/jobs/10634213/capacity-installation-technician-data-center-infrastructure-delivery"
+    },
+    {
+      "company": "Google",
+      "location": "Tel Aviv, Israel, Haifa, Israel",
+      "reason": "משרה בכירה (Manager בשם המשרה)",
+      "source": "google:google",
+      "title": "Board Design Manager",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/136916244463788742-board-design-manager"
+    }
+  ],
+  "prefiltered_count": 56,
+  "removed": 2,
+  "sources_read": 33,
+  "sources_total": 39,
+  "summary": "3 עברו · 35 סוננו ע\"י המוח · 56 סוננו בקוד · 2 כפילויות · 13 ממתינות",
+  "to_brain": 40,
+  "warnings": []
+}

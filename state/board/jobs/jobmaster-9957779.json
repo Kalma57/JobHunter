@@ -1,0 +1,78 @@
+{
+  "agent_id": "jobmaster:9957779",
+  "alerts": [
+    "תפקיד גבולי: עיקר העבודה הוא ניהול תהליכים, מעקב פרויקטים והטמעה, עם אוטומציה ו-AI — לא כתוב שיש פיתוח תוכנה",
+    "היקף גבולי: 120 שעות בחודש הן כ-28 שעות בשבוע, בערך 3-3.5 ימים"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9957779",
+  "company": "נתיבי איילון",
+  "deadline": null,
+  "degree_time": "יתרת לימודים של שנתיים",
+  "description": "סיוע בניהול פרויקטי מערכות מידע: מעקב תוכניות עבודה, הטמעת מערכות, אוטומציה ודיגיטציה, וקידום יוזמות AI (Power BI, Power Automate).",
+  "education": "סטודנט/ית לתואר במערכות מידע / תעשייה וניהול / מדעי המחשב או תואר רלוונטי אחר",
+  "employment": "חלקית",
+  "experience": "ניסיון בעבודה עם יישומי Office",
+  "first_seen": "2026-12-27",
+  "history": [
+    {
+      "at": "2026-12-27T07:00:00Z",
+      "note": "נמצא ע\"י jobmaster:jobmaster",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "employment": "כ-120 שעות בחודש הן פחות ממשרה מלאה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "ראשון לציון",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [
+    "AI"
+  ],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט במרכז עם שנתיים לסיום; תפקיד מערכות מידע גבולי והיקף גבולי — לבדיקה שלך"
+  },
+  "requirements_adv": [
+    "ניסיון עם מערכות מידע ארגוניות",
+    "ניסיון בבקרה ומעקב אחר פרויקטים",
+    "ניסיון בתמיכה במשתמשים ובהטמעת מערכות",
+    "היכרות עם כלי AI, אוטומציה, Power BI, Power Automate ו-Microsoft 365",
+    "תכנון, הבעה, שירותיות ועבודה עצמאית ובצוות"
+  ],
+  "requirements_must": [
+    "סטודנט/ית לתואר במערכות מידע / תעשייה וניהול / מדעי המחשב או תואר רלוונטי אחר",
+    "יתרת לימודים של שנתיים",
+    "זמינות של כ-120 שעות בחודש",
+    "ניסיון ביישומי Office"
+  ],
+  "salary": null,
+  "scope": "כ-120 שעות בחודש",
+  "sightings": [
+    {
+      "date": "2026-12-27",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9957779"
+    }
+  ],
+  "source": "jobmaster:jobmaster",
+  "status": "new",
+  "title": "סטודנט/ית אחראי/ת תהליכים במערכות מידע",
+  "uncertain": true,
+  "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9957779",
+  "work_mode": null
+}
