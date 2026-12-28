@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156936287",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "תאריך פרסום: כתוב 9h ago באיסוף של 2026-12-28, ולא ברור אם זה 27/12 או 28/12"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156936287",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מומחה/ית ניהול זהויות (IAM), עם SailPoint, Java, AD/LDAP, ממשקי REST/SOAP ו-SQL. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": "2+ שנים",
+  "first_seen": "2026-12-28",
+  "history": [
+    {
+      "at": "2026-12-28T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "פתח תקווה (אבשלום גיסין 53, פארק גיסין)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [
+    "Java"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "נדרשות 2+ שנות ניסיון (המקסימום בחיפוש: שנה), ולא משרת סטודנט"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "2+ שנות ניסיון"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-28",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156936287"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "מומחה.ית ניהול זהויות",
+  "url": "https://hiremetech.com/en-il/job/156936287",
+  "work_mode": null
+}

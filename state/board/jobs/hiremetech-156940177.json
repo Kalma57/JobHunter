@@ -1,0 +1,68 @@
+{
+  "agent_id": "hiremetech:156940177",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156940177",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "הנדסאי/ת או מהנדס/ת מכונות: תכנון מכני, בקרה ואוטומציה, פניאומטיקה והידראוליקה. הטקסט המלא מוסתר.",
+  "education": "הנדסאי/ת או מהנדס/ת מכונות",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-28",
+  "history": [
+    {
+      "at": "2026-12-28T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "education": "מכותרת המשרה",
+    "posted_at": "3h ago ביום האיסוף 2026-12-28"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "רעננה (היצירה 19, אזור התעשייה)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-28",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "הנדסת מכונות, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-28",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156940177"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "הנדסאי/ת או מהנדס/ת מכונות",
+  "url": "https://hiremetech.com/en-il/job/156940177",
+  "work_mode": null
+}

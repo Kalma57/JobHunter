@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156936277",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "בכרטיס האתר כתוב \"Not available now\", בלי הסבר",
+    "תאריך פרסום: כתוב 9h ago באיסוף של 2026-12-28, ולא ברור אם זה 27/12 או 28/12"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156936277",
+  "company": "בנק דיסקונט — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בייעוץ השקעות בבנק דיסקונט. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-28",
+  "history": [
+    {
+      "at": "2026-12-28T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "company": "שם הבנק מופיע בכותרת; שם המפרסם מוסתר"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות",
+    "ג'וניור"
+  ],
+  "location": "תל אביב-יפו (יהודה הלוי 27–31)",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "ייעוץ השקעות, לא תוכנה, ובמשרה מלאה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "בחינות הרשות לניירות ערך"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-28",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156936277"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "יועצי.ות השקעות להתמחות בבנק דיסקונט",
+  "url": "https://hiremetech.com/en-il/job/156936277",
+  "work_mode": null
+}

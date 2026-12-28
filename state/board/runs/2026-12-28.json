@@ -1,0 +1,53 @@
+{
+  "after_prefilter": 16,
+  "at": "2026-12-28T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "מידען/ית — לא כפילות",
+    "Analog Design Student - Israel - ETR — כפילות של hiremetech-156266585: אותה משרה של Cisco Silicon One: כותרת זהה (ETR), אותן דרישות, קיסריה ואותו תאריך פרסום (2026-12-20)"
+  ],
+  "brain_filtered": 15,
+  "candidates": 17,
+  "closed": 0,
+  "compacted": 1,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-22",
+      "since": "2026-12-22",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=10"
+  ],
+  "far": 0,
+  "found_new": 4,
+  "kind": "daily",
+  "merged": 1,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "CBC ISRAEL",
+      "location": "נתיבות",
+      "reason": "תחום אחר (חשמל בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "לומדים או עוסקים בחשמל? מקומכם בטרה!",
+      "url": "https://www.drushim.co.il/job/39513581/7c0684ef/"
+    }
+  ],
+  "prefiltered_count": 1,
+  "removed": 16,
+  "sources_read": 33,
+  "sources_total": 39,
+  "summary": "0 עברו · 15 סוננו ע\"י המוח · 1 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 16,
+  "warnings": []
+}

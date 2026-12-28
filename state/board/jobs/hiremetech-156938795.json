@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:156938795",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156938795",
+  "company": "מכבי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "דימותן/ית רפואי/ת: בדיקות רנטגן ואולטרסאונד. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-28",
+  "history": [
+    {
+      "at": "2026-12-28T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "company": "השם מכבי מופיע בכותרת; שם המפרסם מוסתר",
+    "posted_at": "5h ago ביום האיסוף 2026-12-28"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "תל אביב-יפו (המרד 27)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-28",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "דימות רפואי, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "רישיון דימותן/ית רפואי/ת מטעם משרד הבריאות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-28",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156938795"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "דימותן/ית רפואי למכבי השלום ת''א",
+  "url": "https://hiremetech.com/en-il/job/156938795",
+  "work_mode": null
+}

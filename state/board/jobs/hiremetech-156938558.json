@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:156938558",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "סתירה במיקום: הכתובת באתר ברמת גן (דרך אבא הלל 12) עם Airport City; הכותרת אומרת נתב\"ג"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156938558",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "דייל/ת השכרת רכב בנתב\"ג. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-28",
+  "history": [
+    {
+      "at": "2026-12-28T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "5h ago ביום האיסוף 2026-12-28"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "נתב\"ג",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-28",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "שירות והשכרת רכב, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "אנגלית",
+    "רישיון נהיגה"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-28",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156938558"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "דייל/ת השכרת רכב לחברה מובילה בנתב\"ג!",
+  "url": "https://hiremetech.com/en-il/job/156938558",
+  "work_mode": null
+}

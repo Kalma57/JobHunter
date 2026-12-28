@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156936381",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר (HireMeTech)",
+    "סתירה במיקום: הכתובת באתר היא חרמון 6, נמל התעופה לוד; הכותרת אומרת קניון בת ים",
+    "תאריך פרסום: כתוב 9h ago באיסוף של 2026-12-28, ולא ברור אם זה 27/12 או 28/12"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156936381",
+  "company": "FOX — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מוכרנים/יות ואחראי/ות משמרת בסניף FOX בקניון בת ים. הטקסט המלא מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-28",
+  "history": [
+    {
+      "at": "2026-12-28T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "company": "שם הרשת מופיע בכותרת; שם המפרסם מוסתר"
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "בת ים (קניון בת ים)",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline",
+    "posted_at"
+  ],
+  "notes": "",
+  "posted_at": null,
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "מכירות בחנות, לא תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "עבודה במשמרות",
+    "עבודה לסירוגין בשישי-שבת"
+  ],
+  "salary": null,
+  "scope": "משמרות, שישי-שבת לסירוגין",
+  "sightings": [
+    {
+      "date": "2026-12-28",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156936381"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "מוכרנים/יות ואחמש\"ים/יות לרשת FOX – קניון בת ים",
+  "url": "https://hiremetech.com/en-il/job/156936381",
+  "work_mode": null
+}
