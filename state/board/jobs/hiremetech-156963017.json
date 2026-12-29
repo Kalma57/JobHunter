@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156963017",
+  "alerts": [
+    "המודעה קטועה: הטקסט המלא ושם החברה זמינים רק למשתמשים מחוברים ב-HireMeTech",
+    "לא בטוח: לא ידוע אם המו\"פ הוא תוכנה או תחום אחר (חומרה, מכונות, כימיה), ומה התואר וההיקף הנדרשים"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156963017",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית במו\"פ (R&D) בנתניה. תיאור התפקיד מוסתר באתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-29",
+  "history": [
+    {
+      "at": "2026-12-29T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "posted_at": "נכתב 'לפני 17 שעות'; חושב מתאריך האיסוף 2026-12-29 בהנחה שהאיסוף היה בבוקר"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "נתניה",
+  "not_stated": [
+    "company",
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-28",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט ב-R&D בנתניה; תוכן התפקיד מוסתר, ולכן עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-29",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156963017"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "R&D Student",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/156963017",
+  "work_mode": null
+}

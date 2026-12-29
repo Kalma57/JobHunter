@@ -1,0 +1,64 @@
+{
+  "agent_id": "hiremetech:156955951",
+  "alerts": [
+    "מפרסם ≠ מעסיק: המודעה ב-HireMeTech, והמעסיק לפי הטקסט הוא Effectivate"
+  ],
+  "apply_instructions": "לשלוח קורות חיים למייל Iris.r@effectivate.org",
+  "apply_url": "https://hiremetech.com/en-il/job/156955951",
+  "company": "Effectivate (דרך HireMeTech)",
+  "deadline": null,
+  "degree_time": null,
+  "description": "שיחות טלפון אישיות עם משתמשים בני 55 ומעלה: הסבר על תוצאות הערכה קוגניטיבית וליווי בהמשך האימון.",
+  "education": "סטודנט/ית לפסיכולוגיה, ריפוי בעיסוק, תחומי טיפול או תחום דומה",
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-29",
+  "history": [
+    {
+      "at": "2026-12-29T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "salary",
+    "experience",
+    "degree_time",
+    "requirements_adv",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-28",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: שיחות טלפון עם משתמשים, לא פיתוח תוכנה; מיועד לסטודנטים לפסיכולוגיה ולתחומי טיפול"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית לפסיכולוגיה, ריפוי בעיסוק, תחומי טיפול או תחום דומה",
+    "סבלנות, אמפתיה, הקשבה ויכולת תקשורת גבוהה",
+    "הנאה מיצירת קשר אישי עם מבוגרים"
+  ],
+  "salary": null,
+  "scope": "יום אחד בשבוע, 9:00-17:00 (אפשר להתחיל ב-10:00)",
+  "sightings": [
+    {
+      "date": "2026-12-29",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156955951"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Student Position – Cognitive Feedback Coordinator (Telephone-Based)",
+  "url": "https://hiremetech.com/en-il/job/156955951",
+  "work_mode": "משרד"
+}

@@ -1,0 +1,74 @@
+{
+  "agent_id": "smartrecruiters:wix:744000169090479",
+  "alerts": [
+    "אוחדה עם משרה דומה — בדוק"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://jobs.smartrecruiters.com/Wix2/744000169090479-wix-store-employee-experience-student?oga=true",
+  "company": "Wix",
+  "deadline": null,
+  "degree_time": "לפחות שנה וחצי לסיום, סיום צפוי בפברואר 2028 או אחרי",
+  "description": "עבודה בחנות לעובדי Wix בלובי הקמפוס: שירות לעובדים, קופה, קבלת סחורה מספקים וסידור מדפים.",
+  "education": "סטודנט/ית פעיל/ה (תחום לא צוין)",
+  "employment": "חלקית",
+  "experience": "שנה ומעלה בתפקיד שירות (מסעדה, בר או קמעונאות)",
+  "first_seen": "2026-12-29",
+  "history": [
+    {
+      "at": "2026-12-29T07:00:00Z",
+      "note": "נמצא ע\"י smartrecruiters:wix",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "employment": "נכתב 'לפחות 22 שעות בשבוע, 3 ימים'",
+    "work_mode": "נכתב שהעבודה בחנות פיזית בלובי הקמפוס"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "salary",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-28",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: עבודה בחנות (שירות, קופה ומלאי), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית עם לפחות שנה וחצי לסיום, סיום צפוי בפברואר 2028 או אחרי",
+    "שנה ומעלה ניסיון בתפקיד שירות (מסעדה, בר או קמעונאות)",
+    "יכולת פיזית לשאת ארגזים ולסדר מלאי",
+    "תקשורתיות, גישה חיובית ותודעת שירות",
+    "ריבוי משימות ותשומת לב לפרטים",
+    "סדר ואמינות"
+  ],
+  "salary": null,
+  "scope": "לפחות 22 שעות בשבוע, 3 ימים (ראשון ושלישי 09:00-18:00, וחצי יום ברביעי או בחמישי)",
+  "sightings": [
+    {
+      "date": "2026-12-29",
+      "source": "smartrecruiters:wix",
+      "url": "https://jobs.smartrecruiters.com/Wix2/744000169090479-wix-store-employee-experience-student"
+    },
+    {
+      "date": "2026-12-29",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156959146"
+    }
+  ],
+  "source": "smartrecruiters:wix",
+  "status": "filtered",
+  "title": "Wix Store – Employee Experience Student",
+  "url": "https://jobs.smartrecruiters.com/Wix2/744000169090479-wix-store-employee-experience-student",
+  "work_mode": "משרד"
+}

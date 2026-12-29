@@ -1,0 +1,46 @@
+{
+  "after_prefilter": 7,
+  "at": "2026-12-29T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "R&D Student — לא כפילות",
+    "Wix Store – Employee Experience Student — כפילות של smartrecruiters-wix-744000169090479: אותה משרה של Wix: שם התפקיד, התיאור, הדרישות, הימים והשעות זהים, ושתיהן בתל אביב"
+  ],
+  "brain_filtered": 5,
+  "candidates": 7,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-22",
+      "since": "2026-12-22",
+      "source": "eightfold:microsoft"
+    }
+  ],
+  "dry_days": 2,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=10",
+    "NVIDIA: FetchError: HTTP 429 from https://jobs.nvidia.com/api/pcsx/search?domain=nvidia.com&query=&location=Israel&start=118"
+  ],
+  "far": 0,
+  "found_new": 7,
+  "kind": "daily",
+  "merged": 1,
+  "passed": 1,
+  "prefiltered": [],
+  "prefiltered_count": 0,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "1 עברו · 5 סוננו ע\"י המוח · 0 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 7,
+  "warnings": []
+}
