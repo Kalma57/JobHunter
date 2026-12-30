@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:157046790",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, והמעסיק לפי הטקסט הוא משרד עורכי הדין GNY"
+  ],
+  "apply_instructions": "לשלוח קורות חיים, גיליונות ציונים ומכתב מקדים שמסביר את העניין בקניין רוחני",
+  "apply_url": "https://hiremetech.com/en-il/job/157046790",
+  "company": "GNY",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מתמחה בעריכת פטנטים בצוות הקניין הרוחני של משרד עורכי דין: פטנטים, מדגמים, סימני מסחר, חוות דעת וליטיגציה.",
+  "education": "תואר ראשון (לפחות), עדיפות להנדסת מכונות, אווירונאוטיקה, חשמל או פיזיקה; ממוצע 80 לפחות מאוניברסיטה מובילה, או 87 לפחות ממכללה",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-30",
+  "history": [
+    {
+      "at": "2026-12-30T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-30",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: התמחות בעריכת פטנטים במשרד עורכי דין, לא פיתוח תוכנה; נדרש גם תואר גמור"
+  },
+  "requirements_adv": [
+    "תואר בהנדסת מכונות, אווירונאוטיקה, חשמל או פיזיקה"
+  ],
+  "requirements_must": [
+    "תואר ראשון (לפחות)",
+    "ממוצע 80 לפחות מאוניברסיטה מובילה, או 87 לפחות ממכללה",
+    "אנגלית ועברית מצוינות בכתב ובעל פה",
+    "יכולת אנליטית ופתרון בעיות",
+    "הבנה של נושאים מורכבים",
+    "ניהול זמן וארגון",
+    "גישה חיובית לעבודת צוות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-30",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157046790"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position",
+  "url": "https://hiremetech.com/en-il/job/157046790",
+  "work_mode": null
+}

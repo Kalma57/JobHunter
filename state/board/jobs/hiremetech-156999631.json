@@ -1,0 +1,72 @@
+{
+  "agent_id": "hiremetech:156999631",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, ושם החברה לא מופיע"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/156999631",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": "2-3 סמסטרים לסיום",
+  "description": "מדידות ידניות בקובצי CT, ניהול נתונים, יצירת מודלים תלת-ממדיים ואימות של כלי מדידה אוטומטיים בתחום המכשור הרפואי.",
+  "education": "סטודנט/ית לתואר ראשון בהנדסה ביו-רפואית, שנה ג'",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-30",
+  "history": [
+    {
+      "at": "2026-12-30T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "קיסריה",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-29",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: מדידות CT ועיבוד נתונים ידני, לא פיתוח תוכנה; גם נדרשת הנדסה ביו-רפואית והמיקום בקיסריה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "סטודנט/ית להנדסה ביו-רפואית, שנה ג', 2-3 סמסטרים לסיום",
+    "זמינות ל-3 ימים בשבוע",
+    "דיוק וירידה לפרטים במשימות חוזרות",
+    "לימוד עצמאי של כלי תוכנה חדשים",
+    "אחריות ובעלות על המשימות",
+    "חשיבה ביקורתית וזיהוי שגיאות",
+    "ארגון וניהול של כמה משימות",
+    "תקשורת טובה ועבודת צוות",
+    "אנגלית טכנית בסיסית"
+  ],
+  "salary": null,
+  "scope": "3 ימים בשבוע",
+  "sightings": [
+    {
+      "date": "2026-12-30",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/156999631"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Medical Imaging & Data Processing Student",
+  "url": "https://hiremetech.com/en-il/job/156999631",
+  "work_mode": null
+}

@@ -1,0 +1,97 @@
+{
+  "after_prefilter": 8,
+  "at": "2026-12-30T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 8,
+  "candidates": 14,
+  "closed": 0,
+  "compacted": 2,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-22",
+      "since": "2026-12-22",
+      "source": "eightfold:microsoft"
+    },
+    {
+      "company": "NVIDIA",
+      "last_ok": "2026-12-28",
+      "since": "2026-12-29",
+      "source": "eightfold:nvidia"
+    }
+  ],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=15",
+    "NVIDIA: FetchError: HTTP 429 from https://jobs.nvidia.com/api/pcsx/position_details?position_id=893399617995&domain=nvidia.com&hl=en"
+  ],
+  "far": 0,
+  "found_new": 14,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "פתרונות גיוס מתקדמים",
+      "location": "לוד, בית דגן, רמלה, מודיעין-מכבים-רעות, נס ציונה, בן שמן (מושב), אור יהודה, גזר",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "נציגי דיגיטל ושירות כניסה למותג ענק במשמרות גמישות",
+      "url": "https://www.drushim.co.il/job/39370264/c7c9e775/"
+    },
+    {
+      "company": "ד\"ר לוגי",
+      "location": "תל אביב",
+      "reason": "תחום אחר (חשמל בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "דרושים מורים/ות לקורסי חשמל",
+      "url": "https://www.drushim.co.il/job/39428195/6cfdb31d/"
+    },
+    {
+      "company": "חסוי — דרך JobMaster",
+      "location": "קריית מלאכי",
+      "reason": "תחום אחר (מוקד בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "דרוש/ה מוקדנ/ית לחדר בקרה למשמרות",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9900667"
+    },
+    {
+      "company": "המרכז הרפואי ת\"א -איכילוב",
+      "location": "תל אביב יפו",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "סטודנט.ית ליחידת המחקר האונקולוגי במרכז הרפואי ת\"א (איכילוב)",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9959559"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Kabul",
+      "reason": "תחום אחר (Human Resources בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Human Resources Internship",
+      "url": "https://hiremetech.com/en-il/job/157009586"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "David Ben Gurion Blvd 1, Be'er Sheva, Beersheba",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז/ת לענייני סטודנטים-המחלקה למתמטיקה-הפקולטה למדעי הטבע",
+      "url": "https://hiremetech.com/en-il/job/157008229"
+    }
+  ],
+  "prefiltered_count": 6,
+  "removed": 0,
+  "sources_read": 32,
+  "sources_total": 39,
+  "summary": "0 עברו · 8 סוננו ע\"י המוח · 6 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 8,
+  "warnings": []
+}

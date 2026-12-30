@@ -1,0 +1,81 @@
+{
+  "agent_id": "eightfold:qualcomm:446723031153",
+  "alerts": [
+    "סתירה במיקום: האתר מציין מחוז חיפה, אבל הוד השרון נמצאת במרכז"
+  ],
+  "apply_instructions": "לצרף קורות חיים, גיליון ציונים וקישור ל-GitHub אם יש",
+  "apply_url": "https://careers.qualcomm.com/careers/job/446723031153",
+  "company": "Qualcomm",
+  "deadline": null,
+  "degree_time": "לפחות שנה לסיום הלימודים במועד תחילת העבודה",
+  "description": "התמחות מחקר AI: פיתוח, אימון והערכה של מודלי למידה עמוקה (כולל ראייה ממוחשבת) ב-Python ו-PyTorch, והרצת ניסויים על שרתי GPU וענן.",
+  "education": "סטודנט/ית פעיל/ה לתואר שני (MSc) בתחום STEM: הנדסת חשמל, מדעי המחשב, מתמטיקה, פיזיקה או תחום קרוב",
+  "employment": null,
+  "experience": "ניסיון מעשי ב-Python וב-PyTorch (או דומה) ובאימון רשתות נוירונים; לא צוינו שנים",
+  "first_seen": "2026-12-30",
+  "history": [
+    {
+      "at": "2026-12-30T07:00:00Z",
+      "note": "נמצא ע\"י eightfold:qualcomm",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "הוד השרון",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-29",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python",
+    "AI"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "תואר: נדרשים לימודים פעילים לתואר שני (MSc)"
+  },
+  "requirements_adv": [
+    "ניסיון בראייה ממוחשבת (CNN, Vision Transformers, זיהוי אובייקטים, סגמנטציה)",
+    "היכרות עם ארכיטקטורות מודרניות (Transformers, מודלים גנרטיביים)",
+    "ניסיון ב-GPU, אימון מבוזר או ענן",
+    "ניסיון בכלי פיתוח מבוססי AI",
+    "פרויקטים אישיים, מחקר קודם או פרסומים אקדמיים",
+    "ניסיון במעקב ניסויים ומחקר הניתן לשחזור"
+  ],
+  "requirements_must": [
+    "לימודים פעילים במשרה מלאה לתואר שני (MSc) בתחום STEM",
+    "לפחות שנה לסיום הלימודים",
+    "ניסיון מעשי ב-Python וב-PyTorch או כלי דומה",
+    "בסיס חזק באלגברה לינארית, הסתברות ואופטימיזציה",
+    "ניסיון באימון רשתות נוירונים",
+    "עבודה נוחה עם Linux ו-Git",
+    "אנגלית ברמה טובה",
+    "יכולת אנליטית, פתרון תקלות ולמידה",
+    "עבודה בצוות הנדסי רב-תחומי"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-30",
+      "source": "eightfold:qualcomm",
+      "url": "https://careers.qualcomm.com/careers/job/446723031153"
+    }
+  ],
+  "source": "eightfold:qualcomm",
+  "status": "filtered",
+  "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
+  "url": "https://careers.qualcomm.com/careers/job/446723031153",
+  "work_mode": null
+}

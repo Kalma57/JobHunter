@@ -1,0 +1,73 @@
+{
+  "agent_id": "drushim:39544437",
+  "alerts": [
+    "סתירה בניסיון: האתר מציין 1-2 שנים, אבל הטקסט מאפשר גם מועמדים ללא ניסיון עם קורס GIS"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39544437/0e55ad77/",
+  "company": "ONE BPO",
+  "deadline": null,
+  "degree_time": null,
+  "description": "עריכה, עדכון וטיוב של נתונים גיאוגרפיים בסביבת GIS עם ArcGIS Pro.",
+  "education": "תואר ראשון בגאוגרפיה, או הנדסאי/ת או טכנאי/ת אדריכלות, בניין או מדידות, או סטודנט/ית משנה א' בתחומים אלו; יש חלופות ללא תואר",
+  "employment": null,
+  "experience": "שנה לפחות בעריכת נתוני GIS עם תואר/תעודה/לימודים מתאימים, או שנתיים בלי תואר, או ללא ניסיון עם קורס GIS של 40 שעות לפחות מהשנה האחרונה",
+  "first_seen": "2026-12-30",
+  "history": [
+    {
+      "at": "2026-12-30T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מדרישות הניסיון: 0-2 שנים, כולל מסלול ללא ניסיון קודם"
+  },
+  "is_job": true,
+  "level": [
+    "כניסה לתחום",
+    "ג'וניור"
+  ],
+  "location": "ירושלים",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-29",
+  "prefs_down": [],
+  "prefs_up": [
+    "Python"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "היקף: משרה מלאה; גם התפקיד הוא עריכת נתוני GIS ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [
+    "ניסיון בפענוח צילומי אוויר",
+    "ידע בעריכת נתונים בסביבת CAD",
+    "הבנה בסיסית בקדסטר ובמקרקעין",
+    "הכשרה וניסיון בכתיבת קוד Python ו/או עבודה בתלת-ממד"
+  ],
+  "requirements_must": [
+    "אחת מהחלופות: (א) תואר ראשון בגאוגרפיה, הנדסאי/ת או טכנאי/ת אדריכלות, בניין או מדידות, או סטודנט/ית בתחומים אלו, עם שנת ניסיון לפחות בעריכת נתוני GIS; (ב) שנתיים ניסיון לפחות בעריכת נתוני GIS; (ג) קורס GIS של 40 שעות לפחות מהשנה האחרונה"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-30",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39544437/0e55ad77/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "דרוש/ה עורך/ת נתונים GIS – ירושלים",
+  "url": "https://www.drushim.co.il/job/39544437/0e55ad77/",
+  "work_mode": null
+}

@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:157016093",
+  "alerts": [
+    "המודעה קטועה: הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מיקום לא ברור: כתוב \"Ha-Gavish St 5, Netanya, Modiin\", שתי ערים שונות",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, ושם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157016093",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית באווירומכניקה; הכישור היחיד שמופיע בכרטיס הוא CAD.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-30",
+  "history": [
+    {
+      "at": "2026-12-30T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "posted_at": "חושב מ-\"19h ago\" לפי תאריך האיסוף 2026-12-30, בהנחה שהאיסוף היה בבוקר"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": null,
+  "not_stated": [
+    "location",
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-29",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: אווירומכניקה ו-CAD, תחום הנדסי אחר ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-30",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157016093"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Aeromechanics student",
+  "url": "https://hiremetech.com/en-il/job/157016093",
+  "work_mode": null
+}
