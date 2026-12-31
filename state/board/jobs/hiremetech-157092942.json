@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:157092942",
+  "alerts": [
+    "המודעה קטועה: הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, ושם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157092942",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות בתחום הקניין הרוחני; לפי תגיות הכרטיס: פטנטים, ליטיגציה ובדיקת נאותות.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "description": "הוסק מתגיות הכרטיס (intellectual property, patent, attorney, litigation), כי הטקסט המלא מוסתר",
+    "posted_at": "חושב מ-\"11h ago\" לפי תאריך האיסוף 2026-12-31, בהנחה שהאיסוף היה בבוקר"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-30",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: התמחות בקניין רוחני ופטנטים, תחום משפטי ולא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157092942"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position",
+  "url": "https://hiremetech.com/en-il/job/157092942",
+  "work_mode": null
+}

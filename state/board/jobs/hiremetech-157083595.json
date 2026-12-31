@@ -1,0 +1,75 @@
+{
+  "agent_id": "hiremetech:157083595",
+  "alerts": [
+    "לא בטוח: האתר מתייג גם Student / Intern וגם Full-time, והכותרת אומרת Junior. אם זו משרה מלאה היא נפסלת; צריך לבדוק במודעה המלאה",
+    "המודעה קטועה: הטקסט המלא זמין רק למשתמשים מחוברים",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, ושם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157083595",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "מפתח/ת תוכנה ג'וניור להטמעת כלים; לפי תגיות הכרטיס: TypeScript, JavaScript, React, Next.js, C#/.NET ו-Azure.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "description": "הוסק מהכותרת ומתגיות הכרטיס, כי הטקסט המלא מוסתר",
+    "posted_at": "חושב מ-\"16h ago\" לפי תאריך האיסוף 2026-12-31, בהנחה שהאיסוף היה בבוקר",
+    "scope": "תגית האתר \"Full-time\""
+  },
+  "is_job": true,
+  "level": [
+    "ג'וניור"
+  ],
+  "location": "כפר סבא",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-30",
+  "prefs_down": [
+    "C#"
+  ],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "פיתוח תוכנה בכפר סבא עם תגית Student / Intern; ההיקף לא ברור (תגית Full-time), לבדיקת המשתמש"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "משרה מלאה (לפי תגית האתר, לא מאומת בטקסט)",
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157083595"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Junior Software Developer – Tools Implementation",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/157083595",
+  "work_mode": null
+}

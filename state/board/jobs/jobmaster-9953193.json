@@ -2,6 +2,7 @@
   "agent_id": "jobmaster:9953193",
   "alerts": [
     "מפרסם ≠ מעסיק: פורסם ע\"י In-Touch משאבי אנוש בשם ארגון אקדמי בירושלים",
+    "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
   "apply_instructions": null,
@@ -65,6 +66,11 @@
       "date": "2026-12-27",
       "source": "jobmaster:jobmaster",
       "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9955174"
+    },
+    {
+      "date": "2026-12-31",
+      "source": "jobmaster:jobmaster",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9960847"
     }
   ],
   "source": "jobmaster:jobmaster",

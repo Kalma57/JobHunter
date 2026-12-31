@@ -1,0 +1,65 @@
+{
+  "agent_id": "drushim:39260083",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39260083/12747197/",
+  "company": "ביתנית בע\"מ",
+  "deadline": null,
+  "degree_time": null,
+  "description": "קריאה והכנה של תוכניות קונסטרוקציה במשרד לתכנון וביצוע בתחום הבנייה הטרומית.",
+  "education": "הנדסאי/ת או מהנדס/ת בניין, בתחום הקונסטרוקציה",
+  "employment": null,
+  "experience": "לא נדרש",
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "work_mode": "הוסק מהטקסט: \"הצטרפות לצוות המשרד באור עקיבא\""
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "כניסה לתחום"
+  ],
+  "location": "אור עקיבא",
+  "not_stated": [
+    "employment",
+    "salary",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-01",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: הנדסת בניין וקונסטרוקציה, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "הבנה ויכולת קריאה של תוכניות קונסטרוקציה",
+    "יכולת הכנת תוכניות קונסטרוקציה"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה או חלקית; אפשרות למשרת סטודנט",
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39260083/12747197/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "דרוש/ה הנדסאי/ת, מהנדס/ת בניין",
+  "url": "https://www.drushim.co.il/job/39260083/12747197/",
+  "work_mode": "משרד"
+}

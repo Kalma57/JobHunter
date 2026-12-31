@@ -1,0 +1,76 @@
+{
+  "agent_id": "hiremetech:157089794",
+  "alerts": [
+    "לא בטוח: תפקיד גבולי. כתיבה טכנית היא לא פיתוח, אבל התגיות (Go, Git, Kubernetes, ענן) מרמזות על סביבת פיתוח; צריך לבדוק במודעה המלאה",
+    "המודעה קטועה: הטקסט המלא זמין רק למשתמשים מחוברים",
+    "האתר מציג \"Not available now\"; לא ברור אם ההגשה פתוחה",
+    "האתר מציין אנגלית ברמת שפת אם",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, ושם החברה מוסתר"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157089794",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית בכתיבה טכנית; לפי תגיות הכרטיס, בתחום אבטחת ענן (AWS, Azure, GCP, Kubernetes, IAM).",
+  "education": null,
+  "employment": "חלקית",
+  "experience": null,
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {
+    "description": "הוסק מתגיות הכרטיס, כי הטקסט המלא מוסתר",
+    "posted_at": "חושב מ-\"14h ago\" לפי תאריך האיסוף 2026-12-31, בהנחה שהאיסוף היה בבוקר",
+    "requirements_must": "הוסק מתגיות הכרטיס (Native-level English, Technical writing); לא ידוע אם אלו דרישות חובה"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "רמת גן",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-30",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "משרת סטודנט חלקית ברמת גן; התפקיד גבולי (כתיבה טכנית בתחום הענן), לבדיקת המשתמש"
+  },
+  "requirements_adv": [],
+  "requirements_must": [
+    "אנגלית ברמת שפת אם",
+    "כתיבה טכנית"
+  ],
+  "salary": null,
+  "scope": "משרה חלקית (לפי תגית האתר); מספר הימים לא צוין",
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157089794"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Technical Writer (Student Position)",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/157089794",
+  "work_mode": null
+}

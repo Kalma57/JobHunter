@@ -1,0 +1,71 @@
+{
+  "agent_id": "drushim:39370625",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם ע\"י Sort HR בשם חברת מדידות, מיפוי וגיאודזיה ששמה לא מופיע"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39370625/47b1a442/",
+  "company": "חסוי — דרך Sort HR",
+  "deadline": null,
+  "degree_time": "שנה רביעית ללימודים",
+  "description": "עבודה על פרויקטי קדסטר: שחזור וקביעת גבולות, הכנת תוכניות לצורכי רישום וליווי הליכי רישום והסדרת מקרקעין.",
+  "education": "תואר ראשון בהנדסת גיאודזיה, או סטודנט/ית בשנה הרביעית",
+  "employment": null,
+  "experience": "ניסיון מעשי בתחום הקדסטר (חובה); 1-2 שנים לפי האתר",
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מהדרישות: סטודנט/ית שנה רביעית או בעל/ת תואר, ו-1-2 שנות ניסיון לפי האתר"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "ג'וניור"
+  ],
+  "location": "הרצליה",
+  "not_stated": [
+    "work_mode",
+    "employment",
+    "salary",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-12",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: הנדסת גיאודזיה וקדסטר, לא פיתוח תוכנה; גם משרה מלאה"
+  },
+  "requirements_adv": [
+    "ניסיון בהכנת תוכניות לצורכי רישום ובשחזור גבולות (יתרון משמעותי)",
+    "שליטה ב-AutoCAD",
+    "היכרות עם מערכות GIS"
+  ],
+  "requirements_must": [
+    "תואר ראשון בהנדסת גיאודזיה, או סטודנט/ית בשנה הרביעית ללימודים",
+    "ניסיון מעשי בתחום הקדסטר",
+    "יכולת עבודה עצמאית ובצוות"
+  ],
+  "salary": null,
+  "scope": "משרה מלאה",
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39370625/47b1a442/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "מהנדס /ת גיאודזיה",
+  "url": "https://www.drushim.co.il/job/39370625/47b1a442/",
+  "work_mode": null
+}

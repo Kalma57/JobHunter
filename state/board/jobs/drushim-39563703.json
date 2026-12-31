@@ -1,0 +1,68 @@
+{
+  "agent_id": "drushim:39563703",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://www.drushim.co.il/job/39563703/e76b9272/",
+  "company": "Moona",
+  "deadline": null,
+  "degree_time": null,
+  "description": "הדרכת ילדים ובני נוער ביזמות, תכנות, רובוטיקה ובקרים, וליווי למידה מבוססת פרויקטים.",
+  "education": "תואר ראשון בתחום רלוונטי, או סטודנט/ית משנה ב' בהנדסה, מדעים, מחשבים או חינוך",
+  "employment": "חלקית",
+  "experience": "ללא ניסיון (לפי האתר); ניסיון בהדרכה או בעבודה עם ילדים ונוער הוא יתרון",
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י drushim:drushim",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "level": "הוסק מהדרישות: סטודנט/ית משנה ב' או בעל/ת תואר, ללא ניסיון"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "כניסה לתחום"
+  ],
+  "location": "חצור הגלילית, טמרה, חורפיש, מעלות-תרשיחא, נהריה, מג'ד אל-כרום, כפר ורדים",
+  "not_stated": [
+    "work_mode",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-31",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: הדרכת ילדים ונוער, לא פיתוח תוכנה; גם כל המיקומים בצפון"
+  },
+  "requirements_adv": [
+    "ניסיון בהדרכה או בעבודה עם ילדים ונוער",
+    "ידע או ניסיון בתכנות, ארדואינו, מדפסות תלת-ממד ורובוטיקה"
+  ],
+  "requirements_must": [
+    "תואר ראשון בתחום רלוונטי, או סטודנט/ית משנה ב' בהנדסה, מדעים, מחשבים או חינוך",
+    "רצון ומוטיבציה לעבוד עם ילדים ונוער",
+    "סקרנות, חשיבה יצירתית ויכולת הובלה"
+  ],
+  "salary": null,
+  "scope": "משרה חלקית",
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "drushim:drushim",
+      "url": "https://www.drushim.co.il/job/39563703/e76b9272/"
+    }
+  ],
+  "source": "drushim:drushim",
+  "status": "filtered",
+  "title": "מדריכים/ות מתחום הטכנולוגיה והיזמות",
+  "url": "https://www.drushim.co.il/job/39563703/e76b9272/",
+  "work_mode": null
+}

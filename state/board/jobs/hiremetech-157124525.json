@@ -1,0 +1,67 @@
+{
+  "agent_id": "hiremetech:157124525",
+  "alerts": [
+    "המודעה קטועה: מופיעה רק הכותרת, בלי תיאור ודרישות",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech, ושם המעסיק לא מופיע"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157124525",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית לסיוע ביחידה להכנה לצה\"ל ולגדנ\"ע באגף ביטחוני-חברתי.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2026-12-31",
+  "history": [
+    {
+      "at": "2026-12-31T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-31",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: סיוע ביחידה להכנה לצה\"ל ולגדנ\"ע, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2026-12-31",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157124525"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "משרה מס' (142/26): לאגף ביטחוני-חברתי דרוש/ה סטודנט/ית לסיוע ביחידה להכנה לצה\"ל ולגדנ\"ע",
+  "url": "https://hiremetech.com/en-il/job/157124525",
+  "work_mode": null
+}

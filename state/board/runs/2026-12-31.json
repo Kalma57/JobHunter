@@ -1,0 +1,108 @@
+{
+  "after_prefilter": 10,
+  "at": "2026-12-31T07:00:00Z",
+  "backlog": 0,
+  "borderline": [
+    "טכנאי/ת IT מתחיל לחוות מחשבים - 3374 — כפילות של jobmaster-9953193: אותה כותרת ואותו מספר משרה (3374), אותו מפרסם (In-Touch), אותו ארגון אקדמי במרכז ירושלים, אותן שעות (8:00-16:00) ואותן דרישות"
+  ],
+  "brain_filtered": 7,
+  "candidates": 17,
+  "closed": 0,
+  "compacted": 0,
+  "down_sources": [
+    {
+      "company": "Microsoft",
+      "last_ok": "2026-12-22",
+      "since": "2026-12-22",
+      "source": "eightfold:microsoft"
+    },
+    {
+      "company": "NVIDIA",
+      "last_ok": "2026-12-28",
+      "since": "2026-12-29",
+      "source": "eightfold:nvidia"
+    }
+  ],
+  "dry_days": 2,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=0",
+    "NVIDIA: FetchError: listed 319 jobs but the site says 320"
+  ],
+  "far": 0,
+  "found_new": 17,
+  "kind": "daily",
+  "merged": 1,
+  "passed": 2,
+  "prefiltered": [
+    {
+      "company": "אליפסה הנדסה",
+      "location": "כוכב יאיר",
+      "reason": "תחום אחר (הרכבה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "אינטגרטור/ית להרכבה ובדיקת מערכות מחשוב",
+      "url": "https://www.drushim.co.il/job/39262363/7a360f38/"
+    },
+    {
+      "company": "care שירותי רפואה",
+      "location": "תל אביב",
+      "reason": "תחום אחר (טכנאי בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "טכנאי /ת מכשור רפואי למרכז כולל נסיעות לסניפים",
+      "url": "https://www.drushim.co.il/job/39528021/679c1010/"
+    },
+    {
+      "company": "המרכץ לייעוץ והשמה",
+      "location": "רמת גן",
+      "reason": "תחום אחר (מזכיר בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "מזכיר/ה למכללה מובילה",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9960904"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Israel",
+      "reason": "תחום אחר (נציג בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "נציג/ת שירות לקוחות ומכירות | משרת סטודנט / חצי משרה",
+      "url": "https://hiremetech.com/en-il/job/157068170"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Revadim Street, Revadim, 7982000",
+      "reason": "תחום אחר (הרכבות בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לאינטגרציה והרכבות מכניות",
+      "url": "https://hiremetech.com/en-il/job/157067353"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "יד חרוצים 29, נתניה, Netanya",
+      "reason": "תחום אחר (Mechanical בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Mechanical Engineering Student",
+      "url": "https://hiremetech.com/en-il/job/157091327"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "אבשלום גיסין 53, פארק גיסין, פתח תקווה, השרון",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז.ת אדמיניסטרציה משרת סטודנט.ית",
+      "url": "https://hiremetech.com/en-il/job/157091156"
+    }
+  ],
+  "prefiltered_count": 7,
+  "removed": 0,
+  "sources_read": 31,
+  "sources_total": 39,
+  "summary": "2 עברו · 7 סוננו ע\"י המוח · 7 סוננו בקוד · 1 כפילויות · 0 ממתינות",
+  "to_brain": 10,
+  "warnings": []
+}
