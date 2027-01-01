@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:157173232",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר",
+    "מפרסם ≠ מעסיק: שם החברה מוסתר ב-HireMeTech",
+    "סתירה: האתר מתייג \"full stack\", אבל הכותרת ושאר התגיות הן תפעול ורכש"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157173232",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "רכז/ת תפעול במשרה חלקית. לפי תגיות האתר: הזמנות רכש, חשבוניות ותיאום מול ספקים. פירוט התפקיד מוסתר.",
+  "education": null,
+  "employment": "חלקית",
+  "experience": "1+ שנים (לפי תגית האתר)",
+  "first_seen": "2027-01-01",
+  "history": [
+    {
+      "at": "2027-01-01T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "description": "תחומי האחריות הוסקו מתגיות האתר",
+    "level": "לפי התגית \"Student / Intern\" באתר, לא לפי טקסט המשרה",
+    "posted_at": "חושב מ-\"1 day ago\" לפי תאריך האיסוף 2027-01-01"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט",
+    "התמחות"
+  ],
+  "location": "פתח תקווה (Ef'al St 35, מגדל אדגר)",
+  "not_stated": [
+    "company",
+    "work_mode",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-31",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: תיאום תפעול ורכש, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": "חלקית (Part-time)",
+  "sightings": [
+    {
+      "date": "2027-01-01",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157173232"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Operations Coordinator",
+  "url": "https://hiremetech.com/en-il/job/157173232",
+  "work_mode": null
+}

@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:157158946",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר",
+    "מפרסם ≠ מעסיק: שם החברה מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157158946",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת התמחות בתל אביב, ככל הנראה בתחום המשפטים והקניין הרוחני לפי תגיות האתר. פירוט התפקיד מוסתר.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2027-01-01",
+  "history": [
+    {
+      "at": "2027-01-01T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "description": "התחום הוסק מהתגיות: attorney, litigation, patent, due diligence, intellectual property",
+    "posted_at": "חושב בקירוב מ-\"18h ago\" לפי תאריך האיסוף 2027-01-01"
+  },
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב-יפו (HaHarash St 20)",
+  "not_stated": [
+    "company",
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-31",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: התמחות במשפטים / פטנטים (עו\"ד, ליטיגציה, קניין רוחני), לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2027-01-01",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157158946"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position",
+  "url": "https://hiremetech.com/en-il/job/157158946",
+  "work_mode": null
+}

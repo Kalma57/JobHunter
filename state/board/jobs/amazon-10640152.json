@@ -1,0 +1,73 @@
+{
+  "agent_id": "amazon:10640152",
+  "alerts": [],
+  "apply_instructions": null,
+  "apply_url": "https://account.amazon.jobs/jobs/10640152/apply",
+  "company": "Amazon",
+  "deadline": null,
+  "degree_time": null,
+  "description": "פיתוח והובלה טכנית של פלטפורמת אחסון מבוזרת בזיכרון (ElastiCache, Valkey, Memcached) ב-AWS, כולל ארכיטקטורה וחניכת מהנדסים.",
+  "education": "תואר ראשון במדעי המחשב או שווה ערך (יתרון)",
+  "employment": null,
+  "experience": "ניסיון מקצועי בפיתוח תוכנה שאינו התמחות (חובה); 5+ שנים במחזור פיתוח מלא (יתרון)",
+  "first_seen": "2027-01-01",
+  "history": [
+    {
+      "at": "2027-01-01T07:00:00Z",
+      "note": "נמצא ע\"י amazon:amazon",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [],
+  "location": "תל אביב-יפו",
+  "not_stated": [
+    "work_mode",
+    "level",
+    "scope",
+    "employment",
+    "salary",
+    "degree_time",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-31",
+  "prefs_down": [
+    "C++",
+    "C#"
+  ],
+  "prefs_up": [
+    "Java"
+  ],
+  "relevance": {
+    "pass": false,
+    "reason": "רמה וניסיון: לא משרת סטודנט — נדרש ניסיון מקצועי שאינו התמחות, כולל הובלה טכנית וחניכה"
+  },
+  "requirements_adv": [
+    "5+ שנות ניסיון במחזור חיי פיתוח תוכנה מלא",
+    "תואר ראשון במדעי המחשב או שווה ערך"
+  ],
+  "requirements_must": [
+    "ניסיון בתרומה לארכיטקטורה ולתכנון של מערכות חדשות וקיימות",
+    "ניסיון בדיבוג, פרופיילינג ויישום שיטות הנדסת תוכנה במערכות גדולות",
+    "ניסיון מקצועי בפיתוח תוכנה שאינו התמחות",
+    "ניסיון תכנות בשפה מודרנית אחת לפחות, כמו Java, C++ או C#, כולל תכנון מונחה עצמים",
+    "ניסיון בבניית מערכות תוכנה מורכבות שנמסרו בהצלחה ללקוחות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2027-01-01",
+      "source": "amazon:amazon",
+      "url": "https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache"
+    }
+  ],
+  "source": "amazon:amazon",
+  "status": "filtered",
+  "title": "Software Development Engineer, AWS ElastiCache, ElastiCache",
+  "url": "https://www.amazon.jobs/en/jobs/10640152/software-development-engineer-aws-elasticache-elasticache",
+  "work_mode": null
+}

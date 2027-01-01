@@ -1,0 +1,71 @@
+{
+  "agent_id": "hiremetech:157188503",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר",
+    "לא בטוח: התחום לא כתוב, ולא ברור אם זו משרת תוכנה. מודעה אחרת מהיום עם אותה כותרת ואותה כתובת (hiremetech-157158946) היא בתחום המשפטים והפטנטים, כך שייתכן שגם זו",
+    "מפרסם ≠ מעסיק: שם החברה מוסתר ב-HireMeTech"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157188503",
+  "company": "חסוי — דרך HireMeTech",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת התמחות בתל אביב. תחום התפקיד, הדרישות ושם החברה לא מוצגים במודעה.",
+  "education": null,
+  "employment": null,
+  "experience": null,
+  "first_seen": "2027-01-01",
+  "history": [
+    {
+      "at": "2027-01-01T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "new"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב-יפו (HaHarash St 20)",
+  "not_stated": [
+    "company",
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2027-01-01",
+  "prefs_down": [],
+  "prefs_up": [],
+  "rank": "low",
+  "relevance": {
+    "pass": true,
+    "reason": "התמחות בתל אביב, אבל תחום התפקיד לא צוין — עוברת לבדיקה שלך"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2027-01-01",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157188503"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "new",
+  "title": "Intern Position",
+  "uncertain": true,
+  "url": "https://hiremetech.com/en-il/job/157188503",
+  "work_mode": null
+}

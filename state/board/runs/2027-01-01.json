@@ -1,0 +1,100 @@
+{
+  "after_prefilter": 5,
+  "at": "2027-01-01T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 4,
+  "candidates": 13,
+  "closed": 0,
+  "compacted": 1,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "HP: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cisco: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Cadence: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה."
+  ],
+  "far": 0,
+  "found_new": 13,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 1,
+  "prefiltered": [
+    {
+      "company": "אליפסה הנדסה",
+      "location": "כוכב יאיר",
+      "reason": "תחום אחר (הרכבה בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "אינטגרטור/ית להרכבה ובדיקת מערכות מחשוב",
+      "url": "https://www.drushim.co.il/job/39554564/8d762059/"
+    },
+    {
+      "company": "בזן -בתי זיקוק בחיפה",
+      "location": "חיפה",
+      "reason": "תחום אחר (הנדסת מכונות בשם המשרה)",
+      "source": "drushim:drushim",
+      "title": "סטודנט/ית להנדסת מכונות? בוא/י לצבור ניסיון!",
+      "url": "https://www.drushim.co.il/job/39613065/b4ae9a1f/"
+    },
+    {
+      "company": "מכון ויצמן למדע",
+      "location": "רחובות",
+      "reason": "תחום אחר (כספים בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "סטודנט.ית - תקציבאי.ת בענף פרויקטים באגף כספים- מכון ויצמן למדע",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9958678"
+    },
+    {
+      "company": "חסוי — דרך JobMaster",
+      "location": "חיפה , קריית ביאליק , קריית ים",
+      "reason": "תחום אחר (בקר בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "אחמ\"ש/ית לחדר בקרה של נתיבי איילון בחיפה- מתאים לסטודנטים!",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9961123"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Rehov Shaham 3, Petah Tikva, 4951705",
+      "reason": "תחום אחר (Chip Design בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "Student / Intern – Chip Design & Verification",
+      "url": "https://hiremetech.com/en-il/job/157142645"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "Ramat Gan",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "רכז/ת קשרי סטודנטים ומרצים",
+      "url": "https://hiremetech.com/en-il/job/157161754"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קדם 132, יפו, תל אביב-יפו, 6806632, Tel Aviv",
+      "reason": "תחום אחר (ביטחון בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לסיוע תקציבי, משרד הביטחון",
+      "url": "https://hiremetech.com/en-il/job/157147555"
+    },
+    {
+      "company": "חסוי — דרך HireMeTech",
+      "location": "קדם 132, יפו, תל אביב-יפו, 6806632, Tel Aviv",
+      "reason": "תחום אחר (משאבי אנוש בשם המשרה)",
+      "source": "hiremetech:juniors",
+      "title": "סטודנט/ית לסיוע ביחידת השכר, אגף משאבי אנוש - משרד הביטחון",
+      "url": "https://hiremetech.com/en-il/job/157147554"
+    }
+  ],
+  "prefiltered_count": 8,
+  "removed": 0,
+  "sources_read": 32,
+  "sources_total": 39,
+  "summary": "1 עברו · 4 סוננו ע\"י המוח · 8 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 5,
+  "warnings": []
+}

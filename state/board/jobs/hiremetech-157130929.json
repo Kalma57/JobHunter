@@ -1,0 +1,70 @@
+{
+  "agent_id": "hiremetech:157130929",
+  "alerts": [
+    "המודעה קטועה — הטקסט המלא מוסתר באתר",
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech",
+    "תגיות האתר (לא מאומתות מול הטקסט): עברית ואנגלית ברמה גבוהה, מאגרי מידע, אופיס, מערכות מידע"
+  ],
+  "apply_instructions": null,
+  "apply_url": "https://hiremetech.com/en-il/job/157130929",
+  "company": "מערך הסייבר הלאומי",
+  "deadline": null,
+  "degree_time": null,
+  "description": "משרת סטודנט/ית באגף מנהל והון אנושי במערך הסייבר הלאומי. פירוט התפקיד מוסתר באתר.",
+  "education": null,
+  "employment": null,
+  "experience": "2+ שנים (לפי תגית האתר)",
+  "first_seen": "2027-01-01",
+  "history": [
+    {
+      "at": "2027-01-01T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {
+    "company": "שם הארגון מופיע בכותרת המשרה; שדה החברה באתר מוסתר",
+    "posted_at": "חושב מ-\"1 day ago\" לפי תאריך האיסוף 2027-01-01"
+  },
+  "is_job": true,
+  "level": [
+    "סטודנט"
+  ],
+  "location": "תל אביב-יפו (קדם 132, יפו)",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "education",
+    "degree_time",
+    "requirements_must",
+    "requirements_adv",
+    "apply_instructions",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2026-12-31",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: מנהל והון אנושי, לא פיתוח תוכנה"
+  },
+  "requirements_adv": [],
+  "requirements_must": [],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2027-01-01",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157130929"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "סטודנט/ית לאגף מנהל והון אנושי, מערך הסייבר הלאומי (מספר משרה 45/26)",
+  "url": "https://hiremetech.com/en-il/job/157130929",
+  "work_mode": null
+}

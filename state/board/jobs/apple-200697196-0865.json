@@ -4,13 +4,11 @@
     "אוחדה עם משרה דומה — בדוק",
     "אוחדה עם משרה דומה — בדוק"
   ],
-  "apply_instructions": null,
   "apply_url": "https://jobs.apple.com/en-us/details/200697196-0865/camera-system-student",
+  "compacted": "2027-01-01",
   "company": "Apple",
   "deadline": null,
   "degree_time": null,
-  "description": "סטודנט/ית בצוות הנדסת מערכות מצלמה של Apple בישראל: תכנון, פיתוח והטמעה של כיול, סימולציה ובדיקות למערכות מצלמה חדשות.",
-  "education": "סטודנט/ית לתואר שני או דוקטורט (MS/PhD) בהנדסת חשמל / מדעי המחשב / פיזיקה / אופטיקה",
   "employment": null,
   "experience": null,
   "first_seen": "2026-12-01",
@@ -21,48 +19,17 @@
       "status": "filtered"
     }
   ],
-  "inferred": {},
   "is_job": true,
   "level": [
     "סטודנט"
   ],
   "location": "Herzliya, Israel",
-  "not_stated": [
-    "work_mode",
-    "scope",
-    "employment",
-    "salary",
-    "experience",
-    "degree_time",
-    "apply_instructions",
-    "deadline"
-  ],
   "notes": "",
   "posted_at": "2026-12-01",
-  "prefs_down": [
-    "C++",
-    "C#"
-  ],
-  "prefs_up": [
-    "Python"
-  ],
   "relevance": {
     "pass": false,
     "reason": "תואר — דרישת חובה לסטודנט/ית לתואר שני או דוקטורט (MS/PhD student)"
   },
-  "requirements_adv": [
-    "ניתוח כמויות גדולות של נתונים ב-Matlab/Python/JMP/Tableau",
-    "יכולת פתרון בעיות",
-    "תקשורת כתובה ומילולית מצוינת",
-    "עבודה בסביבה רב-תחומית ומהירה",
-    "C/C++/C#/Objective C",
-    "מצלמות, ראייה ממוחשבת, עיבוד תמונה",
-    "מערכות מדידה ובדיקה, מכשור אופטי"
-  ],
-  "requirements_must": [
-    "סטודנט/ית לתואר שני או דוקטורט ב-EE/CS/פיזיקה/אופטיקה",
-    "יכולות תכנות חזקות ב-Matlab/Python"
-  ],
   "salary": null,
   "scope": null,
   "sightings": [
