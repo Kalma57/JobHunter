@@ -1,0 +1,73 @@
+{
+  "agent_id": "hiremetech:157211045",
+  "alerts": [
+    "מפרסם ≠ מעסיק: פורסם דרך HireMeTech; לפי הטקסט המעסיק הוא משרד עורכי הדין GNY",
+    "הכותרת \"Intern Position\" כללית; לפי הטקסט התפקיד הוא מתמחה בעריכת פטנטים (Trainee Patent Attorney)"
+  ],
+  "apply_instructions": "להגיש קורות חיים, גיליונות ציונים ומכתב מקדים שמסביר את העניין בקניין רוחני",
+  "apply_url": "https://hiremetech.com/en-il/job/157211045",
+  "company": "GNY",
+  "deadline": null,
+  "degree_time": null,
+  "description": "התמחות כעורך/ת פטנטים במחלקת הקניין הרוחני של משרד עורכי דין: פטנטים, מדגמים, סימני מסחר, חוות דעת וליטיגציה. לא תפקיד פיתוח תוכנה.",
+  "education": "תואר ראשון (B.Sc) לפחות, עדיפות להנדסת מכונות, אווירונאוטיקה, הנדסת חשמל או פיזיקה; ממוצע 80 ומעלה מאוניברסיטה מובילה, 87 ומעלה ממכללה",
+  "employment": null,
+  "experience": null,
+  "first_seen": "2027-01-02",
+  "history": [
+    {
+      "at": "2027-01-02T07:00:00Z",
+      "note": "נמצא ע\"י hiremetech:juniors",
+      "status": "filtered"
+    }
+  ],
+  "inferred": {},
+  "is_job": true,
+  "level": [
+    "התמחות"
+  ],
+  "location": "תל אביב",
+  "not_stated": [
+    "work_mode",
+    "scope",
+    "employment",
+    "salary",
+    "experience",
+    "degree_time",
+    "deadline"
+  ],
+  "notes": "",
+  "posted_at": "2027-01-02",
+  "prefs_down": [],
+  "prefs_up": [],
+  "relevance": {
+    "pass": false,
+    "reason": "תפקיד: התמחות בעריכת פטנטים במשרד עורכי דין, לא פיתוח תוכנה; בנוסף נדרש תואר ראשון גמור"
+  },
+  "requirements_adv": [
+    "תואר בהנדסת מכונות, אווירונאוטיקה, הנדסת חשמל או פיזיקה"
+  ],
+  "requirements_must": [
+    "תואר ראשון (B.Sc) לפחות",
+    "ממוצע 80 ומעלה מאוניברסיטה מובילה, או 87 ומעלה ממכללה",
+    "אנגלית ועברית ברמה מצוינת בכתב ובעל פה",
+    "יכולת אנליטית ופתרון בעיות",
+    "יכולת להמשיג נושאים מורכבים",
+    "ניהול זמן וארגון",
+    "גישה חיובית לעבודת צוות"
+  ],
+  "salary": null,
+  "scope": null,
+  "sightings": [
+    {
+      "date": "2027-01-02",
+      "source": "hiremetech:juniors",
+      "url": "https://hiremetech.com/en-il/job/157211045"
+    }
+  ],
+  "source": "hiremetech:juniors",
+  "status": "filtered",
+  "title": "Intern Position",
+  "url": "https://hiremetech.com/en-il/job/157211045",
+  "work_mode": null
+}

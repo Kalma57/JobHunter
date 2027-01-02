@@ -1,0 +1,43 @@
+{
+  "after_prefilter": 1,
+  "at": "2027-01-02T07:00:00Z",
+  "backlog": 0,
+  "borderline": [],
+  "brain_filtered": 1,
+  "candidates": 2,
+  "closed": 0,
+  "compacted": 1,
+  "down_sources": [],
+  "dry_days": 1,
+  "duplicates_code": 0,
+  "errors": [
+    "KLA: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Applied Materials: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Intel: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Marvell: האתר חוסם קריאה אוטומטית (בדיקת בוטים). לא עוקפים; ננסה שוב בריצה הבאה.",
+    "Qualcomm: FetchError: HTTP 429 from https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=&location=Israel&start=27",
+    "Microsoft: FetchError: HTTP 429 from https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=Israel&start=10"
+  ],
+  "far": 0,
+  "found_new": 2,
+  "kind": "daily",
+  "merged": 0,
+  "passed": 0,
+  "prefiltered": [
+    {
+      "company": "תיגבור חברה ארצית לשרותי כח אדם",
+      "location": "ירושלים",
+      "reason": "תחום אחר (רכז בשם המשרה)",
+      "source": "jobmaster:jobmaster",
+      "title": "אנחנו מחפשים רכז/ת סטודנטים זמני/ת להצטרפות לצוות שלנו בקמפוס בירושלים",
+      "url": "https://www.jobmaster.co.il/jobs/checknum.asp?key=9961130"
+    }
+  ],
+  "prefiltered_count": 1,
+  "removed": 0,
+  "sources_read": 33,
+  "sources_total": 39,
+  "summary": "0 עברו · 1 סוננו ע\"י המוח · 1 סוננו בקוד · 0 כפילויות · 0 ממתינות",
+  "to_brain": 1,
+  "warnings": []
+}
